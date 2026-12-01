@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v3.99",
- "version": "3.99",
+ "release": "2026.12.01-v4.00",
+ "version": "4.00",
  "notes": [
+  {
+   "version": "4.00",
+   "date": "2026-12-01",
+   "items": [
+    "Affectations : bouton « Échanger » retiré ; les échanges se font au clic droit sur une affectation."
+   ]
+  },
   {
    "version": "3.99",
    "date": "2026-12-01",
@@ -140,13 +147,6 @@
    "date": "2026-11-24",
    "items": [
     "Activité : le bouton « Importer l’export des trajets » est à gauche du choix du mois, juste au-dessus des indicateurs."
-   ]
-  },
-  {
-   "version": "3.80",
-   "date": "2026-11-24",
-   "items": [
-    "Activité : plus de barre de recherche sur les tableaux « Par exploitant » et « Affrètement et hors-parc » (elle reste sur « Par véhicule »)."
    ]
   }
  ]
