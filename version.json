@@ -1,7 +1,16 @@
 {
- "release": "2026.12.01-v4.05",
- "version": "4.05",
+ "release": "2026.12.01-v4.06",
+ "version": "4.06",
  "notes": [
+  {
+   "version": "4.06",
+   "date": "2026-12-01",
+   "items": [
+    "Vue d’ensemble de l’entretien : « Liste » remplacée par « Planning ». Cliquez sur un jour pour programmer un passage (mines, tachygraphe, limiteur, confinement, sanitaire, hayon) ou une vidange ; cliquez sur une intervention pour changer sa date ou la retirer.",
+    "Onglets Mines, Tachygraphe, Limiteur, Confinement, Sanitaire et Hayon : colonne « Prévue » et clic droit « Planifier le passage… ».",
+    "Quand le contrôle est enregistré (nouvelle date sur la fiche ou dans le fichier Excel), le passage sort du planning."
+   ]
+  },
   {
    "version": "4.05",
    "date": "2026-12-01",
@@ -139,13 +148,6 @@
    "items": [
     "Activité : bouton « Importer le planning » (PDF des plannings d’exploitation, un par exploitant). Le planning devient la référence pour l’exploitant de chaque tracteur ; le Suivi technique ne sert plus qu’en secours.",
     "Les écarts entre planning et Suivi technique, et les tracteurs absents du planning, sont listés en haut de l’onglet."
-   ]
-  },
-  {
-   "version": "3.86",
-   "date": "2026-11-24",
-   "items": [
-    "Remboursement TICPE : le « Gasolie extra » est de nouveau compté avec le « Diesel »."
    ]
   }
  ]
