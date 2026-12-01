@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v4.01",
- "version": "4.01",
+ "release": "2026.12.01-v4.02",
+ "version": "4.02",
  "notes": [
+  {
+   "version": "4.02",
+   "date": "2026-12-01",
+   "items": [
+    "Correction : si un fichier de données est momentanément introuvable (supprimé ailleurs, coupure réseau), l’enregistrement suivant réécrit la liste complète au lieu de ne garder que la fiche modifiée."
+   ]
+  },
   {
    "version": "4.01",
    "date": "2026-12-01",
@@ -140,13 +147,6 @@
    "items": [
     "Carburant : nouvel onglet « Remboursement TICPE ». Import des relevés gazole mensuels, gazole des tracteurs pleins faits en France (pompe du dépôt et cartes), montant par trimestre selon le taux saisi (€/hl).",
     "Export Excel : tableau croisé tracteurs × mois et tracteurs × site, détail des pleins retenus, pleins exclus et calcul."
-   ]
-  },
-  {
-   "version": "3.82",
-   "date": "2026-11-24",
-   "items": [
-    "Boutons plus sobres : rouge moins vif, un peu plus petits (le bandeau rouge ne change pas)."
    ]
   }
  ]
