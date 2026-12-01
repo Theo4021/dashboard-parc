@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v3.97",
- "version": "3.97",
+ "release": "2026.12.01-v3.98",
+ "version": "3.98",
  "notes": [
+  {
+   "version": "3.98",
+   "date": "2026-12-01",
+   "items": [
+    "Administration : nouvel onglet « Planning » qui regroupe les contrôles du planning (échéances à mettre à jour, écarts, tracteurs absents, fiches chauffeurs à vérifier, chauffeurs absents) et l’import du planning. Les pages Activité et Chauffeurs n’affichent plus ces encadrés."
+   ]
+  },
   {
    "version": "3.97",
    "date": "2026-12-01",
@@ -141,13 +148,6 @@
    "items": [
     "Bandeau « Nouvelle version disponible » quand une mise à jour est publiée, avec « Voir les nouveautés » et « Recharger ».",
     "Notes de version consultables à tout moment : cliquer sur le numéro de version en bas du menu."
-   ]
-  },
-  {
-   "version": "3.78",
-   "date": "2026-11-24",
-   "items": [
-    "Activité : « Sans exploitant » s’appelle désormais « Hors-parc »."
    ]
   }
  ]
