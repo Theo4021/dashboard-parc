@@ -1,7 +1,15 @@
 {
- "release": "2026.12.01-v3.95",
- "version": "3.95",
+ "release": "2026.12.01-v3.96",
+ "version": "3.96",
  "notes": [
+  {
+   "version": "3.96",
+   "date": "2026-12-01",
+   "items": [
+    "Le planning d’exploitation est la seule référence pour l’exploitant des véhicules (tracteurs et semis) : à l’import du planning, l’exploitant des échéances est mis à jour, et l’Activité, le TICPE et la fiche véhicule suivent le planning.",
+    "La fiche chauffeur ne modifie plus les échéances d’un véhicule du planning ; un bouton « Mettre à jour les échéances » (Activité) réaligne tout sur le planning."
+   ]
+  },
   {
    "version": "3.95",
    "date": "2026-12-01",
@@ -140,13 +148,6 @@
    "date": "2026-11-24",
    "items": [
     "Activité : l’affrètement et les tracteurs hors-parc ont leur propre tableau, séparé de celui des exploitants."
-   ]
-  },
-  {
-   "version": "3.76",
-   "date": "2026-11-24",
-   "items": [
-    "Activité : chiffre d’affaires exact au centime près (affichage et export Excel)."
    ]
   }
  ]
