@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v4.03",
- "version": "4.03",
+ "release": "2026.12.01-v4.04",
+ "version": "4.04",
  "notes": [
+  {
+   "version": "4.04",
+   "date": "2026-12-01",
+   "items": [
+    "Planning des vidanges : calendrier du mois. Cliquer sur un jour pour programmer une vidange (tracteur ou groupe frigo) ce jour-là ; cliquer sur une vidange pour changer sa date ou la retirer."
+   ]
+  },
   {
    "version": "4.03",
    "date": "2026-12-01",
@@ -139,13 +146,6 @@
    "date": "2026-11-24",
    "items": [
     "Remboursement TICPE : seul le gazole « Diesel » est compté ; le « Gasolie extra » (gazole premium en station) est exclu par prudence et affiché dans « Non retenu »."
-   ]
-  },
-  {
-   "version": "3.84",
-   "date": "2026-11-24",
-   "items": [
-    "Remboursement TICPE : les tracteurs sortis du parc depuis sont comptés pour les mois où ils roulaient (reconnus dans le relevé comme tracteurs de la même flotte). Réimportez les relevés déjà importés."
    ]
   }
  ]
