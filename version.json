@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v4.02",
- "version": "4.02",
+ "release": "2026.12.01-v4.03",
+ "version": "4.03",
  "notes": [
+  {
+   "version": "4.03",
+   "date": "2026-12-01",
+   "items": [
+    "Vidanges : nouveau sous-onglet « Planning ». Clic droit sur un tracteur ou une semi → « Planifier la vidange… » (date et note). Le planning liste les vidanges prévues par date, signale les dates dépassées ; la vidange enregistrée en sort toute seule."
+   ]
+  },
   {
    "version": "4.02",
    "date": "2026-12-01",
@@ -139,14 +146,6 @@
    "date": "2026-11-24",
    "items": [
     "Remboursement TICPE : les tracteurs sortis du parc depuis sont comptés pour les mois où ils roulaient (reconnus dans le relevé comme tracteurs de la même flotte). Réimportez les relevés déjà importés."
-   ]
-  },
-  {
-   "version": "3.83",
-   "date": "2026-11-24",
-   "items": [
-    "Carburant : nouvel onglet « Remboursement TICPE ». Import des relevés gazole mensuels, gazole des tracteurs pleins faits en France (pompe du dépôt et cartes), montant par trimestre selon le taux saisi (€/hl).",
-    "Export Excel : tableau croisé tracteurs × mois et tracteurs × site, détail des pleins retenus, pleins exclus et calcul."
    ]
   }
  ]
