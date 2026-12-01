@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v3.98",
- "version": "3.98",
+ "release": "2026.12.01-v3.99",
+ "version": "3.99",
  "notes": [
+  {
+   "version": "3.99",
+   "date": "2026-12-01",
+   "items": [
+    "Affectations : clic droit sur une affectation pour échanger le tracteur, la semi ou les deux avec un autre chauffeur, les donner (même à un chauffeur sans affectation) ou les libérer. Recherche du chauffeur, date du changement pour l’historique et aperçu avant de valider."
+   ]
+  },
   {
    "version": "3.98",
    "date": "2026-12-01",
@@ -140,14 +147,6 @@
    "date": "2026-11-24",
    "items": [
     "Activité : plus de barre de recherche sur les tableaux « Par exploitant » et « Affrètement et hors-parc » (elle reste sur « Par véhicule »)."
-   ]
-  },
-  {
-   "version": "3.79",
-   "date": "2026-11-24",
-   "items": [
-    "Bandeau « Nouvelle version disponible » quand une mise à jour est publiée, avec « Voir les nouveautés » et « Recharger ».",
-    "Notes de version consultables à tout moment : cliquer sur le numéro de version en bas du menu."
    ]
   }
  ]
