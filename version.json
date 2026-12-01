@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v4.04",
- "version": "4.04",
+ "release": "2026.12.01-v4.05",
+ "version": "4.05",
  "notes": [
+  {
+   "version": "4.05",
+   "date": "2026-12-01",
+   "items": [
+    "Listes de choix plus grandes (une dizaine de lignes, fenêtre plus large) pour programmer une vidange et pour échanger / donner un véhicule entre chauffeurs."
+   ]
+  },
   {
    "version": "4.04",
    "date": "2026-12-01",
@@ -139,13 +146,6 @@
    "date": "2026-11-24",
    "items": [
     "Remboursement TICPE : le « Gasolie extra » est de nouveau compté avec le « Diesel »."
-   ]
-  },
-  {
-   "version": "3.85",
-   "date": "2026-11-24",
-   "items": [
-    "Remboursement TICPE : seul le gazole « Diesel » est compté ; le « Gasolie extra » (gazole premium en station) est exclu par prudence et affiché dans « Non retenu »."
    ]
   }
  ]
