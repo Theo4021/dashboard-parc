@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v4.00",
- "version": "4.00",
+ "release": "2026.12.01-v4.01",
+ "version": "4.01",
  "notes": [
+  {
+   "version": "4.01",
+   "date": "2026-12-01",
+   "items": [
+    "Plusieurs utilisateurs : le dashboard ne relit plus que les fichiers qui ont changé (beaucoup moins de charge sur le dossier partagé), et deux postes qui enregistrent le même fichier au même instant passent l’un après l’autre au lieu de s’écraser."
+   ]
+  },
   {
    "version": "4.00",
    "date": "2026-12-01",
@@ -140,13 +147,6 @@
    "date": "2026-11-24",
    "items": [
     "Boutons plus sobres : rouge moins vif, un peu plus petits (le bandeau rouge ne change pas)."
-   ]
-  },
-  {
-   "version": "3.81",
-   "date": "2026-11-24",
-   "items": [
-    "Activité : le bouton « Importer l’export des trajets » est à gauche du choix du mois, juste au-dessus des indicateurs."
    ]
   }
  ]
