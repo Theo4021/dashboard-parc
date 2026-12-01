@@ -1,7 +1,14 @@
 {
- "release": "2026.12.01-v3.96",
- "version": "3.96",
+ "release": "2026.12.01-v3.97",
+ "version": "3.97",
  "notes": [
+  {
+   "version": "3.97",
+   "date": "2026-12-01",
+   "items": [
+    "Nouveau véhicule : le statut, le motif, la date et la note ne sont plus demandés à la création (ils restent dans la fiche d’un véhicule existant et au clic droit)."
+   ]
+  },
   {
    "version": "3.96",
    "date": "2026-12-01",
@@ -141,13 +148,6 @@
    "date": "2026-11-24",
    "items": [
     "Activité : « Sans exploitant » s’appelle désormais « Hors-parc »."
-   ]
-  },
-  {
-   "version": "3.77",
-   "date": "2026-11-24",
-   "items": [
-    "Activité : l’affrètement et les tracteurs hors-parc ont leur propre tableau, séparé de celui des exploitants."
    ]
   }
  ]
