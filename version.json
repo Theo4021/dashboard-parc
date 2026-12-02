@@ -1,7 +1,14 @@
 {
- "release": "2026.12.02-v4.07",
- "version": "4.07",
+ "release": "2026.12.02-v4.08",
+ "version": "4.08",
  "notes": [
+  {
+   "version": "4.08",
+   "date": "2026-12-02",
+   "items": [
+    "Activité : colonne « Totalisateur » retirée du tableau par véhicule (et de son export Excel)."
+   ]
+  },
   {
    "version": "4.07",
    "date": "2026-12-02",
@@ -141,14 +148,6 @@
    "date": "2026-11-25",
    "items": [
     "Correction : l’import d’un gros relevé gazole (ou d’une grosse activité) n’est plus bloqué par « Impossible de conserver une copie de récupération sur ce poste ». La copie de sécurité des gros fichiers est rangée dans la base du navigateur, beaucoup plus grande."
-   ]
-  },
-  {
-   "version": "3.88",
-   "date": "2026-11-24",
-   "items": [
-    "Véhicules : statut « Immobilisé » (temporaire) ou « Inactif » (définitif) dans la fiche du véhicule, avec motif, date et note.",
-    "Un véhicule inactif n’a plus d’alertes d’entretien, est masqué de la liste du parc (filtre « Inactifs ») et ne peut plus être affecté ; son historique reste consultable. Bouton « Réactiver » sur sa fiche."
    ]
   }
  ]
