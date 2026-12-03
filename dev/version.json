@@ -1,7 +1,14 @@
 {
- "release": "2026.12.03-v4.13",
- "version": "4.13",
+ "release": "2026.12.03-v4.14",
+ "version": "4.14",
  "notes": [
+  {
+   "version": "4.14",
+   "date": "2026-12-03",
+   "items": [
+    "Choix du service : les tuiles n’affichent plus que l’icône, le nom du service et son état (plus de petite description)."
+   ]
+  },
   {
    "version": "4.13",
    "date": "2026-12-03",
@@ -142,13 +149,6 @@
    "items": [
     "Suivi technique : nouvel onglet « Hayon » (vérification générale périodique des hayons élévateurs), lu dans l’onglet « hayon » du tableau Excel des échéances : échéance, marque - modèle, conducteur, renseignements RDV.",
     "Les hayons ont leurs alertes, leur place dans le calendrier (lettre H) et dans la fiche du véhicule, comme les autres contrôles."
-   ]
-  },
-  {
-   "version": "3.94",
-   "date": "2026-12-01",
-   "items": [
-    "Liaison avec le tableau Excel des échéances : la colonne « Exploitant » du tableau est ignorée. L’exploitant des échéances vient des fiches chauffeurs et du planning, et n’est plus écrasé à chaque lecture du tableau."
    ]
   }
  ]
