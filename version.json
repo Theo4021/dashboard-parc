@@ -1,7 +1,52 @@
 {
- "release": "2026.12.02-v4.08",
- "version": "4.08",
+ "release": "2026.12.03-v4.14",
+ "version": "4.14",
  "notes": [
+  {
+   "version": "4.14",
+   "date": "2026-12-03",
+   "items": [
+    "Choix du service : les tuiles n’affichent plus que l’icône, le nom du service et son état (plus de petite description)."
+   ]
+  },
+  {
+   "version": "4.13",
+   "date": "2026-12-03",
+   "items": [
+    "Dossier du véhicule : nouveau bloc « Identification » en haut à gauche avec la marque, le n° de châssis et la date de 1re immatriculation (bouton « Compléter » si rien n’est renseigné)."
+   ]
+  },
+  {
+   "version": "4.12",
+   "date": "2026-12-03",
+   "items": [
+    "Véhicules : trois nouvelles lignes dans la fiche et à la création — marque, n° de châssis et date de 1re immatriculation (carte grise). La marque s’affiche dans l’en-tête du dossier et sur la fiche imprimée.",
+    "Fichier complement_vehicules.json déposé dans Data : les tracteurs du parc sont complétés automatiquement à la connexion (cases vides seulement) ; un nouveau véhicule dont l’immatriculation y figure est pré-rempli."
+   ]
+  },
+  {
+   "version": "4.11",
+   "date": "2026-12-03",
+   "items": [
+    "Page « Services » : titre « Choisissez un service » à la place de « Bonjour … »."
+   ]
+  },
+  {
+   "version": "4.10",
+   "date": "2026-12-03",
+   "items": [
+    "Nouvelle page d’arrivée « Services » : on choisit le service dans lequel on travaille. Parc aujourd’hui ; Administration, Finance et QHSE arrivent bientôt.",
+    "Dans le Parc, « Tous les services » (en haut du menu) ou le logo ramènent au choix du service. Option « Ouvrir directement le Parc au démarrage » pour ceux qui n’utilisent que le Parc.",
+    "Le menu « Administration » du dashboard (journal, utilisateurs, sauvegardes…) s’appelle désormais « Paramètres »."
+   ]
+  },
+  {
+   "version": "4.09",
+   "date": "2026-12-03",
+   "items": [
+    "Version développeur (adresse …/dev/Dashboard.html) : pour essayer les nouveautés avant de les mettre pour tout le monde. Bandeau orange, données d’essai dans une copie « Data_dev » (le vrai dossier Data est refusé), mémoire du navigateur séparée, mise à jour du dossier partagé désactivée."
+   ]
+  },
   {
    "version": "4.08",
    "date": "2026-12-02",
@@ -104,50 +149,6 @@
    "items": [
     "Suivi technique : nouvel onglet « Hayon » (vérification générale périodique des hayons élévateurs), lu dans l’onglet « hayon » du tableau Excel des échéances : échéance, marque - modèle, conducteur, renseignements RDV.",
     "Les hayons ont leurs alertes, leur place dans le calendrier (lettre H) et dans la fiche du véhicule, comme les autres contrôles."
-   ]
-  },
-  {
-   "version": "3.94",
-   "date": "2026-12-01",
-   "items": [
-    "Liaison avec le tableau Excel des échéances : la colonne « Exploitant » du tableau est ignorée. L’exploitant des échéances vient des fiches chauffeurs et du planning, et n’est plus écrasé à chaque lecture du tableau."
-   ]
-  },
-  {
-   "version": "3.93",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : on choisit directement le dossier « Amendes scannées » (lien sur la page Amendes), sans passer par le dossier du rapport des heures."
-   ]
-  },
-  {
-   "version": "3.92",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : le dossier OneDrive « Rapports heures » se choisit directement depuis la page Amendes (lien dans la ligne d’état). Le choix fait dans la version X: n’était pas connu du site."
-   ]
-  },
-  {
-   "version": "3.91",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : plusieurs scans arrivés en même temps sont proposés un par un, avec le nombre en attente ; un fichier encore en cours de synchronisation OneDrive ne bloque plus les autres.",
-    "Accès au dossier OneDrive perdu (navigateur fermé) : un bandeau « Autoriser » s’affiche au lieu d’un échec silencieux ; l’état des scans est visible sur la page Amendes."
-   ]
-  },
-  {
-   "version": "3.90",
-   "date": "2026-11-25",
-   "items": [
-    "Chauffeurs : l’exploitant des fiches est comparé au planning importé (Activité) ; les fiches différentes ou vides sont listées, avec « Appliquer » ou « Tout appliquer ».",
-    "Quand l’exploitant d’un chauffeur change, celui des échéances de son tracteur et de sa semi est mis à jour (après confirmation ; un véhicule partagé avec un autre exploitant n’est pas modifié)."
-   ]
-  },
-  {
-   "version": "3.89",
-   "date": "2026-11-25",
-   "items": [
-    "Correction : l’import d’un gros relevé gazole (ou d’une grosse activité) n’est plus bloqué par « Impossible de conserver une copie de récupération sur ce poste ». La copie de sécurité des gros fichiers est rangée dans la base du navigateur, beaucoup plus grande."
    ]
   }
  ]
