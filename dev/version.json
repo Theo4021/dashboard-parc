@@ -1,7 +1,14 @@
 {
- "release": "2026.12.03-v4.10",
- "version": "4.10",
+ "release": "2026.12.03-v4.11",
+ "version": "4.11",
  "notes": [
+  {
+   "version": "4.11",
+   "date": "2026-12-03",
+   "items": [
+    "Page « Services » : titre « Choisissez un service » à la place de « Bonjour … »."
+   ]
+  },
   {
    "version": "4.10",
    "date": "2026-12-03",
@@ -141,14 +148,6 @@
    "date": "2026-11-26",
    "items": [
     "Amendes scannées : le dossier OneDrive « Rapports heures » se choisit directement depuis la page Amendes (lien dans la ligne d’état). Le choix fait dans la version X: n’était pas connu du site."
-   ]
-  },
-  {
-   "version": "3.91",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : plusieurs scans arrivés en même temps sont proposés un par un, avec le nombre en attente ; un fichier encore en cours de synchronisation OneDrive ne bloque plus les autres.",
-    "Accès au dossier OneDrive perdu (navigateur fermé) : un bandeau « Autoriser » s’affiche au lieu d’un échec silencieux ; l’état des scans est visible sur la page Amendes."
    ]
   }
  ]
