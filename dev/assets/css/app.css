@@ -705,3 +705,20 @@ body.white-mode .sup-granjon { color: #1f7a4c; } body.white-mode .sup-f3c { colo
 .hours-row .hours-group { grid-column: 1 / -1; }
 .hours-group summary { cursor: pointer; color: var(--muted); font-size: 12px; }
 #hoursDialog > .hours-group { padding: 8px 0; }
+body.on-services .sidebar { display: none; }
+body.on-services .main { left: 0; }
+body.on-services .menu-toggle { visibility: hidden; }
+.svc-home { max-width: 1000px; margin: 0 auto; padding: 48px 20px 40px; display: flex; flex-direction: column; gap: 26px; }
+.svc-head h1 { margin: 0 0 6px; font-size: 26px; }
+.svc-head p { margin: 0; }
+.svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.svc-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; text-align: left; padding: 22px; min-height: 190px;
+background: var(--panel); color: inherit; font: inherit; border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.svc-tile:hover:not(:disabled) { border-color: var(--red); box-shadow: var(--shadow); transform: translateY(-2px); }
+.svc-tile .ico { width: 30px; height: 30px; color: var(--red); }
+.svc-tile h2 { margin: 0; font-size: 20px; }
+.svc-tile p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.svc-tile .svc-foot { margin-top: auto; }
+.svc-tile.soon { cursor: default; opacity: .62; }
+.svc-tile.soon .ico { color: var(--muted); }
+.svc-start { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); cursor: pointer; }

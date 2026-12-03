@@ -1,7 +1,16 @@
 {
- "release": "2026.12.03-v4.09",
- "version": "4.09",
+ "release": "2026.12.03-v4.10",
+ "version": "4.10",
  "notes": [
+  {
+   "version": "4.10",
+   "date": "2026-12-03",
+   "items": [
+    "Nouvelle page d’arrivée « Services » : on choisit le service dans lequel on travaille. Parc aujourd’hui ; Administration, Finance et QHSE arrivent bientôt.",
+    "Dans le Parc, « Tous les services » (en haut du menu) ou le logo ramènent au choix du service. Option « Ouvrir directement le Parc au démarrage » pour ceux qui n’utilisent que le Parc.",
+    "Le menu « Administration » du dashboard (journal, utilisateurs, sauvegardes…) s’appelle désormais « Paramètres »."
+   ]
+  },
   {
    "version": "4.09",
    "date": "2026-12-03",
@@ -140,14 +149,6 @@
    "items": [
     "Amendes scannées : plusieurs scans arrivés en même temps sont proposés un par un, avec le nombre en attente ; un fichier encore en cours de synchronisation OneDrive ne bloque plus les autres.",
     "Accès au dossier OneDrive perdu (navigateur fermé) : un bandeau « Autoriser » s’affiche au lieu d’un échec silencieux ; l’état des scans est visible sur la page Amendes."
-   ]
-  },
-  {
-   "version": "3.90",
-   "date": "2026-11-25",
-   "items": [
-    "Chauffeurs : l’exploitant des fiches est comparé au planning importé (Activité) ; les fiches différentes ou vides sont listées, avec « Appliquer » ou « Tout appliquer ».",
-    "Quand l’exploitant d’un chauffeur change, celui des échéances de son tracteur et de sa semi est mis à jour (après confirmation ; un véhicule partagé avec un autre exploitant n’est pas modifié)."
    ]
   }
  ]
