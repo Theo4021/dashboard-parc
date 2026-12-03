@@ -1,0 +1,154 @@
+{
+ "release": "2026.12.03-v4.09",
+ "version": "4.09",
+ "notes": [
+  {
+   "version": "4.09",
+   "date": "2026-12-03",
+   "items": [
+    "Version développeur (adresse …/dev/Dashboard.html) : pour essayer les nouveautés avant de les mettre pour tout le monde. Bandeau orange, données d’essai dans une copie « Data_dev » (le vrai dossier Data est refusé), mémoire du navigateur séparée, mise à jour du dossier partagé désactivée."
+   ]
+  },
+  {
+   "version": "4.08",
+   "date": "2026-12-02",
+   "items": [
+    "Activité : colonne « Totalisateur » retirée du tableau par véhicule (et de son export Excel)."
+   ]
+  },
+  {
+   "version": "4.07",
+   "date": "2026-12-02",
+   "items": [
+    "Activité : bouton « Importer les km Scania » (export Scania « Vue d’ensemble mois », par exemple 202611_Mois.xlsx). Les kilomètres réellement roulés par chaque tracteur remplacent ceux des trajets de l’export, qui oublient les trajets à vide.",
+    "Tableau par véhicule : colonnes « Km des trajets » et « Totalisateur » ; un tracteur du relevé sans trajet apparaît avec ses kilomètres. Tracteurs absents du relevé et affrètement : kilomètres des trajets, comme avant.",
+    "Journal (Administration) : le départ d’un chauffeur s’affiche « Départ enregistré le … » au lieu de « [object Object] »."
+   ]
+  },
+  {
+   "version": "4.06",
+   "date": "2026-12-01",
+   "items": [
+    "Vue d’ensemble de l’entretien : « Liste » remplacée par « Planning ». Cliquez sur un jour pour programmer un passage (mines, tachygraphe, limiteur, confinement, sanitaire, hayon) ou une vidange ; cliquez sur une intervention pour changer sa date ou la retirer.",
+    "Onglets Mines, Tachygraphe, Limiteur, Confinement, Sanitaire et Hayon : colonne « Prévue » et clic droit « Planifier le passage… ».",
+    "Quand le contrôle est enregistré (nouvelle date sur la fiche ou dans le fichier Excel), le passage sort du planning."
+   ]
+  },
+  {
+   "version": "4.05",
+   "date": "2026-12-01",
+   "items": [
+    "Listes de choix plus grandes (une dizaine de lignes, fenêtre plus large) pour programmer une vidange et pour échanger / donner un véhicule entre chauffeurs."
+   ]
+  },
+  {
+   "version": "4.04",
+   "date": "2026-12-01",
+   "items": [
+    "Planning des vidanges : calendrier du mois. Cliquer sur un jour pour programmer une vidange (tracteur ou groupe frigo) ce jour-là ; cliquer sur une vidange pour changer sa date ou la retirer."
+   ]
+  },
+  {
+   "version": "4.03",
+   "date": "2026-12-01",
+   "items": [
+    "Vidanges : nouveau sous-onglet « Planning ». Clic droit sur un tracteur ou une semi → « Planifier la vidange… » (date et note). Le planning liste les vidanges prévues par date, signale les dates dépassées ; la vidange enregistrée en sort toute seule."
+   ]
+  },
+  {
+   "version": "4.02",
+   "date": "2026-12-01",
+   "items": [
+    "Correction : si un fichier de données est momentanément introuvable (supprimé ailleurs, coupure réseau), l’enregistrement suivant réécrit la liste complète au lieu de ne garder que la fiche modifiée."
+   ]
+  },
+  {
+   "version": "4.01",
+   "date": "2026-12-01",
+   "items": [
+    "Plusieurs utilisateurs : le dashboard ne relit plus que les fichiers qui ont changé (beaucoup moins de charge sur le dossier partagé), et deux postes qui enregistrent le même fichier au même instant passent l’un après l’autre au lieu de s’écraser."
+   ]
+  },
+  {
+   "version": "4.00",
+   "date": "2026-12-01",
+   "items": [
+    "Affectations : bouton « Échanger » retiré ; les échanges se font au clic droit sur une affectation."
+   ]
+  },
+  {
+   "version": "3.99",
+   "date": "2026-12-01",
+   "items": [
+    "Affectations : clic droit sur une affectation pour échanger le tracteur, la semi ou les deux avec un autre chauffeur, les donner (même à un chauffeur sans affectation) ou les libérer. Recherche du chauffeur, date du changement pour l’historique et aperçu avant de valider."
+   ]
+  },
+  {
+   "version": "3.98",
+   "date": "2026-12-01",
+   "items": [
+    "Administration : nouvel onglet « Planning » qui regroupe les contrôles du planning (échéances à mettre à jour, écarts, tracteurs absents, fiches chauffeurs à vérifier, chauffeurs absents) et l’import du planning. Les pages Activité et Chauffeurs n’affichent plus ces encadrés."
+   ]
+  },
+  {
+   "version": "3.97",
+   "date": "2026-12-01",
+   "items": [
+    "Nouveau véhicule : le statut, le motif, la date et la note ne sont plus demandés à la création (ils restent dans la fiche d’un véhicule existant et au clic droit)."
+   ]
+  },
+  {
+   "version": "3.96",
+   "date": "2026-12-01",
+   "items": [
+    "Le planning d’exploitation est la seule référence pour l’exploitant des véhicules (tracteurs et semis) : à l’import du planning, l’exploitant des échéances est mis à jour, et l’Activité, le TICPE et la fiche véhicule suivent le planning.",
+    "La fiche chauffeur ne modifie plus les échéances d’un véhicule du planning ; un bouton « Mettre à jour les échéances » (Activité) réaligne tout sur le planning."
+   ]
+  },
+  {
+   "version": "3.95",
+   "date": "2026-12-01",
+   "items": [
+    "Suivi technique : nouvel onglet « Hayon » (vérification générale périodique des hayons élévateurs), lu dans l’onglet « hayon » du tableau Excel des échéances : échéance, marque - modèle, conducteur, renseignements RDV.",
+    "Les hayons ont leurs alertes, leur place dans le calendrier (lettre H) et dans la fiche du véhicule, comme les autres contrôles."
+   ]
+  },
+  {
+   "version": "3.94",
+   "date": "2026-12-01",
+   "items": [
+    "Liaison avec le tableau Excel des échéances : la colonne « Exploitant » du tableau est ignorée. L’exploitant des échéances vient des fiches chauffeurs et du planning, et n’est plus écrasé à chaque lecture du tableau."
+   ]
+  },
+  {
+   "version": "3.93",
+   "date": "2026-11-26",
+   "items": [
+    "Amendes scannées : on choisit directement le dossier « Amendes scannées » (lien sur la page Amendes), sans passer par le dossier du rapport des heures."
+   ]
+  },
+  {
+   "version": "3.92",
+   "date": "2026-11-26",
+   "items": [
+    "Amendes scannées : le dossier OneDrive « Rapports heures » se choisit directement depuis la page Amendes (lien dans la ligne d’état). Le choix fait dans la version X: n’était pas connu du site."
+   ]
+  },
+  {
+   "version": "3.91",
+   "date": "2026-11-26",
+   "items": [
+    "Amendes scannées : plusieurs scans arrivés en même temps sont proposés un par un, avec le nombre en attente ; un fichier encore en cours de synchronisation OneDrive ne bloque plus les autres.",
+    "Accès au dossier OneDrive perdu (navigateur fermé) : un bandeau « Autoriser » s’affiche au lieu d’un échec silencieux ; l’état des scans est visible sur la page Amendes."
+   ]
+  },
+  {
+   "version": "3.90",
+   "date": "2026-11-25",
+   "items": [
+    "Chauffeurs : l’exploitant des fiches est comparé au planning importé (Activité) ; les fiches différentes ou vides sont listées, avec « Appliquer » ou « Tout appliquer ».",
+    "Quand l’exploitant d’un chauffeur change, celui des échéances de son tracteur et de sa semi est mis à jour (après confirmation ; un véhicule partagé avec un autre exploitant n’est pas modifié)."
+   ]
+  }
+ ]
+}
