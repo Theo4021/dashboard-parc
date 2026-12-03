@@ -1,7 +1,14 @@
 {
- "release": "2026.12.03-v4.12",
- "version": "4.12",
+ "release": "2026.12.03-v4.13",
+ "version": "4.13",
  "notes": [
+  {
+   "version": "4.13",
+   "date": "2026-12-03",
+   "items": [
+    "Dossier du véhicule : nouveau bloc « Identification » en haut à gauche avec la marque, le n° de châssis et la date de 1re immatriculation (bouton « Compléter » si rien n’est renseigné)."
+   ]
+  },
   {
    "version": "4.12",
    "date": "2026-12-03",
@@ -142,13 +149,6 @@
    "date": "2026-12-01",
    "items": [
     "Liaison avec le tableau Excel des échéances : la colonne « Exploitant » du tableau est ignorée. L’exploitant des échéances vient des fiches chauffeurs et du planning, et n’est plus écrasé à chaque lecture du tableau."
-   ]
-  },
-  {
-   "version": "3.93",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : on choisit directement le dossier « Amendes scannées » (lien sur la page Amendes), sans passer par le dossier du rapport des heures."
    ]
   }
  ]
