@@ -1,7 +1,15 @@
 {
- "release": "2026.12.03-v4.11",
- "version": "4.11",
+ "release": "2026.12.03-v4.12",
+ "version": "4.12",
  "notes": [
+  {
+   "version": "4.12",
+   "date": "2026-12-03",
+   "items": [
+    "Véhicules : trois nouvelles lignes dans la fiche et à la création — marque, n° de châssis et date de 1re immatriculation (carte grise). La marque s’affiche dans l’en-tête du dossier et sur la fiche imprimée.",
+    "Fichier complement_vehicules.json déposé dans Data : les tracteurs du parc sont complétés automatiquement à la connexion (cases vides seulement) ; un nouveau véhicule dont l’immatriculation y figure est pré-rempli."
+   ]
+  },
   {
    "version": "4.11",
    "date": "2026-12-03",
@@ -141,13 +149,6 @@
    "date": "2026-11-26",
    "items": [
     "Amendes scannées : on choisit directement le dossier « Amendes scannées » (lien sur la page Amendes), sans passer par le dossier du rapport des heures."
-   ]
-  },
-  {
-   "version": "3.92",
-   "date": "2026-11-26",
-   "items": [
-    "Amendes scannées : le dossier OneDrive « Rapports heures » se choisit directement depuis la page Amendes (lien dans la ligne d’état). Le choix fait dans la version X: n’était pas connu du site."
    ]
   }
  ]
