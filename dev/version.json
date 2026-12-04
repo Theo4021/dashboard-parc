@@ -1,7 +1,14 @@
 {
- "release": "2026.12.04-v4.16",
- "version": "4.16",
+ "release": "2026.12.04-v4.17",
+ "version": "4.17",
  "notes": [
+  {
+   "version": "4.17",
+   "date": "2026-12-04",
+   "items": [
+    "Calendrier du service : clic droit sur une absence (dans le calendrier, la liste ou l’accueil) pour la modifier, la supprimer ou en poser une autre ; clic droit sur un jour libre pour y poser une absence."
+   ]
+  },
   {
    "version": "4.16",
    "date": "2026-12-04",
@@ -142,13 +149,6 @@
    "date": "2026-12-01",
    "items": [
     "Administration : nouvel onglet « Planning » qui regroupe les contrôles du planning (échéances à mettre à jour, écarts, tracteurs absents, fiches chauffeurs à vérifier, chauffeurs absents) et l’import du planning. Les pages Activité et Chauffeurs n’affichent plus ces encadrés."
-   ]
-  },
-  {
-   "version": "3.97",
-   "date": "2026-12-01",
-   "items": [
-    "Nouveau véhicule : le statut, le motif, la date et la note ne sont plus demandés à la création (ils restent dans la fiche d’un véhicule existant et au clic droit)."
    ]
   }
  ]
