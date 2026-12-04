@@ -1,7 +1,16 @@
 {
- "release": "2026.12.03-v4.14",
- "version": "4.14",
+ "release": "2026.12.04-v4.15",
+ "version": "4.15",
  "notes": [
+  {
+   "version": "4.15",
+   "date": "2026-12-04",
+   "items": [
+    "Nouveau : « Calendrier du service » dans le menu, pour poser ses congés et absences (congés payés, RTT, récupération, formation, maladie…), demi-journées comprises. Un clic sur un jour du calendrier pour poser, sur un nom pour modifier ou supprimer.",
+    "Les jours ouvrés et le jour de retour sont calculés automatiquement (week-ends et jours fériés exclus).",
+    "Accueil : la carte « Activité récente » est remplacée par le calendrier du service (qui est absent aujourd’hui, absences des 30 prochains jours). Le journal reste dans les Paramètres."
+   ]
+  },
   {
    "version": "4.14",
    "date": "2026-12-03",
@@ -141,14 +150,6 @@
    "items": [
     "Le planning d’exploitation est la seule référence pour l’exploitant des véhicules (tracteurs et semis) : à l’import du planning, l’exploitant des échéances est mis à jour, et l’Activité, le TICPE et la fiche véhicule suivent le planning.",
     "La fiche chauffeur ne modifie plus les échéances d’un véhicule du planning ; un bouton « Mettre à jour les échéances » (Activité) réaligne tout sur le planning."
-   ]
-  },
-  {
-   "version": "3.95",
-   "date": "2026-12-01",
-   "items": [
-    "Suivi technique : nouvel onglet « Hayon » (vérification générale périodique des hayons élévateurs), lu dans l’onglet « hayon » du tableau Excel des échéances : échéance, marque - modèle, conducteur, renseignements RDV.",
-    "Les hayons ont leurs alertes, leur place dans le calendrier (lettre H) et dans la fiche du véhicule, comme les autres contrôles."
    ]
   }
  ]
