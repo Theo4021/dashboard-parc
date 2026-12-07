@@ -725,3 +725,4 @@ background: var(--panel); color: inherit; font: inherit; border: 1px solid var(-
 .svc-tile.soon .ico { color: var(--muted); }
 .svc-start { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); cursor: pointer; }
 .conges-actions { position: relative; top: 8px; }
+.text-soon { color: var(--orange); font-weight: 500; } .text-ok { color: var(--green); }
