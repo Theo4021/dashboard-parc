@@ -1,7 +1,14 @@
 {
- "release": "2026.12.07-v4.21",
- "version": "4.21",
+ "release": "2026.12.07-v4.22",
+ "version": "4.22",
  "notes": [
+  {
+   "version": "4.22",
+   "date": "2026-12-07",
+   "items": [
+    "Calendrier (Vue d’ensemble et planning des vidanges) : la fenêtre « Programmer » est simplifiée. On choisit d’abord QUOI (Garage, Vidange, Groupe frigo, Mines, Tachygraphe…), puis le véhicule dans une liste avec une seule ligne par véhicule. Le dernier choix est retenu."
+   ]
+  },
   {
    "version": "4.21",
    "date": "2026-12-07",
@@ -144,13 +151,6 @@
    "date": "2026-12-01",
    "items": [
     "Vidanges : nouveau sous-onglet « Planning ». Clic droit sur un tracteur ou une semi → « Planifier la vidange… » (date et note). Le planning liste les vidanges prévues par date, signale les dates dépassées ; la vidange enregistrée en sort toute seule."
-   ]
-  },
-  {
-   "version": "4.02",
-   "date": "2026-12-01",
-   "items": [
-    "Correction : si un fichier de données est momentanément introuvable (supprimé ailleurs, coupure réseau), l’enregistrement suivant réécrit la liste complète au lieu de ne garder que la fiche modifiée."
    ]
   }
  ]
