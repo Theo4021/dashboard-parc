@@ -523,7 +523,7 @@ body { overflow: visible; background: #fff; color: #000; }
 .cal-more:hover { color: var(--text); text-decoration: underline; }
 .cal-legend { margin: 0; }
 .plan-day { cursor: pointer; } .plan-day:hover { background: var(--panel2); }
-.kind-oil b { background: var(--c-mines); } .kind-reefer b { background: var(--c-limiteur); }
+.kind-oil b { background: var(--c-mines); } .kind-reefer b { background: var(--c-limiteur); } .kind-garage b { background: #6b7280; }
 @media (max-width: 900px) { .cal-day { min-height: 80px; } .cal-item { font-size: 11px; } .cal-head { font-size: 10px; padding: 4px; } }
 .excel-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: var(--radius); padding: 10px 14px; }
 .excel-link p { margin: 2px 0 0; }
