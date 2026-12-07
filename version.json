@@ -1,7 +1,15 @@
 {
- "release": "2026.12.07-v4.19",
- "version": "4.19",
+ "release": "2026.12.07-v4.20",
+ "version": "4.20",
  "notes": [
+  {
+   "version": "4.20",
+   "date": "2026-12-07",
+   "items": [
+    "Vidanges : les porteurs reviennent dans le suivi des groupes frigo (onglet « Semis et porteurs »). Chaque porteur du parc reçoit une ligne « À compléter » s’il n’en a pas ; les anciennes lignes des porteurs réapparaissent telles qu’elles étaient.",
+    "Import des heures TK / Carrier, saisie et alertes : les porteurs sont traités comme les semis."
+   ]
+  },
   {
    "version": "4.19",
    "date": "2026-12-07",
@@ -142,13 +150,6 @@
    "date": "2026-12-01",
    "items": [
     "Plusieurs utilisateurs : le dashboard ne relit plus que les fichiers qui ont changé (beaucoup moins de charge sur le dossier partagé), et deux postes qui enregistrent le même fichier au même instant passent l’un après l’autre au lieu de s’écraser."
-   ]
-  },
-  {
-   "version": "4.00",
-   "date": "2026-12-01",
-   "items": [
-    "Affectations : bouton « Échanger » retiré ; les échanges se font au clic droit sur une affectation."
    ]
   }
  ]
