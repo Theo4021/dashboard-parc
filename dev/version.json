@@ -1,7 +1,15 @@
 {
- "release": "2026.12.08-v4.29",
- "version": "4.29",
+ "release": "2026.12.08-v4.30",
+ "version": "4.30",
  "notes": [
+  {
+   "version": "4.30",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau tableau « Par affréteur » (trajets, commandes, km, CA facturé, € / km, part de l’affrètement, évolution). Un clic sur un affréteur affiche ses trajets.",
+    "Le nom de l’affréteur est lu dans l’export des trajets à partir de cette version : réimportez l’export des mois déjà importés pour les voir (les trajets du mois sont remplacés, sans doublon)."
+   ]
+  },
   {
    "version": "4.29",
    "date": "2026-12-08",
@@ -145,15 +153,6 @@
    "date": "2026-12-03",
    "items": [
     "Page « Services » : titre « Choisissez un service » à la place de « Bonjour … »."
-   ]
-  },
-  {
-   "version": "4.10",
-   "date": "2026-12-03",
-   "items": [
-    "Nouvelle page d’arrivée « Services » : on choisit le service dans lequel on travaille. Parc aujourd’hui ; Administration, Finance et QHSE arrivent bientôt.",
-    "Dans le Parc, « Tous les services » (en haut du menu) ou le logo ramènent au choix du service. Option « Ouvrir directement le Parc au démarrage » pour ceux qui n’utilisent que le Parc.",
-    "Le menu « Administration » du dashboard (journal, utilisateurs, sauvegardes…) s’appelle désormais « Paramètres »."
    ]
   }
  ]
