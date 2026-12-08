@@ -1,7 +1,16 @@
 {
- "release": "2026.12.08-v4.26",
- "version": "4.26",
+ "release": "2026.12.08-v4.27",
+ "version": "4.27",
  "notes": [
+  {
+   "version": "4.27",
+   "date": "2026-12-08",
+   "items": [
+    "Planning : quand on programme une vidange, on choisit « Intermédiaire » ou « Totale » (le bon type est proposé : après une totale vient une intermédiaire, et inversement).",
+    "Le jour de la vidange programmée, le km du dernier passage au garage (et de la grosse vidange si c’est une totale) est mis à jour tout seul avec le kilométrage Transics de ce jour-là, et la vidange sort du planning.",
+    "Dossier du véhicule : « Km actuel » affiche seulement le chiffre."
+   ]
+  },
   {
    "version": "4.26",
    "date": "2026-12-08",
@@ -142,15 +151,6 @@
    "date": "2026-12-02",
    "items": [
     "Activité : colonne « Totalisateur » retirée du tableau par véhicule (et de son export Excel)."
-   ]
-  },
-  {
-   "version": "4.07",
-   "date": "2026-12-02",
-   "items": [
-    "Activité : bouton « Importer les km Scania » (export Scania « Vue d’ensemble mois », par exemple 202611_Mois.xlsx). Les kilomètres réellement roulés par chaque tracteur remplacent ceux des trajets de l’export, qui oublient les trajets à vide.",
-    "Tableau par véhicule : colonnes « Km des trajets » et « Totalisateur » ; un tracteur du relevé sans trajet apparaît avec ses kilomètres. Tracteurs absents du relevé et affrètement : kilomètres des trajets, comme avant.",
-    "Journal (Administration) : le départ d’un chauffeur s’affiche « Départ enregistré le … » au lieu de « [object Object] »."
    ]
   }
  ]
