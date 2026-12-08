@@ -1,7 +1,15 @@
 {
- "release": "2026.12.08-v4.34",
- "version": "4.34",
+ "release": "2026.12.08-v4.35",
+ "version": "4.35",
  "notes": [
+  {
+   "version": "4.35",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau sous-onglet « Chauffeurs / véhicules » avec les statistiques du mois d’après les rapports TX-REPORT : chauffeurs actifs, tracteurs utilisés, jours de travail, tracteurs en service par jour, tracteurs partagés, évolution mois par mois.",
+    "Tableaux par type de chauffeur (national, régional, jockey), par chauffeur (jours, tracteurs différents, tracteur principal, changements de tracteur) et par tracteur (jours utilisés, jours sans chauffeur, chauffeur principal). Un clic ouvre le détail jour par jour."
+   ]
+  },
   {
    "version": "4.34",
    "date": "2026-12-08",
@@ -148,13 +156,6 @@
     "Nouveau : « Calendrier du service » dans le menu, pour poser ses congés et absences (congés payés, RTT, récupération, formation, maladie…), demi-journées comprises. Un clic sur un jour du calendrier pour poser, sur un nom pour modifier ou supprimer.",
     "Les jours ouvrés et le jour de retour sont calculés automatiquement (week-ends et jours fériés exclus).",
     "Accueil : la carte « Activité récente » est remplacée par le calendrier du service (qui est absent aujourd’hui, absences des 30 prochains jours). Le journal reste dans les Paramètres."
-   ]
-  },
-  {
-   "version": "4.14",
-   "date": "2026-12-03",
-   "items": [
-    "Choix du service : les tuiles n’affichent plus que l’icône, le nom du service et son état (plus de petite description)."
    ]
   }
  ]
