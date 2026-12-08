@@ -1,7 +1,15 @@
 {
- "release": "2026.12.08-v4.25",
- "version": "4.25",
+ "release": "2026.12.08-v4.26",
+ "version": "4.26",
  "notes": [
+  {
+   "version": "4.26",
+   "date": "2026-12-08",
+   "items": [
+    "Véhicules : nouvelle colonne « Km actuel » dans la liste du parc (relevé Transics de la nuit, sinon km saisi dans les vidanges).",
+    "Dossier du véhicule : nouveau bloc « Kilométrage » avec le km actuel, la moyenne par jour, les km des 7 derniers jours et un calendrier pour voir les km d’un jour précis."
+   ]
+  },
   {
    "version": "4.25",
    "date": "2026-12-08",
@@ -143,15 +151,6 @@
     "Activité : bouton « Importer les km Scania » (export Scania « Vue d’ensemble mois », par exemple 202611_Mois.xlsx). Les kilomètres réellement roulés par chaque tracteur remplacent ceux des trajets de l’export, qui oublient les trajets à vide.",
     "Tableau par véhicule : colonnes « Km des trajets » et « Totalisateur » ; un tracteur du relevé sans trajet apparaît avec ses kilomètres. Tracteurs absents du relevé et affrètement : kilomètres des trajets, comme avant.",
     "Journal (Administration) : le départ d’un chauffeur s’affiche « Départ enregistré le … » au lieu de « [object Object] »."
-   ]
-  },
-  {
-   "version": "4.06",
-   "date": "2026-12-01",
-   "items": [
-    "Vue d’ensemble de l’entretien : « Liste » remplacée par « Planning ». Cliquez sur un jour pour programmer un passage (mines, tachygraphe, limiteur, confinement, sanitaire, hayon) ou une vidange ; cliquez sur une intervention pour changer sa date ou la retirer.",
-    "Onglets Mines, Tachygraphe, Limiteur, Confinement, Sanitaire et Hayon : colonne « Prévue » et clic droit « Planifier le passage… ».",
-    "Quand le contrôle est enregistré (nouvelle date sur la fiche ou dans le fichier Excel), le passage sort du planning."
    ]
   }
  ]
