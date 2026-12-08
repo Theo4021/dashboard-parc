@@ -1,12 +1,12 @@
 {
- "release": "2026.12.08-v4.31",
- "version": "4.31",
+ "release": "2026.12.08-v4.32",
+ "version": "4.32",
  "notes": [
   {
-   "version": "4.31",
+   "version": "4.32",
    "date": "2026-12-08",
    "items": [
-    "Administration : nouvel onglet « Chauffeurs / véhicules ». Importez les rapports d’activités TX-REPORT (un fichier par mois ou par jour, plusieurs à la fois) : le dashboard garde seulement le jour, le chauffeur et le véhicule.",
+    "Nouvelle page « Chauffeurs / véhicules » dans le menu de gauche, sous Chauffeurs. Importez les rapports d’activités TX-REPORT (un fichier par mois ou par jour, plusieurs à la fois) : le dashboard garde seulement le jour, le chauffeur et le véhicule.",
     "Couverture de l’année mois par mois, tableau « qui était sur quel véhicule », recherche d’un chauffeur ou d’un véhicule sur toute l’année, export CSV, et liste des chauffeurs sans fiche et des véhicules hors parc.",
     "Réimporter un fichier ne crée pas de doublon et rien n’est jamais effacé. Nouveau fichier Data/chauffeurs_vehicules.json, créé au premier import."
    ]
