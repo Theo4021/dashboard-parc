@@ -1,7 +1,64 @@
 {
- "release": "2026.12.08-v4.27",
- "version": "4.27",
+ "release": "2026.12.08-v4.35",
+ "version": "4.35",
  "notes": [
+  {
+   "version": "4.35",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau sous-onglet « Chauffeurs / véhicules » avec les statistiques du mois d’après les rapports TX-REPORT : chauffeurs actifs, tracteurs utilisés, jours de travail, tracteurs en service par jour, tracteurs partagés, évolution mois par mois.",
+    "Tableaux par type de chauffeur (national, régional, jockey), par chauffeur (jours, tracteurs différents, tracteur principal, changements de tracteur) et par tracteur (jours utilisés, jours sans chauffeur, chauffeur principal). Un clic ouvre le détail jour par jour."
+   ]
+  },
+  {
+   "version": "4.34",
+   "date": "2026-12-08",
+   "items": [
+    "Le rapprochement des noms Transics et la liste des véhicules hors parc passent dans Paramètres, onglet « Noms Transics » (administrateur). La page « Chauffeurs / véhicules » garde la recherche et la couverture."
+   ]
+  },
+  {
+   "version": "4.33",
+   "date": "2026-12-08",
+   "items": [
+    "Chauffeurs / véhicules : la page s’ouvre sur une barre de recherche (chauffeur, matricule ou immatriculation) et une période « Du … au … » ; le tableau ne s’affiche qu’avec un critère. Un clic sur un mois de la couverture affiche ce mois.",
+    "Rapprochement des noms : les noms mal écrits dans Transics sont reliés automatiquement à la bonne fiche chauffeur (faute de frappe, nom abrégé). Les autres se relient à la main avec « Associer… », une fois pour tous les jours (par matricule Transics)."
+   ]
+  },
+  {
+   "version": "4.32",
+   "date": "2026-12-08",
+   "items": [
+    "Nouvelle page « Chauffeurs / véhicules » dans le menu de gauche, sous Chauffeurs. Importez les rapports d’activités TX-REPORT (un fichier par mois ou par jour, plusieurs à la fois) : le dashboard garde seulement le jour, le chauffeur et le véhicule.",
+    "Couverture de l’année mois par mois, tableau « qui était sur quel véhicule », recherche d’un chauffeur ou d’un véhicule sur toute l’année, export CSV, et liste des chauffeurs sans fiche et des véhicules hors parc.",
+    "Réimporter un fichier ne crée pas de doublon et rien n’est jamais effacé. Nouveau fichier Data/chauffeurs_vehicules.json, créé au premier import."
+   ]
+  },
+  {
+   "version": "4.30",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau tableau « Par affréteur » (trajets, commandes, km, CA facturé, € / km, part de l’affrètement, évolution). Un clic sur un affréteur affiche ses trajets.",
+    "Le nom de l’affréteur est lu dans l’export des trajets à partir de cette version : réimportez l’export des mois déjà importés pour les voir (les trajets du mois sont remplacés, sans doublon)."
+   ]
+  },
+  {
+   "version": "4.29",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : graphiques corrigés (ils débordaient sur le tableau en dessous et le second sortait de l’écran ; libellés des mois qui se chevauchaient)."
+   ]
+  },
+  {
+   "version": "4.28",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau tableau « Par client » (commandes, trajets, km au prorata, CA, € / km, part du CA). Un clic sur un client affiche ses trajets.",
+    "Activité : comparaison avec le mois précédent (flèche et écart en % sous les indicateurs et colonne « Évol. CA » dans les tableaux).",
+    "Activité : graphiques « Évolution mois par mois » (CA, kilomètres ou € / km ; total et par exploitant) et classement des tracteurs par € / km.",
+    "Activité : un clic sur un exploitant n’affiche que ses tracteurs ; un clic sur un tracteur affiche ses trajets du mois (date, client, départ → arrivée, km, CA), avec export et accès au dossier."
+   ]
+  },
   {
    "version": "4.27",
    "date": "2026-12-08",
@@ -99,58 +156,6 @@
     "Nouveau : « Calendrier du service » dans le menu, pour poser ses congés et absences (congés payés, RTT, récupération, formation, maladie…), demi-journées comprises. Un clic sur un jour du calendrier pour poser, sur un nom pour modifier ou supprimer.",
     "Les jours ouvrés et le jour de retour sont calculés automatiquement (week-ends et jours fériés exclus).",
     "Accueil : la carte « Activité récente » est remplacée par le calendrier du service (qui est absent aujourd’hui, absences des 30 prochains jours). Le journal reste dans les Paramètres."
-   ]
-  },
-  {
-   "version": "4.14",
-   "date": "2026-12-03",
-   "items": [
-    "Choix du service : les tuiles n’affichent plus que l’icône, le nom du service et son état (plus de petite description)."
-   ]
-  },
-  {
-   "version": "4.13",
-   "date": "2026-12-03",
-   "items": [
-    "Dossier du véhicule : nouveau bloc « Identification » en haut à gauche avec la marque, le n° de châssis et la date de 1re immatriculation (bouton « Compléter » si rien n’est renseigné)."
-   ]
-  },
-  {
-   "version": "4.12",
-   "date": "2026-12-03",
-   "items": [
-    "Véhicules : trois nouvelles lignes dans la fiche et à la création — marque, n° de châssis et date de 1re immatriculation (carte grise). La marque s’affiche dans l’en-tête du dossier et sur la fiche imprimée.",
-    "Fichier complement_vehicules.json déposé dans Data : les tracteurs du parc sont complétés automatiquement à la connexion (cases vides seulement) ; un nouveau véhicule dont l’immatriculation y figure est pré-rempli."
-   ]
-  },
-  {
-   "version": "4.11",
-   "date": "2026-12-03",
-   "items": [
-    "Page « Services » : titre « Choisissez un service » à la place de « Bonjour … »."
-   ]
-  },
-  {
-   "version": "4.10",
-   "date": "2026-12-03",
-   "items": [
-    "Nouvelle page d’arrivée « Services » : on choisit le service dans lequel on travaille. Parc aujourd’hui ; Administration, Finance et QHSE arrivent bientôt.",
-    "Dans le Parc, « Tous les services » (en haut du menu) ou le logo ramènent au choix du service. Option « Ouvrir directement le Parc au démarrage » pour ceux qui n’utilisent que le Parc.",
-    "Le menu « Administration » du dashboard (journal, utilisateurs, sauvegardes…) s’appelle désormais « Paramètres »."
-   ]
-  },
-  {
-   "version": "4.09",
-   "date": "2026-12-03",
-   "items": [
-    "Version développeur (adresse …/dev/Dashboard.html) : pour essayer les nouveautés avant de les mettre pour tout le monde. Bandeau orange, données d’essai dans une copie « Data_dev » (le vrai dossier Data est refusé), mémoire du navigateur séparée, mise à jour du dossier partagé désactivée."
-   ]
-  },
-  {
-   "version": "4.08",
-   "date": "2026-12-02",
-   "items": [
-    "Activité : colonne « Totalisateur » retirée du tableau par véhicule (et de son export Excel)."
    ]
   }
  ]
