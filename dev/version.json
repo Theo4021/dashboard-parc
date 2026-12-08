@@ -1,7 +1,14 @@
 {
- "release": "2026.12.08-v4.24",
- "version": "4.24",
+ "release": "2026.12.08-v4.25",
+ "version": "4.25",
  "notes": [
+  {
+   "version": "4.25",
+   "date": "2026-12-08",
+   "items": [
+    "Kilométrages Transics : l’import se fait désormais en silence (aucun message pour les utilisateurs). Le suivi des rapports reçus est dans Paramètres > Kilométrages Transics (administrateur)."
+   ]
+  },
   {
    "version": "4.24",
    "date": "2026-12-08",
@@ -145,13 +152,6 @@
     "Vue d’ensemble de l’entretien : « Liste » remplacée par « Planning ». Cliquez sur un jour pour programmer un passage (mines, tachygraphe, limiteur, confinement, sanitaire, hayon) ou une vidange ; cliquez sur une intervention pour changer sa date ou la retirer.",
     "Onglets Mines, Tachygraphe, Limiteur, Confinement, Sanitaire et Hayon : colonne « Prévue » et clic droit « Planifier le passage… ».",
     "Quand le contrôle est enregistré (nouvelle date sur la fiche ou dans le fichier Excel), le passage sort du planning."
-   ]
-  },
-  {
-   "version": "4.05",
-   "date": "2026-12-01",
-   "items": [
-    "Listes de choix plus grandes (une dizaine de lignes, fenêtre plus large) pour programmer une vidange et pour échanger / donner un véhicule entre chauffeurs."
    ]
   }
  ]
