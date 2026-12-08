@@ -1,7 +1,15 @@
 {
- "release": "2026.12.07-v4.22",
- "version": "4.22",
+ "release": "2026.12.08-v4.23",
+ "version": "4.23",
  "notes": [
+  {
+   "version": "4.23",
+   "date": "2026-12-08",
+   "items": [
+    "Kilométrages Transics : le rapport reçu chaque nuit (« Rapport tfmo ») est importé tout seul quand Power Automate le range dans OneDrive > Rapports heures > « Kilométrages Transics ». Le km actuel des vidanges est mis à jour (jamais à la baisse) et l’historique jour par jour est gardé.",
+    "Suivi technique → Vidanges : nouveau bouton « Kilométrages Transics » (dernier relevé, km depuis la veille, moyenne par jour sur 7 et 30 jours, import d’un fichier à la main). Le dossier du véhicule affiche aussi le kilométrage Transics."
+   ]
+  },
   {
    "version": "4.22",
    "date": "2026-12-07",
@@ -144,13 +152,6 @@
    "date": "2026-12-01",
    "items": [
     "Planning des vidanges : calendrier du mois. Cliquer sur un jour pour programmer une vidange (tracteur ou groupe frigo) ce jour-là ; cliquer sur une vidange pour changer sa date ou la retirer."
-   ]
-  },
-  {
-   "version": "4.03",
-   "date": "2026-12-01",
-   "items": [
-    "Vidanges : nouveau sous-onglet « Planning ». Clic droit sur un tracteur ou une semi → « Planifier la vidange… » (date et note). Le planning liste les vidanges prévues par date, signale les dates dépassées ; la vidange enregistrée en sort toute seule."
    ]
   }
  ]
