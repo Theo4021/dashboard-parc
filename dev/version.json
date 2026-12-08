@@ -1,7 +1,14 @@
 {
- "release": "2026.12.08-v4.33",
- "version": "4.33",
+ "release": "2026.12.08-v4.34",
+ "version": "4.34",
  "notes": [
+  {
+   "version": "4.34",
+   "date": "2026-12-08",
+   "items": [
+    "Le rapprochement des noms Transics et la liste des véhicules hors parc passent dans Paramètres, onglet « Noms Transics » (administrateur). La page « Chauffeurs / véhicules » garde la recherche et la couverture."
+   ]
+  },
   {
    "version": "4.33",
    "date": "2026-12-08",
@@ -148,13 +155,6 @@
    "date": "2026-12-03",
    "items": [
     "Choix du service : les tuiles n’affichent plus que l’icône, le nom du service et son état (plus de petite description)."
-   ]
-  },
-  {
-   "version": "4.13",
-   "date": "2026-12-03",
-   "items": [
-    "Dossier du véhicule : nouveau bloc « Identification » en haut à gauche avec la marque, le n° de châssis et la date de 1re immatriculation (bouton « Compléter » si rien n’est renseigné)."
    ]
   }
  ]
