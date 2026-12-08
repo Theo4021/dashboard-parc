@@ -1,7 +1,14 @@
 {
- "release": "2026.12.08-v4.28",
- "version": "4.28",
+ "release": "2026.12.08-v4.29",
+ "version": "4.29",
  "notes": [
+  {
+   "version": "4.29",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : graphiques corrigés (ils débordaient sur le tableau en dessous et le second sortait de l’écran ; libellés des mois qui se chevauchaient)."
+   ]
+  },
   {
    "version": "4.28",
    "date": "2026-12-08",
@@ -147,13 +154,6 @@
     "Nouvelle page d’arrivée « Services » : on choisit le service dans lequel on travaille. Parc aujourd’hui ; Administration, Finance et QHSE arrivent bientôt.",
     "Dans le Parc, « Tous les services » (en haut du menu) ou le logo ramènent au choix du service. Option « Ouvrir directement le Parc au démarrage » pour ceux qui n’utilisent que le Parc.",
     "Le menu « Administration » du dashboard (journal, utilisateurs, sauvegardes…) s’appelle désormais « Paramètres »."
-   ]
-  },
-  {
-   "version": "4.09",
-   "date": "2026-12-03",
-   "items": [
-    "Version développeur (adresse …/dev/Dashboard.html) : pour essayer les nouveautés avant de les mettre pour tout le monde. Bandeau orange, données d’essai dans une copie « Data_dev » (le vrai dossier Data est refusé), mémoire du navigateur séparée, mise à jour du dossier partagé désactivée."
    ]
   }
  ]
