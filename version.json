@@ -1,7 +1,46 @@
 {
- "release": "2026.12.07-v4.22",
- "version": "4.22",
+ "release": "2026.12.08-v4.27",
+ "version": "4.27",
  "notes": [
+  {
+   "version": "4.27",
+   "date": "2026-12-08",
+   "items": [
+    "Planning : quand on programme une vidange, on choisit « Intermédiaire » ou « Totale » (le bon type est proposé : après une totale vient une intermédiaire, et inversement).",
+    "Le jour de la vidange programmée, le km du dernier passage au garage (et de la grosse vidange si c’est une totale) est mis à jour tout seul avec le kilométrage Transics de ce jour-là, et la vidange sort du planning.",
+    "Dossier du véhicule : « Km actuel » affiche seulement le chiffre."
+   ]
+  },
+  {
+   "version": "4.26",
+   "date": "2026-12-08",
+   "items": [
+    "Véhicules : nouvelle colonne « Km actuel » dans la liste du parc (relevé Transics de la nuit, sinon km saisi dans les vidanges).",
+    "Dossier du véhicule : nouveau bloc « Kilométrage » avec le km actuel, la moyenne par jour, les km des 7 derniers jours et un calendrier pour voir les km d’un jour précis."
+   ]
+  },
+  {
+   "version": "4.25",
+   "date": "2026-12-08",
+   "items": [
+    "Kilométrages Transics : l’import se fait désormais en silence (aucun message pour les utilisateurs). Le suivi des rapports reçus est dans Paramètres > Kilométrages Transics (administrateur)."
+   ]
+  },
+  {
+   "version": "4.24",
+   "date": "2026-12-08",
+   "items": [
+    "Kilométrages Transics : on peut choisir directement le dossier « Kilométrages Transics » (ou son dossier parent). Ce choix est séparé de celui du rapport des heures. Un message s’affiche à chaque rapport importé."
+   ]
+  },
+  {
+   "version": "4.23",
+   "date": "2026-12-08",
+   "items": [
+    "Kilométrages Transics : le rapport reçu chaque nuit (« Rapport tfmo ») est importé tout seul quand Power Automate le range dans OneDrive > Rapports heures > « Kilométrages Transics ». Le km actuel des vidanges est mis à jour (jamais à la baisse) et l’historique jour par jour est gardé.",
+    "Suivi technique → Vidanges : nouveau bouton « Kilométrages Transics » (dernier relevé, km depuis la veille, moyenne par jour sur 7 et 30 jours, import d’un fichier à la main). Le dossier du véhicule affiche aussi le kilométrage Transics."
+   ]
+  },
   {
    "version": "4.22",
    "date": "2026-12-07",
@@ -112,45 +151,6 @@
    "date": "2026-12-02",
    "items": [
     "Activité : colonne « Totalisateur » retirée du tableau par véhicule (et de son export Excel)."
-   ]
-  },
-  {
-   "version": "4.07",
-   "date": "2026-12-02",
-   "items": [
-    "Activité : bouton « Importer les km Scania » (export Scania « Vue d’ensemble mois », par exemple 202611_Mois.xlsx). Les kilomètres réellement roulés par chaque tracteur remplacent ceux des trajets de l’export, qui oublient les trajets à vide.",
-    "Tableau par véhicule : colonnes « Km des trajets » et « Totalisateur » ; un tracteur du relevé sans trajet apparaît avec ses kilomètres. Tracteurs absents du relevé et affrètement : kilomètres des trajets, comme avant.",
-    "Journal (Administration) : le départ d’un chauffeur s’affiche « Départ enregistré le … » au lieu de « [object Object] »."
-   ]
-  },
-  {
-   "version": "4.06",
-   "date": "2026-12-01",
-   "items": [
-    "Vue d’ensemble de l’entretien : « Liste » remplacée par « Planning ». Cliquez sur un jour pour programmer un passage (mines, tachygraphe, limiteur, confinement, sanitaire, hayon) ou une vidange ; cliquez sur une intervention pour changer sa date ou la retirer.",
-    "Onglets Mines, Tachygraphe, Limiteur, Confinement, Sanitaire et Hayon : colonne « Prévue » et clic droit « Planifier le passage… ».",
-    "Quand le contrôle est enregistré (nouvelle date sur la fiche ou dans le fichier Excel), le passage sort du planning."
-   ]
-  },
-  {
-   "version": "4.05",
-   "date": "2026-12-01",
-   "items": [
-    "Listes de choix plus grandes (une dizaine de lignes, fenêtre plus large) pour programmer une vidange et pour échanger / donner un véhicule entre chauffeurs."
-   ]
-  },
-  {
-   "version": "4.04",
-   "date": "2026-12-01",
-   "items": [
-    "Planning des vidanges : calendrier du mois. Cliquer sur un jour pour programmer une vidange (tracteur ou groupe frigo) ce jour-là ; cliquer sur une vidange pour changer sa date ou la retirer."
-   ]
-  },
-  {
-   "version": "4.03",
-   "date": "2026-12-01",
-   "items": [
-    "Vidanges : nouveau sous-onglet « Planning ». Clic droit sur un tracteur ou une semi → « Planifier la vidange… » (date et note). Le planning liste les vidanges prévues par date, signale les dates dépassées ; la vidange enregistrée en sort toute seule."
    ]
   }
  ]
