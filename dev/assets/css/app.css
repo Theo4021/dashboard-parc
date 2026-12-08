@@ -751,3 +751,10 @@ body.white-mode { --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --
 .rank-track { height: 12px; }
 .rank-bar { display: block; height: 100%; background: var(--s1); border-radius: 0 4px 4px 0; }
 .rank-value { text-align: right; font-variant-numeric: tabular-nums; color: var(--text); font-size: 13px; }
+.cov-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; margin-top: 10px; }
+.cov-month { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 8px 10px; border-radius: var(--radius); border: 1px solid var(--line2); background: var(--panel2); color: var(--text); cursor: pointer; text-align: left; font: inherit; }
+.cov-month span { font-size: 12px; color: var(--muted); }
+.cov-month.full { border-color: var(--green); background: var(--greensoft); }
+.cov-month.part { border-color: var(--orange); background: var(--orangesoft); }
+.cov-month.empty { opacity: .55; cursor: default; }
+.cov-month.active { box-shadow: 0 0 0 2px var(--red) inset; }

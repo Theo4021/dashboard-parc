@@ -1,7 +1,16 @@
 {
- "release": "2026.12.08-v4.30",
- "version": "4.30",
+ "release": "2026.12.08-v4.31",
+ "version": "4.31",
  "notes": [
+  {
+   "version": "4.31",
+   "date": "2026-12-08",
+   "items": [
+    "Administration : nouvel onglet « Chauffeurs / véhicules ». Importez les rapports d’activités TX-REPORT (un fichier par mois ou par jour, plusieurs à la fois) : le dashboard garde seulement le jour, le chauffeur et le véhicule.",
+    "Couverture de l’année mois par mois, tableau « qui était sur quel véhicule », recherche d’un chauffeur ou d’un véhicule sur toute l’année, export CSV, et liste des chauffeurs sans fiche et des véhicules hors parc.",
+    "Réimporter un fichier ne crée pas de doublon et rien n’est jamais effacé. Nouveau fichier Data/chauffeurs_vehicules.json, créé au premier import."
+   ]
+  },
   {
    "version": "4.30",
    "date": "2026-12-08",
@@ -146,13 +155,6 @@
    "items": [
     "Véhicules : trois nouvelles lignes dans la fiche et à la création — marque, n° de châssis et date de 1re immatriculation (carte grise). La marque s’affiche dans l’en-tête du dossier et sur la fiche imprimée.",
     "Fichier complement_vehicules.json déposé dans Data : les tracteurs du parc sont complétés automatiquement à la connexion (cases vides seulement) ; un nouveau véhicule dont l’immatriculation y figure est pré-rempli."
-   ]
-  },
-  {
-   "version": "4.11",
-   "date": "2026-12-03",
-   "items": [
-    "Page « Services » : titre « Choisissez un service » à la place de « Bonjour … »."
    ]
   }
  ]
