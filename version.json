@@ -1,7 +1,25 @@
 {
- "release": "2026.12.09-v4.45",
- "version": "4.45",
+ "release": "2026.12.09-v4.47",
+ "version": "4.47",
  "notes": [
+  {
+   "version": "4.47",
+   "date": "2026-12-09",
+   "items": [
+    "Activité › Chauffeurs simplifiée : 4 indicateurs (CA des chauffeurs, chauffeurs actifs, CA par chauffeur, CA par jour), puis « Par type de chauffeur », puis « Par chauffeur ».",
+    "Liste des chauffeurs allégée : type, jours, tracteur principal, CA, CA / jour, km et € / km (le détail reste dans l’export CSV).",
+    "Écarts d’affectation, jockeys en remplacement, présence et classement au CA / km regroupés en bas dans « Contrôles », repliés : un clic pour les ouvrir."
+   ]
+  },
+  {
+   "version": "4.46",
+   "date": "2026-12-09",
+   "items": [
+    "Activité › Chauffeurs : les indicateurs montrent ce que rapportent les chauffeurs (CA des chauffeurs, CA moyen par chauffeur, CA par jour de conduite, € / km) au lieu des jours de travail.",
+    "« Par type de chauffeur » (national, régional, jockey) : CA, part du CA, CA par chauffeur, CA par jour, € / km et évolution par rapport à la période précédente ; graphique du CA moyen par chauffeur, mois par mois, pour chaque type.",
+    "« Par chauffeur » : classé par CA, avec une colonne « CA / jour »."
+   ]
+  },
   {
    "version": "4.45",
    "date": "2026-12-09",
@@ -145,21 +163,6 @@
     "Planning : quand on programme une vidange, on choisit « Intermédiaire » ou « Totale » (le bon type est proposé : après une totale vient une intermédiaire, et inversement).",
     "Le jour de la vidange programmée, le km du dernier passage au garage (et de la grosse vidange si c’est une totale) est mis à jour tout seul avec le kilométrage Transics de ce jour-là, et la vidange sort du planning.",
     "Dossier du véhicule : « Km actuel » affiche seulement le chiffre."
-   ]
-  },
-  {
-   "version": "4.26",
-   "date": "2026-12-08",
-   "items": [
-    "Véhicules : nouvelle colonne « Km actuel » dans la liste du parc (relevé Transics de la nuit, sinon km saisi dans les vidanges).",
-    "Dossier du véhicule : nouveau bloc « Kilométrage » avec le km actuel, la moyenne par jour, les km des 7 derniers jours et un calendrier pour voir les km d’un jour précis."
-   ]
-  },
-  {
-   "version": "4.25",
-   "date": "2026-12-08",
-   "items": [
-    "Kilométrages Transics : l’import se fait désormais en silence (aucun message pour les utilisateurs). Le suivi des rapports reçus est dans Paramètres > Kilométrages Transics (administrateur)."
    ]
   }
  ]
