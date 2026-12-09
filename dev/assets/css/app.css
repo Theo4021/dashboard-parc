@@ -758,3 +758,15 @@ body.white-mode { --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --
 .cov-month.part { border-color: var(--orange); background: var(--orangesoft); }
 .cov-month.empty { opacity: .55; cursor: default; }
 .cov-month.active { box-shadow: 0 0 0 2px var(--red) inset; }
+.act-alerts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.act-alerts li { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.act-alerts li:last-child { border-bottom: 0; }
+.act-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); }
+.act-dot.late { background: var(--red); }
+.act-dot.soon { background: var(--orange); }
+#activiteBar { align-items: center; }
+#activiteKpis { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+#activitePage .kpi-value, #activiteConduite .kpi-value { white-space: nowrap; }
+#activiteBar { flex-wrap: nowrap; }
+.rank-value { white-space: nowrap; }
+#actTopClients .rank-row { grid-template-columns: minmax(120px, 200px) 1fr 120px; }

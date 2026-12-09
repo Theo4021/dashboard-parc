@@ -1,7 +1,17 @@
 {
- "release": "2026.12.09-v4.36",
- "version": "4.36",
+ "release": "2026.12.09-v4.37",
+ "version": "4.37",
  "notes": [
+  {
+   "version": "4.37",
+   "date": "2026-12-09",
+   "items": [
+    "Activité refaite : un seul choix du mois en haut de page et quatre onglets, Synthèse, Tracteurs, Chauffeurs, Clients et affrètement.",
+    "Synthèse : les chiffres du mois (CA, km, CA / km, trajets, part affrétée, tracteurs en service, chauffeurs actifs) avec l’écart au mois précédent, et un encadré « À regarder » : tracteurs sans trajet, tracteurs à faible CA / km, baisse du CA, dépendance à un client, écarts d’affectation, absences. Puis les exploitants, les principaux clients et l’évolution.",
+    "Tracteurs : tous les tracteurs du parc (même sans trajet), avec le chauffeur principal du mois, filtres « Sans trajet » et « CA / km faible », et filtre par exploitant (aussi dans Chauffeurs).",
+    "Chauffeurs : écarts d’affectation et jockeys en premier, puis la présence, le CA / km par chauffeur et les statistiques par type."
+   ]
+  },
   {
    "version": "4.36",
    "date": "2026-12-09",
@@ -149,13 +159,6 @@
    "date": "2026-12-04",
    "items": [
     "Calendrier du service : clic droit sur une absence (dans le calendrier, la liste ou l’accueil) pour la modifier, la supprimer ou en poser une autre ; clic droit sur un jour libre pour y poser une absence."
-   ]
-  },
-  {
-   "version": "4.16",
-   "date": "2026-12-04",
-   "items": [
-    "Calendrier du service : phrase d’explication retirée sous le titre."
    ]
   }
  ]
