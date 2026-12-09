@@ -91,7 +91,7 @@ body:not(.white-mode) .sidebar { background: linear-gradient(180deg, #111419 0%,
 .nav-sub-btn > span { flex: 1; }
 .nav-sub-btn:hover { background: var(--hover); color: var(--text); }
 .nav-sub-btn.active { background: var(--redsoft); color: var(--text); font-weight: 400; box-shadow: inset 3px 0 0 var(--red); }
-.nav-count { min-width: 20px; height: 18px; padding: 0 6px; border-radius: 2px; background: var(--red); color: #fff; font-size: 11px; font-weight: 400; display: inline-grid; place-items: center; }
+.nav-count { min-width: 20px; height: 18px; padding: 0 2px; background: none; color: #ff5a5f; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; display: inline-grid; place-items: center end; }
 .nav-count[hidden] { display: none !important; }
 .sidebar-foot { margin-top: auto; padding: 12px 12px 16px; font-size: 11px; color: var(--muted); line-height: 1.6; display: flex; flex-direction: column; gap: 10px; }
 .foot-text { padding: 0 8px; }
@@ -104,7 +104,7 @@ body.nav-mini { --sidew: 68px; }
 body.nav-mini .nav { padding: 14px 8px; }
 body.nav-mini .nav-btn { justify-content: center; gap: 0; padding: 10px 0; position: relative; }
 body.nav-mini .nav-btn > span, body.nav-mini .nav-btn .chevron { display: none; }
-body.nav-mini .nav-btn .nav-count { position: absolute; top: 2px; right: 4px; min-width: 16px; height: 15px; padding: 0 4px; font-size: 10px; }
+body.nav-mini .nav-btn .nav-count { position: absolute; top: 2px; right: 4px; min-width: 16px; height: 15px; padding: 0 2px; font-size: 10.5px; }
 body.nav-mini .nav-group.open .nav-parent .nav-count { display: inline-grid; }
 body.nav-mini .nav-sub, body.nav-mini .nav-group.open .nav-sub { display: none; }
 body.nav-mini .nav-group.fly .nav-sub { display: flex; position: fixed; left: calc(var(--sidew) - 6px); margin: 0; padding: 8px; min-width: 220px; border: 1px solid var(--line2); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); z-index: 60; }
@@ -269,7 +269,7 @@ pre.identity { white-space: pre-wrap; font: 400 13px/1.5 Inter, "Segoe UI", Aria
 .subtab { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 2px; color: var(--muted); text-decoration: none; }
 .subtab:hover { color: var(--text); background: var(--hover); }
 .subtab.active { background: var(--btn-red); color: #fff; }
-.subtab.active .nav-count { background: #fff; color: var(--btn-red); }
+.subtab.active .nav-count { background: none; color: #fff; }
 .reefer-rest { font-variant-numeric: tabular-nums; }
 .reefer-rest.late { color: var(--red); background: var(--redsoft); padding: 1px 6px; border-radius: 2px; }
 .reefer-flag { font-size: 12px; padding: 1px 6px; border-radius: 2px; white-space: nowrap; }
@@ -794,3 +794,4 @@ body.white-mode { --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --
 .kpis { gap: 12px; margin-bottom: 16px; }
 .kpi { border-top-width: 2px; }
 .panel { padding: 18px 20px; }
+body.white-mode .nav-count { color: var(--red); }

@@ -1,7 +1,14 @@
 {
- "release": "2026.12.09-v4.40",
- "version": "4.40",
+ "release": "2026.12.09-v4.41",
+ "version": "4.41",
  "notes": [
+  {
+   "version": "4.41",
+   "date": "2026-12-09",
+   "items": [
+    "Menu de gauche : les compteurs (vidanges, contrôles en retard…) affichent seulement le chiffre en rouge, sans le carré rouge."
+   ]
+  },
   {
    "version": "4.40",
    "date": "2026-12-09",
@@ -152,14 +159,6 @@
    "items": [
     "Suivi technique → Vue d’ensemble → calendrier : on peut maintenant programmer un simple passage au garage (réparation, pneus…) pour n’importe quel véhicule, en plus des contrôles et vidanges. Cliquez sur un jour, cherchez le véhicule et choisissez « Garage · … ». Il apparaît avec un « G » ; un clic dessus pour changer la date ou le retirer.",
     "Les passages au garage à venir s’affichent aussi dans le dossier du véhicule (Entretien et contrôles)."
-   ]
-  },
-  {
-   "version": "4.20",
-   "date": "2026-12-07",
-   "items": [
-    "Vidanges : les porteurs reviennent dans le suivi des groupes frigo (onglet « Semis et porteurs »). Chaque porteur du parc reçoit une ligne « À compléter » s’il n’en a pas ; les anciennes lignes des porteurs réapparaissent telles qu’elles étaient.",
-    "Import des heures TK / Carrier, saisie et alertes : les porteurs sont traités comme les semis."
    ]
   }
  ]
