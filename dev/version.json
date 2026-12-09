@@ -1,7 +1,14 @@
 {
- "release": "2026.12.09-v4.43",
- "version": "4.43",
+ "release": "2026.12.09-v4.44",
+ "version": "4.44",
  "notes": [
+  {
+   "version": "4.44",
+   "date": "2026-12-09",
+   "items": [
+    "Remplacement d’exploitant en « chaises musicales » : avec « A remplacé par B » et « B remplacé par C », les tracteurs et chauffeurs de A vont à B et ceux de B vont à C (ceux de A ne partent plus jusqu’à C)."
+   ]
+  },
   {
    "version": "4.43",
    "date": "2026-12-09",
@@ -151,14 +158,6 @@
    "date": "2026-12-08",
    "items": [
     "Kilométrages Transics : on peut choisir directement le dossier « Kilométrages Transics » (ou son dossier parent). Ce choix est séparé de celui du rapport des heures. Un message s’affiche à chaque rapport importé."
-   ]
-  },
-  {
-   "version": "4.23",
-   "date": "2026-12-08",
-   "items": [
-    "Kilométrages Transics : le rapport reçu chaque nuit (« Rapport tfmo ») est importé tout seul quand Power Automate le range dans OneDrive > Rapports heures > « Kilométrages Transics ». Le km actuel des vidanges est mis à jour (jamais à la baisse) et l’historique jour par jour est gardé.",
-    "Suivi technique → Vidanges : nouveau bouton « Kilométrages Transics » (dernier relevé, km depuis la veille, moyenne par jour sur 7 et 30 jours, import d’un fichier à la main). Le dossier du véhicule affiche aussi le kilométrage Transics."
    ]
   }
  ]
