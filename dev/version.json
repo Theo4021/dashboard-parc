@@ -1,7 +1,15 @@
 {
- "release": "2026.12.09-v4.41",
- "version": "4.41",
+ "release": "2026.12.09-v4.42",
+ "version": "4.42",
  "notes": [
+  {
+   "version": "4.42",
+   "date": "2026-12-09",
+   "items": [
+    "Remplacement d’exploitant (Paramètres › Planning) : quand un exploitant est absent (arrêt maladie, congés…), on indique qui le remplace, à partir de quand et jusqu’à quand (ou jusqu’à nouvel ordre).",
+    "Sur ces dates, ses tracteurs et ses chauffeurs sont comptés pour le remplaçant dans Activité (CA, km, filtres) et le rapport des heures est envoyé au remplaçant. Avant et après, rien ne change ; le planning, les fiches et les échéances ne sont pas modifiés."
+   ]
+  },
   {
    "version": "4.41",
    "date": "2026-12-09",
@@ -151,14 +159,6 @@
    "date": "2026-12-07",
    "items": [
     "Calendrier (Vue d’ensemble et planning des vidanges) : la fenêtre « Programmer » est simplifiée. On choisit d’abord QUOI (Garage, Vidange, Groupe frigo, Mines, Tachygraphe…), puis le véhicule dans une liste avec une seule ligne par véhicule. Le dernier choix est retenu."
-   ]
-  },
-  {
-   "version": "4.21",
-   "date": "2026-12-07",
-   "items": [
-    "Suivi technique → Vue d’ensemble → calendrier : on peut maintenant programmer un simple passage au garage (réparation, pneus…) pour n’importe quel véhicule, en plus des contrôles et vidanges. Cliquez sur un jour, cherchez le véhicule et choisissez « Garage · … ». Il apparaît avec un « G » ; un clic dessus pour changer la date ou le retirer.",
-    "Les passages au garage à venir s’affichent aussi dans le dossier du véhicule (Entretien et contrôles)."
    ]
   }
  ]
