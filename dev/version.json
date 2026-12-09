@@ -1,7 +1,14 @@
 {
- "release": "2026.12.09-v4.42",
- "version": "4.42",
+ "release": "2026.12.09-v4.43",
+ "version": "4.43",
  "notes": [
+  {
+   "version": "4.43",
+   "date": "2026-12-09",
+   "items": [
+    "Remplacement d’exploitant : les noms s’écrivent librement (tous les exploitants, pas seulement ceux du planning). Les noms déjà connus sont proposés pendant la saisie."
+   ]
+  },
   {
    "version": "4.42",
    "date": "2026-12-09",
@@ -152,13 +159,6 @@
    "items": [
     "Kilométrages Transics : le rapport reçu chaque nuit (« Rapport tfmo ») est importé tout seul quand Power Automate le range dans OneDrive > Rapports heures > « Kilométrages Transics ». Le km actuel des vidanges est mis à jour (jamais à la baisse) et l’historique jour par jour est gardé.",
     "Suivi technique → Vidanges : nouveau bouton « Kilométrages Transics » (dernier relevé, km depuis la veille, moyenne par jour sur 7 et 30 jours, import d’un fichier à la main). Le dossier du véhicule affiche aussi le kilométrage Transics."
-   ]
-  },
-  {
-   "version": "4.22",
-   "date": "2026-12-07",
-   "items": [
-    "Calendrier (Vue d’ensemble et planning des vidanges) : la fenêtre « Programmer » est simplifiée. On choisit d’abord QUOI (Garage, Vidange, Groupe frigo, Mines, Tachygraphe…), puis le véhicule dans une liste avec une seule ligne par véhicule. Le dernier choix est retenu."
    ]
   }
  ]
