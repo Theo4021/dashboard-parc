@@ -1,7 +1,14 @@
 {
- "release": "2026.12.09-v4.39",
- "version": "4.39",
+ "release": "2026.12.09-v4.40",
+ "version": "4.40",
  "notes": [
+  {
+   "version": "4.40",
+   "date": "2026-12-09",
+   "items": [
+    "Tout le dashboard passe au style plus sobre de la page Activité : angles droits (cadres, boutons, filtres, étiquettes, fenêtres) et un peu plus d’espace dans les cadres et entre les indicateurs."
+   ]
+  },
   {
    "version": "4.39",
    "date": "2026-12-09",
@@ -153,13 +160,6 @@
    "items": [
     "Vidanges : les porteurs reviennent dans le suivi des groupes frigo (onglet « Semis et porteurs »). Chaque porteur du parc reçoit une ligne « À compléter » s’il n’en a pas ; les anciennes lignes des porteurs réapparaissent telles qu’elles étaient.",
     "Import des heures TK / Carrier, saisie et alertes : les porteurs sont traités comme les semis."
-   ]
-  },
-  {
-   "version": "4.19",
-   "date": "2026-12-07",
-   "items": [
-    "Paramètres → Utilisateurs : nouvelle colonne « Version » qui montre la version du dashboard sur chaque poste connecté (en orange s’il n’est pas à jour, avec « Ctrl+F5 »), et un résumé « X postes connectés · Y pas à jour »."
    ]
   }
  ]
