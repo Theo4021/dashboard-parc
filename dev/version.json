@@ -1,7 +1,16 @@
 {
- "release": "2026.12.08-v4.35",
- "version": "4.35",
+ "release": "2026.12.09-v4.36",
+ "version": "4.36",
  "notes": [
+  {
+   "version": "4.36",
+   "date": "2026-12-09",
+   "items": [
+    "Amendes, sinistres et casse : le chauffeur est pré-rempli d’après les rapports TX-REPORT (qui conduisait réellement le camion ce jour-là), sinon d’après l’affectation comme avant.",
+    "Dossier véhicule : nouvelle section « Chauffeurs (Transics) » (qui a conduit le camion ces 60 derniers jours) et « Qui l’avait le … » indique le chauffeur réel du jour. Fiche chauffeur : nouvelle carte « Camions conduits ».",
+    "Activité › Chauffeurs / véhicules : CA, kilomètres et € / km par chauffeur (trajets attribués au chauffeur du jour, au centime), classement des chauffeurs, présence (jours ouvrés sans camion), jockeys en remplacement d’un absent, et écarts entre l’affectation et le tracteur réellement conduit (rien n’est modifié)."
+   ]
+  },
   {
    "version": "4.35",
    "date": "2026-12-08",
@@ -147,15 +156,6 @@
    "date": "2026-12-04",
    "items": [
     "Calendrier du service : phrase d’explication retirée sous le titre."
-   ]
-  },
-  {
-   "version": "4.15",
-   "date": "2026-12-04",
-   "items": [
-    "Nouveau : « Calendrier du service » dans le menu, pour poser ses congés et absences (congés payés, RTT, récupération, formation, maladie…), demi-journées comprises. Un clic sur un jour du calendrier pour poser, sur un nom pour modifier ou supprimer.",
-    "Les jours ouvrés et le jour de retour sont calculés automatiquement (week-ends et jours fériés exclus).",
-    "Accueil : la carte « Activité récente » est remplacée par le calendrier du service (qui est absent aujourd’hui, absences des 30 prochains jours). Le journal reste dans les Paramètres."
    ]
   }
  ]
