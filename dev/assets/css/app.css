@@ -770,3 +770,20 @@ body.white-mode { --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --
 #activiteBar { flex-wrap: nowrap; }
 .rank-value { white-space: nowrap; }
 #actTopClients .rank-row { grid-template-columns: minmax(120px, 200px) 1fr 120px; }
+.act-page { --radius: 2px; }
+.act-page .chip, .act-page .badge, .act-page .btn, .act-page .input, .act-page .kpi, .act-page .panel, .act-page .table-wrap, .act-page .search-box, .act-page .search-box input { border-radius: 2px; }
+.act-page .kpis { gap: 14px; margin-bottom: 18px; }
+.act-page .kpi { padding: 14px 16px; border-top-width: 2px; }
+.act-page .panel { padding: 20px 22px; }
+.act-page section.panel { margin-bottom: 20px; }
+.act-page .chips { gap: 8px; margin-bottom: 14px; }
+.act-page .tabs { margin-bottom: 20px; }
+.act-page .act-alerts li { padding: 11px 4px; }
+.act-page .act-dot { border-radius: 0; width: 8px; height: 8px; }
+.act-page .act-charts { gap: 28px; }
+.act-page .act-chart .tip { border-radius: 2px; }
+.act-page .act-chart .chart-legend i, .act-page .act-chart .tip i { border-radius: 0; }
+.act-page .rank { gap: 6px; }
+.act-page .rank-row { border-radius: 0; padding: 4px; }
+.act-page .rank-track { height: 8px; }
+.act-page .rank-bar { border-radius: 0; opacity: .85; }

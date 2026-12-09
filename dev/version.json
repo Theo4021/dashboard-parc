@@ -1,7 +1,14 @@
 {
- "release": "2026.12.09-v4.37",
- "version": "4.37",
+ "release": "2026.12.09-v4.38",
+ "version": "4.38",
  "notes": [
+  {
+   "version": "4.38",
+   "date": "2026-12-09",
+   "items": [
+    "Activité : présentation plus sobre (angles droits, un peu plus d’espace entre les blocs) et graphiques épurés (barres droites et plus fines, lignes fines, petits points)."
+   ]
+  },
   {
    "version": "4.37",
    "date": "2026-12-09",
@@ -152,13 +159,6 @@
    "date": "2026-12-04",
    "items": [
     "Calendrier du service : un seul bouton « Poser des congés » (le bouton « Absence » de la liste est retiré), placé un peu plus bas."
-   ]
-  },
-  {
-   "version": "4.17",
-   "date": "2026-12-04",
-   "items": [
-    "Calendrier du service : clic droit sur une absence (dans le calendrier, la liste ou l’accueil) pour la modifier, la supprimer ou en poser une autre ; clic droit sur un jour libre pour y poser une absence."
    ]
   }
  ]
