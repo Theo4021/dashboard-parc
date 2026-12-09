@@ -795,3 +795,6 @@ body.white-mode { --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --
 .kpi { border-top-width: 2px; }
 .panel { padding: 18px 20px; }
 body.white-mode .nav-count { color: var(--red); }
+.act-fold { border: 1px solid var(--line, rgba(127,127,127,.25)); border-radius: 10px; padding: 10px 14px; }
+.act-fold > summary { cursor: pointer; list-style-position: inside; }
+.act-fold[open] > summary { margin-bottom: 4px; }
