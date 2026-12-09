@@ -1,7 +1,17 @@
 {
- "release": "2026.12.09-v4.47",
- "version": "4.47",
+ "release": "2026.12.09-v4.48",
+ "version": "4.48",
  "notes": [
+  {
+   "version": "4.48",
+   "date": "2026-12-09",
+   "items": [
+    "Remplacements d’exploitant (Paramètres › Planning) pris en compte aussi dans le Suivi technique : colonne Exploitant (« remplace … »), filtre par exploitant, calendrier et impression.",
+    "Fiche chauffeur : l’exploitant affiché est celui qui remplace, avec « (remplace … jusqu’au …) ».",
+    "Amendes › Par exploitant : exploitant qui gérait le véhicule le jour de l’amende.",
+    "Rien n’est modifié dans les échéances ni les fiches : à la fin du remplacement, l’exploitant d’origine revient tout seul."
+   ]
+  },
   {
    "version": "4.47",
    "date": "2026-12-09",
@@ -154,15 +164,6 @@
     "Activité : comparaison avec le mois précédent (flèche et écart en % sous les indicateurs et colonne « Évol. CA » dans les tableaux).",
     "Activité : graphiques « Évolution mois par mois » (CA, kilomètres ou € / km ; total et par exploitant) et classement des tracteurs par € / km.",
     "Activité : un clic sur un exploitant n’affiche que ses tracteurs ; un clic sur un tracteur affiche ses trajets du mois (date, client, départ → arrivée, km, CA), avec export et accès au dossier."
-   ]
-  },
-  {
-   "version": "4.27",
-   "date": "2026-12-08",
-   "items": [
-    "Planning : quand on programme une vidange, on choisit « Intermédiaire » ou « Totale » (le bon type est proposé : après une totale vient une intermédiaire, et inversement).",
-    "Le jour de la vidange programmée, le km du dernier passage au garage (et de la grosse vidange si c’est une totale) est mis à jour tout seul avec le kilométrage Transics de ce jour-là, et la vidange sort du planning.",
-    "Dossier du véhicule : « Km actuel » affiche seulement le chiffre."
    ]
   }
  ]
