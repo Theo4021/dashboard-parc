@@ -6,7 +6,7 @@
    "version": "4.48",
    "date": "2026-12-09",
    "items": [
-    "Remplacements d’exploitant (Paramètres › Planning) pris en compte aussi dans le Suivi technique : colonne Exploitant (« remplace … »), filtre par exploitant, calendrier et impression.",
+    "Remplacements d’exploitant (Paramètres › Planning) pris en compte aussi dans le Suivi technique : colonne Exploitant, filtre par exploitant, calendrier et impression.",
     "Fiche chauffeur : l’exploitant affiché est celui qui remplace, avec « (remplace … jusqu’au …) ».",
     "Amendes › Par exploitant : exploitant qui gérait le véhicule le jour de l’amende.",
     "Rien n’est modifié dans les échéances ni les fiches : à la fin du remplacement, l’exploitant d’origine revient tout seul."
