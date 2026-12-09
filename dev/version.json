@@ -1,7 +1,16 @@
 {
- "release": "2026.12.09-v4.44",
- "version": "4.44",
+ "release": "2026.12.09-v4.45",
+ "version": "4.45",
  "notes": [
+  {
+   "version": "4.45",
+   "date": "2026-12-09",
+   "items": [
+    "Dashboard plus rapide avec beaucoup de données (test de charge jusqu’à deux ans de trajets) : passer d’une semaine à l’autre dans Activité ne recalcule plus tout le graphique, et l’exploitant des véhicules est calculé une seule fois au lieu de relire toutes les échéances à chaque ligne.",
+    "Activité : le graphique « par exploitant » se met à jour tout de suite après un remplacement d’exploitant, un nouveau planning ou une modification des échéances.",
+    "Synchronisation entre postes : les gros fichiers de Data (plus de 2 Mo, comme l’activité sur plusieurs mois) ne sont plus relus en entier chaque minute mais toutes les 10 minutes ; un changement fait par un autre poste est toujours vu en quelques secondes (date et taille vérifiées toutes les 5 secondes)."
+   ]
+  },
   {
    "version": "4.44",
    "date": "2026-12-09",
@@ -151,13 +160,6 @@
    "date": "2026-12-08",
    "items": [
     "Kilométrages Transics : l’import se fait désormais en silence (aucun message pour les utilisateurs). Le suivi des rapports reçus est dans Paramètres > Kilométrages Transics (administrateur)."
-   ]
-  },
-  {
-   "version": "4.24",
-   "date": "2026-12-08",
-   "items": [
-    "Kilométrages Transics : on peut choisir directement le dossier « Kilométrages Transics » (ou son dossier parent). Ce choix est séparé de celui du rapport des heures. Un message s’affiche à chaque rapport importé."
    ]
   }
  ]
