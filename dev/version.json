@@ -1,17 +1,7 @@
 {
- "release": "2026.12.10-v4.49",
- "version": "4.49",
+ "release": "2026.12.09-v4.48",
+ "version": "4.48",
  "notes": [
-  {
-   "version": "4.49",
-   "date": "2026-12-10",
-   "items": [
-    "Chauffeurs / véhicules : la semi tirée chaque jour (colonne « Remorque » du rapport TX-REPORT), reconnue par son immatriculation ou son n° de parc ; colonne « Semi » dans la recherche et l’export CSV.",
-    "Dossier d’une semi : « Tirée par » (chauffeurs et tracteurs, 60 derniers jours) ; « Qui l’avait le … » et le chauffeur pré-rempli des amendes marchent aussi pour une semi.",
-    "Dossier d’un tracteur : ses semis ; fiche chauffeur : « Semis tirées ».",
-    "Jours déjà importés : réimportez les fichiers TX-REPORT pour ajouter la semi (rien n’est retiré ni dupliqué)."
-   ]
-  },
   {
    "version": "4.48",
    "date": "2026-12-09",
@@ -164,6 +154,16 @@
    "date": "2026-12-08",
    "items": [
     "Activité : graphiques corrigés (ils débordaient sur le tableau en dessous et le second sortait de l’écran ; libellés des mois qui se chevauchaient)."
+   ]
+  },
+  {
+   "version": "4.28",
+   "date": "2026-12-08",
+   "items": [
+    "Activité : nouveau tableau « Par client » (commandes, trajets, km au prorata, CA, € / km, part du CA). Un clic sur un client affiche ses trajets.",
+    "Activité : comparaison avec le mois précédent (flèche et écart en % sous les indicateurs et colonne « Évol. CA » dans les tableaux).",
+    "Activité : graphiques « Évolution mois par mois » (CA, kilomètres ou € / km ; total et par exploitant) et classement des tracteurs par € / km.",
+    "Activité : un clic sur un exploitant n’affiche que ses tracteurs ; un clic sur un tracteur affiche ses trajets du mois (date, client, départ → arrivée, km, CA), avec export et accès au dossier."
    ]
   }
  ]
