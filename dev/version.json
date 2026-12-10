@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.64",
- "version": "4.64",
+ "release": "2026.12.10-v4.65",
+ "version": "4.65",
  "notes": [
+  {
+   "version": "4.65",
+   "date": "2026-12-10",
+   "items": [
+    "Consommation : nouvelle présentation. En haut, la moyenne du parc, les km, le gazole consommé et la répartition des tracteurs. Couleurs selon l’écart à la moyenne (vert économe, bleu dans la moyenne, orange au-dessus, rouge très au-dessus), rang dans la liste, jauge et graphique jour par jour avec repères. Nouvelle icône dans le menu."
+   ]
+  },
   {
    "version": "4.64",
    "date": "2026-12-10",
@@ -152,16 +159,6 @@
    "date": "2026-12-09",
    "items": [
     "Activité : présentation plus sobre (angles droits, un peu plus d’espace entre les blocs) et graphiques épurés (barres droites et plus fines, lignes fines, petits points)."
-   ]
-  },
-  {
-   "version": "4.37",
-   "date": "2026-12-09",
-   "items": [
-    "Activité refaite : un seul choix du mois en haut de page et quatre onglets, Synthèse, Tracteurs, Chauffeurs, Clients et affrètement.",
-    "Synthèse : les chiffres du mois (CA, km, CA / km, trajets, part affrétée, tracteurs en service, chauffeurs actifs) avec l’écart au mois précédent, et un encadré « À regarder » : tracteurs sans trajet, tracteurs à faible CA / km, baisse du CA, dépendance à un client, écarts d’affectation, absences. Puis les exploitants, les principaux clients et l’évolution.",
-    "Tracteurs : tous les tracteurs du parc (même sans trajet), avec le chauffeur principal du mois, filtres « Sans trajet » et « CA / km faible », et filtre par exploitant (aussi dans Chauffeurs).",
-    "Chauffeurs : écarts d’affectation et jockeys en premier, puis la présence, le CA / km par chauffeur et les statistiques par type."
    ]
   }
  ]
