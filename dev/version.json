@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.70",
- "version": "4.70",
+ "release": "2026.12.10-v4.71",
+ "version": "4.71",
  "notes": [
+  {
+   "version": "4.71",
+   "date": "2026-12-10",
+   "items": [
+    "Nouveau : Suivi technique › Stock. Le classeur du stock s’importe une fois (articles, stock de départ et mouvements mois par mois), puis entrées, sorties et inventaires se saisissent dans le dashboard.",
+    "Une sortie peut être rattachée à un véhicule : la pièce et son coût apparaissent dans le dossier du véhicule.",
+    "Valeur du stock calculée au centime, alertes « Rupture » et « Stock bas » (stock minimum facultatif), onglet Mouvements par mois, export Excel dans la même présentation que le classeur (IN / OUT / STOCK / VALEUR par mois)."
+   ]
+  },
   {
    "version": "4.70",
    "date": "2026-12-10",
@@ -158,13 +167,6 @@
    "date": "2026-12-09",
    "items": [
     "Remplacement d’exploitant en « chaises musicales » : avec « A remplacé par B » et « B remplacé par C », les tracteurs et chauffeurs de A vont à B et ceux de B vont à C (ceux de A ne partent plus jusqu’à C)."
-   ]
-  },
-  {
-   "version": "4.43",
-   "date": "2026-12-09",
-   "items": [
-    "Remplacement d’exploitant : les noms s’écrivent librement (tous les exploitants, pas seulement ceux du planning). Les noms déjà connus sont proposés pendant la saisie."
    ]
   }
  ]
