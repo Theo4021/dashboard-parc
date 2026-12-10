@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.66",
- "version": "4.66",
+ "release": "2026.12.10-v4.67",
+ "version": "4.67",
  "notes": [
+  {
+   "version": "4.67",
+   "date": "2026-12-10",
+   "items": [
+    "Consommation : l’export TX-REPORT avec l’option « séparer les chauffeurs » est pris en compte. La conso de chaque chauffeur est lue directement dans le fichier, trajet par trajet, même quand plusieurs chauffeurs se relaient sur le même tracteur dans la journée.",
+    "Les noms sont rapprochés des fiches chauffeurs comme dans Chauffeurs / véhicules (mêmes associations dans Paramètres › Noms Transics). Sans cette option, rien ne change : le chauffeur du jour vient des rapports TX-REPORT.",
+    "Lecture des fichiers Excel : certains exports (dont celui-ci) étaient lus comme vides à cause d’un caractère invisible en tête de feuille. Corrigé pour tous les imports."
+   ]
+  },
   {
    "version": "4.66",
    "date": "2026-12-10",
@@ -152,14 +161,6 @@
    "date": "2026-12-09",
    "items": [
     "Tout le dashboard passe au style plus sobre de la page Activité : angles droits (cadres, boutons, filtres, étiquettes, fenêtres) et un peu plus d’espace dans les cadres et entre les indicateurs."
-   ]
-  },
-  {
-   "version": "4.39",
-   "date": "2026-12-09",
-   "items": [
-    "Activité : on choisit la période en haut de page, « Mois », « Semaine » (avec ‹ › pour passer d’une semaine à l’autre) ou « Dates » (du … au …, un seul jour possible). Tous les onglets suivent : CA, km, tracteurs, chauffeurs, présence, clients, affrètement.",
-    "En semaine, la comparaison se fait avec la semaine précédente et le graphique montre les 12 dernières semaines. Sur une semaine ou des dates, les kilomètres sont ceux des trajets (le relevé Scania est mensuel)."
    ]
   }
  ]
