@@ -829,6 +829,7 @@ body.white-mode .nav-count { color: var(--red); }
 .aff-veh-checks button { all: unset; cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 12px; width: 100%; }
 .aff-veh-checks button:hover { color: var(--text); text-decoration: underline; }
 .aff-veh-checks .dveh-val { margin-left: auto; color: var(--muted); }
+.aff-veh-checks .prio-dot { flex: none; }
 .aff-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .aff-hist h3 { font-size: 13px; margin: 6px 0; }
 .aff-hist ul { margin: 0; display: flex; flex-direction: column; gap: 4px; }
