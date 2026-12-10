@@ -1,11 +1,12 @@
 {
- "release": "2026.12.10-v4.52",
- "version": "4.52",
+ "release": "2026.12.10-v4.53",
+ "version": "4.53",
  "notes": [
   {
-   "version": "4.52",
+   "version": "4.53",
    "date": "2026-12-10",
    "items": [
+    "Un chauffeur sur un porteur n’a pas de semi : il n’est plus compté dans « À régler », sa fiche montre une carte « Porteur » sans case « Pas de semi ».",
     "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
     "Les actions sont visibles dans la fiche : échanger, donner ou libérer le tracteur ou la semi, modifier la fiche. Le clic droit garde le même menu.",
     "Rien ne change dans les données : recherche, filtres, export CSV et impression comme avant."
