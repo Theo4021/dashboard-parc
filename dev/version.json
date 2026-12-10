@@ -1,17 +1,9 @@
 {
- "release": "2026.12.10-v4.60",
- "version": "4.60",
+ "release": "2026.12.10-v4.61",
+ "version": "4.61",
  "notes": [
   {
-   "version": "4.60",
-   "date": "2026-12-10",
-   "items": [
-    "Heures des chauffeurs : les mois passés s’importent aussi. Un fichier par mois (ex. du 01/10 au 31/10) apparaît dans la liste des mois ; une période sur plusieurs mois (ex. du 01/09 au 30/11) apparaît sous « Autres périodes », en cumul seul (Transics ne donne pas le détail par semaine dans ce cas).",
-    "Au-delà d’une semaine, le seuil de dépassement est proportionnel au nombre de jours (seuil × jours ÷ 7)."
-   ]
-  },
-  {
-   "version": "4.59",
+   "version": "4.61",
    "date": "2026-12-10",
    "items": [
     "Heures des chauffeurs : le rapprochement des noms du résumé Transics passe dans Paramètres › Noms Transics (section « Résumés d’activité (heures) »). Dans l’onglet Heures, un clic sur un chauffeur sans fiche ouvre toujours l’association."
@@ -165,6 +157,13 @@
    "items": [
     "Activité : nouveau sous-onglet « Chauffeurs / véhicules » avec les statistiques du mois d’après les rapports TX-REPORT : chauffeurs actifs, tracteurs utilisés, jours de travail, tracteurs en service par jour, tracteurs partagés, évolution mois par mois.",
     "Tableaux par type de chauffeur (national, régional, jockey), par chauffeur (jours, tracteurs différents, tracteur principal, changements de tracteur) et par tracteur (jours utilisés, jours sans chauffeur, chauffeur principal). Un clic ouvre le détail jour par jour."
+   ]
+  },
+  {
+   "version": "4.34",
+   "date": "2026-12-08",
+   "items": [
+    "Le rapprochement des noms Transics et la liste des véhicules hors parc passent dans Paramètres, onglet « Noms Transics » (administrateur). La page « Chauffeurs / véhicules » garde la recherche et la couverture."
    ]
   }
  ]
