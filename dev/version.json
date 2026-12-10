@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.61",
- "version": "4.61",
+ "release": "2026.12.10-v4.62",
+ "version": "4.62",
  "notes": [
+  {
+   "version": "4.62",
+   "date": "2026-12-10",
+   "items": [
+    "Nouvel onglet Consommation (menu de gauche) : importez l’export TX-REPORT « l/100 km » pour voir la consommation de chaque tracteur sur le mois, classée de la plus forte à la plus faible, avec le trait de la moyenne du parc. Un clic ouvre la fiche du tracteur jour par jour (km, litres, chauffeur du jour).",
+    "Vue Chauffeurs : la consommation de chaque chauffeur et l’écart avec la moyenne des tracteurs qu’il a conduits, d’après les rapports TX-REPORT « Chauffeurs / véhicules ». Les tracteurs sans mesure ou à la mesure douteuse sont signalés « à vérifier » et sortis de la moyenne ; ceux à moins de 500 km sur le mois passent en fin de liste."
+   ]
+  },
   {
    "version": "4.61",
    "date": "2026-12-10",
@@ -157,13 +165,6 @@
    "items": [
     "Activité : nouveau sous-onglet « Chauffeurs / véhicules » avec les statistiques du mois d’après les rapports TX-REPORT : chauffeurs actifs, tracteurs utilisés, jours de travail, tracteurs en service par jour, tracteurs partagés, évolution mois par mois.",
     "Tableaux par type de chauffeur (national, régional, jockey), par chauffeur (jours, tracteurs différents, tracteur principal, changements de tracteur) et par tracteur (jours utilisés, jours sans chauffeur, chauffeur principal). Un clic ouvre le détail jour par jour."
-   ]
-  },
-  {
-   "version": "4.34",
-   "date": "2026-12-08",
-   "items": [
-    "Le rapprochement des noms Transics et la liste des véhicules hors parc passent dans Paramètres, onglet « Noms Transics » (administrateur). La page « Chauffeurs / véhicules » garde la recherche et la couverture."
    ]
   }
  ]
