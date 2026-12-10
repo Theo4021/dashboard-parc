@@ -1,7 +1,16 @@
 {
- "release": "2026.12.09-v4.48",
- "version": "4.48",
+ "release": "2026.12.10-v4.50",
+ "version": "4.50",
  "notes": [
+  {
+   "version": "4.50",
+   "date": "2026-12-10",
+   "items": [
+    "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
+    "Les actions sont visibles dans la fiche : échanger, donner ou libérer le tracteur ou la semi, modifier la fiche. Le clic droit garde le même menu.",
+    "Rien ne change dans les données : recherche, filtres, export CSV et impression comme avant."
+   ]
+  },
   {
    "version": "4.48",
    "date": "2026-12-09",
@@ -154,16 +163,6 @@
    "date": "2026-12-08",
    "items": [
     "Activité : graphiques corrigés (ils débordaient sur le tableau en dessous et le second sortait de l’écran ; libellés des mois qui se chevauchaient)."
-   ]
-  },
-  {
-   "version": "4.28",
-   "date": "2026-12-08",
-   "items": [
-    "Activité : nouveau tableau « Par client » (commandes, trajets, km au prorata, CA, € / km, part du CA). Un clic sur un client affiche ses trajets.",
-    "Activité : comparaison avec le mois précédent (flèche et écart en % sous les indicateurs et colonne « Évol. CA » dans les tableaux).",
-    "Activité : graphiques « Évolution mois par mois » (CA, kilomètres ou € / km ; total et par exploitant) et classement des tracteurs par € / km.",
-    "Activité : un clic sur un exploitant n’affiche que ses tracteurs ; un clic sur un tracteur affiche ses trajets du mois (date, client, départ → arrivée, km, CA), avec export et accès au dossier."
    ]
   }
  ]
