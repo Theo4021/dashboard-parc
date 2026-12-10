@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.69",
- "version": "4.69",
+ "release": "2026.12.10-v4.70",
+ "version": "4.70",
  "notes": [
+  {
+   "version": "4.70",
+   "date": "2026-12-10",
+   "items": [
+    "Mise à jour automatique : quand une nouvelle version sort, chaque poste se met à jour tout seul (même page) dès qu’il n’est plus utilisé — onglet en arrière-plan ou 2 minutes sans souris ni clavier.",
+    "Si le poste est utilisé sans arrêt, la mise à jour se fait au bout de 30 minutes, après un compte à rebours de 60 secondes. Jamais pendant une saisie ou avec une fiche ouverte : elle attend la fin.",
+    "Aucune donnée n’est touchée : c’est un simple rechargement de la page. Paramètres › Utilisateurs montre la version de chaque poste."
+   ]
+  },
   {
    "version": "4.69",
    "date": "2026-12-10",
@@ -156,14 +165,6 @@
    "date": "2026-12-09",
    "items": [
     "Remplacement d’exploitant : les noms s’écrivent librement (tous les exploitants, pas seulement ceux du planning). Les noms déjà connus sont proposés pendant la saisie."
-   ]
-  },
-  {
-   "version": "4.42",
-   "date": "2026-12-09",
-   "items": [
-    "Remplacement d’exploitant (Paramètres › Planning) : quand un exploitant est absent (arrêt maladie, congés…), on indique qui le remplace, à partir de quand et jusqu’à quand (ou jusqu’à nouvel ordre).",
-    "Sur ces dates, ses tracteurs et ses chauffeurs sont comptés pour le remplaçant dans Activité (CA, km, filtres) et le rapport des heures est envoyé au remplaçant. Avant et après, rien ne change ; le planning, les fiches et les échéances ne sont pas modifiés."
    ]
   }
  ]
