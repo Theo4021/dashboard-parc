@@ -1,9 +1,9 @@
 {
- "release": "2026.12.10-v4.50",
- "version": "4.50",
+ "release": "2026.12.10-v4.51",
+ "version": "4.51",
  "notes": [
   {
-   "version": "4.50",
+   "version": "4.51",
    "date": "2026-12-10",
    "items": [
     "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
