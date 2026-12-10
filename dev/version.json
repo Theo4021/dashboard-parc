@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.65",
- "version": "4.65",
+ "release": "2026.12.10-v4.66",
+ "version": "4.66",
  "notes": [
+  {
+   "version": "4.66",
+   "date": "2026-12-10",
+   "items": [
+    "Consommation : chiffres et titres affichés exactement comme dans le reste du dashboard (même police, mêmes tailles).",
+    "Consommation : le haut de la liste est plus aéré (onglets Tracteurs / Chauffeurs, recherche, légende) et les lignes un peu plus espacées."
+   ]
+  },
   {
    "version": "4.65",
    "date": "2026-12-10",
@@ -152,13 +160,6 @@
    "items": [
     "Activité : on choisit la période en haut de page, « Mois », « Semaine » (avec ‹ › pour passer d’une semaine à l’autre) ou « Dates » (du … au …, un seul jour possible). Tous les onglets suivent : CA, km, tracteurs, chauffeurs, présence, clients, affrètement.",
     "En semaine, la comparaison se fait avec la semaine précédente et le graphique montre les 12 dernières semaines. Sur une semaine ou des dates, les kilomètres sont ceux des trajets (le relevé Scania est mensuel)."
-   ]
-  },
-  {
-   "version": "4.38",
-   "date": "2026-12-09",
-   "items": [
-    "Activité : présentation plus sobre (angles droits, un peu plus d’espace entre les blocs) et graphiques épurés (barres droites et plus fines, lignes fines, petits points)."
    ]
   }
  ]
