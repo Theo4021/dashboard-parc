@@ -899,3 +899,22 @@ body.white-mode .nav-count { color: var(--red); }
 .veh-check-val.soon { color: var(--orange); } .veh-check-val.late { color: var(--red); }
 .veh-counts { margin: 8px 0 0; }
 @media (max-width: 900px) { .veh-cards { grid-template-columns: 1fr; } }
+.hrs-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.hrs-bar select.input { width: auto; }
+.hrs-seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: var(--radius); }
+.hrs-seg button { height: 32px; padding: 0 12px; background: none; border: 0; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
+.hrs-seg button:hover { color: var(--text); background: var(--hover); }
+.hrs-seg button.active { background: var(--panel3); color: var(--text); }
+.hrs-ops { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-bottom: 8px; }
+.hrs-op { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+.hrs-op > span { font-size: 12px; color: var(--muted); }
+.hrs-op b { font-weight: 400; font-size: 17px; }
+.hrs-op b span { font-size: 12px; color: var(--muted); }
+.hrs-types { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+.hrs .aff-chips { align-items: center; }
+.hrs .aff-chips select.input { width: auto; height: 28px; }
+.hrs-over, .hrs-alert { color: var(--orange); }
+.hrs-alert { font-size: 12px; }
+.hrs-info { font-size: 12px; color: var(--muted); align-self: center; }
+.hrs-empty { display: flex; flex-direction: column; gap: 6px; }
+.hrs .toolbar .search-box { min-width: 220px; }

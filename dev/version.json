@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.54",
- "version": "4.54",
+ "release": "2026.12.10-v4.55",
+ "version": "4.55",
  "notes": [
+  {
+   "version": "4.55",
+   "date": "2026-12-10",
+   "items": [
+    "Chauffeurs : nouvel onglet « Heures ». Chaque jeudi, « Importer le résumé du jeudi » (résumé d’activité conducteur Transics, du 1er du mois à aujourd’hui) : le résumé est gardé dans Data/heures_chauffeurs.json.",
+    "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, dispo, effectif, repos, amplitude, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
+    "Dépassements en orange (par défaut 56 h de conduite et 48 h d’effectif par semaine, modifiables avec « Seuils… »). Le « Rapport des heures » par mail ne change pas ; il garde aussi le résumé."
+   ]
+  },
   {
    "version": "4.54",
    "date": "2026-12-10",
@@ -157,14 +166,6 @@
     "Nouvelle page « Chauffeurs / véhicules » dans le menu de gauche, sous Chauffeurs. Importez les rapports d’activités TX-REPORT (un fichier par mois ou par jour, plusieurs à la fois) : le dashboard garde seulement le jour, le chauffeur et le véhicule.",
     "Couverture de l’année mois par mois, tableau « qui était sur quel véhicule », recherche d’un chauffeur ou d’un véhicule sur toute l’année, export CSV, et liste des chauffeurs sans fiche et des véhicules hors parc.",
     "Réimporter un fichier ne crée pas de doublon et rien n’est jamais effacé. Nouveau fichier Data/chauffeurs_vehicules.json, créé au premier import."
-   ]
-  },
-  {
-   "version": "4.30",
-   "date": "2026-12-08",
-   "items": [
-    "Activité : nouveau tableau « Par affréteur » (trajets, commandes, km, CA facturé, € / km, part de l’affrètement, évolution). Un clic sur un affréteur affiche ses trajets.",
-    "Le nom de l’affréteur est lu dans l’export des trajets à partir de cette version : réimportez l’export des mois déjà importés pour les voir (les trajets du mois sont remplacés, sans doublon)."
    ]
   }
  ]
