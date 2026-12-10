@@ -78,6 +78,9 @@ body:not(.white-mode) .sidebar { background: linear-gradient(180deg, #111419 0%,
 .nav-btn.active { background: var(--redsoft); color: var(--text); border-left-color: var(--red); }
 .nav-btn.active .ico { color: var(--red); }
 .nav-btn[data-view="admin"] { margin-top: 10px; }
+.nav-head { padding: 14px 13px 4px; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); opacity: .8; }
+.nav-btn.nav-small { padding: 4px 13px 8px; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.nav-btn.nav-small .ico { width: 14px; height: 14px; }
 .nav-parent { width: 100%; background: none; border-top: 0; border-right: 0; border-bottom: 0; cursor: pointer; text-align: left; font: inherit; font-weight: 400; }
 .nav-parent > span { flex: 1; }
 .nav-parent.has-active { color: var(--text); }
@@ -104,6 +107,9 @@ body.nav-mini { --sidew: 68px; }
 body.nav-mini .nav { padding: 14px 8px; }
 body.nav-mini .nav-btn { justify-content: center; gap: 0; padding: 10px 0; position: relative; }
 body.nav-mini .nav-btn > span, body.nav-mini .nav-btn .chevron { display: none; }
+body.nav-mini .nav-head { height: 1px; padding: 0; margin: 8px 6px; font-size: 0; background: var(--line); opacity: 1; }
+body.nav-mini .nav-btn.nav-small { padding: 10px 0; }
+body.nav-mini .nav-btn.nav-small .ico { width: 20px; height: 20px; }
 body.nav-mini .nav-btn .nav-count { position: absolute; top: 2px; right: 4px; min-width: 16px; height: 15px; padding: 0 2px; font-size: 10.5px; }
 body.nav-mini .nav-group.open .nav-parent .nav-count { display: inline-grid; }
 body.nav-mini .nav-sub, body.nav-mini .nav-group.open .nav-sub { display: none; }

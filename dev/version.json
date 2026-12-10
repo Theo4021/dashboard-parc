@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.67",
- "version": "4.67",
+ "release": "2026.12.10-v4.68",
+ "version": "4.68",
  "notes": [
+  {
+   "version": "4.68",
+   "date": "2026-12-10",
+   "items": [
+    "Menu de gauche réorganisé en trois familles : Flotte (Parc, Chauffeurs, Suivi technique), Coûts et suivi (Incidents, Carburant, Activité) et Administration (Gestion administrative, Paramètres).",
+    "Chauffeurs regroupe Fiches, Heures et Véhicules conduits (ex « Chauffeurs / véhicules »). Incidents regroupe Casse et accidents, Sinistres et Amendes. Carburant regroupe Commandes cuve et Consommation. « Tous les services » devient un petit lien en haut du menu.",
+    "Les pages, leurs adresses et les pastilles rouges ne changent pas."
+   ]
+  },
   {
    "version": "4.67",
    "date": "2026-12-10",
@@ -154,13 +163,6 @@
    "date": "2026-12-09",
    "items": [
     "Menu de gauche : les compteurs (vidanges, contrôles en retard…) affichent seulement le chiffre en rouge, sans le carré rouge."
-   ]
-  },
-  {
-   "version": "4.40",
-   "date": "2026-12-09",
-   "items": [
-    "Tout le dashboard passe au style plus sobre de la page Activité : angles droits (cadres, boutons, filtres, étiquettes, fenêtres) et un peu plus d’espace dans les cadres et entre les indicateurs."
    ]
   }
  ]
