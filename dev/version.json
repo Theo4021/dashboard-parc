@@ -1,12 +1,12 @@
 {
- "release": "2026.12.10-v4.57",
- "version": "4.57",
+ "release": "2026.12.10-v4.58",
+ "version": "4.58",
  "notes": [
   {
-   "version": "4.57",
+   "version": "4.58",
    "date": "2026-12-10",
    "items": [
-    "Heures des chauffeurs : « Rapprocher les noms ». Les noms écrits autrement dans le résumé Transics (sans fiche ou rapprochés automatiquement) se relient à leur fiche chauffeur, une fois pour toutes ; le nom Transics reste affiché sous le nom de la fiche.",
+    "Heures des chauffeurs : le bouton s’appelle maintenant « Importer le résumé ». Nouveau : « Rapprocher les noms ». Les noms écrits autrement dans le résumé Transics (sans fiche ou rapprochés automatiquement) se relient à leur fiche chauffeur, une fois pour toutes ; le nom Transics reste affiché sous le nom de la fiche.",
     "Ces associations valent aussi pour le « Rapport des heures » par mail et sont les mêmes que dans Paramètres › Noms Transics : un chauffeur déjà associé là-bas est reconnu dans les heures quand son nom est écrit pareil."
    ]
   },
