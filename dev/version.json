@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.62",
- "version": "4.62",
+ "release": "2026.12.10-v4.63",
+ "version": "4.63",
  "notes": [
+  {
+   "version": "4.63",
+   "date": "2026-12-10",
+   "items": [
+    "Pages liste + fiche (Affectations, Véhicules, Consommation) : la page tient dans la hauteur de l’écran. Seule la liste défile dans son cadre, la fiche reste en place à droite ; la page ne se décale plus quand on descend dans la liste."
+   ]
+  },
   {
    "version": "4.62",
    "date": "2026-12-10",
@@ -157,14 +164,6 @@
     "Amendes, sinistres et casse : le chauffeur est pré-rempli d’après les rapports TX-REPORT (qui conduisait réellement le camion ce jour-là), sinon d’après l’affectation comme avant.",
     "Dossier véhicule : nouvelle section « Chauffeurs (Transics) » (qui a conduit le camion ces 60 derniers jours) et « Qui l’avait le … » indique le chauffeur réel du jour. Fiche chauffeur : nouvelle carte « Camions conduits ».",
     "Activité › Chauffeurs / véhicules : CA, kilomètres et € / km par chauffeur (trajets attribués au chauffeur du jour, au centime), classement des chauffeurs, présence (jours ouvrés sans camion), jockeys en remplacement d’un absent, et écarts entre l’affectation et le tracteur réellement conduit (rien n’est modifié)."
-   ]
-  },
-  {
-   "version": "4.35",
-   "date": "2026-12-08",
-   "items": [
-    "Activité : nouveau sous-onglet « Chauffeurs / véhicules » avec les statistiques du mois d’après les rapports TX-REPORT : chauffeurs actifs, tracteurs utilisés, jours de travail, tracteurs en service par jour, tracteurs partagés, évolution mois par mois.",
-    "Tableaux par type de chauffeur (national, régional, jockey), par chauffeur (jours, tracteurs différents, tracteur principal, changements de tracteur) et par tracteur (jours utilisés, jours sans chauffeur, chauffeur principal). Un clic ouvre le détail jour par jour."
    ]
   }
  ]

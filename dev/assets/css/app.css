@@ -949,3 +949,13 @@ body.white-mode .nav-count { color: var(--red); }
 .cso-h3 { margin: 18px 0 6px; font-size: 13px; font-weight: 500; }
 .cso-table td { font-size: 13px; }
 @media (max-width: 900px) { .cso-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media screen and (min-width: 1101px) and (min-height: 560px) {
+#page:has(> .page > .aff-split) { height: 100%; padding-bottom: 20px; display: flex; flex-direction: column; }
+#page > .page:has(> .aff-split) { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.page > .aff-split { flex: 1; min-height: 0; grid-template-rows: minmax(0, 1fr); }
+.page > .aff-split > .aff-left { display: flex; flex-direction: column; min-height: 0; max-height: 100%; height: 100%; }
+.page > .aff-split > .aff-left > * { flex: none; }
+.page > .aff-split > .aff-left > .list-view { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.page > .aff-split > .aff-left .table-wrap, .page > .aff-split > .aff-left > .cso-list { flex: 1; min-height: 0; max-height: none; }
+.page > .aff-split > .aff-detail { position: static; max-height: 100%; overflow: auto; min-height: 0; }
+}
