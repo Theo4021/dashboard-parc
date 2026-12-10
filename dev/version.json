@@ -1,13 +1,13 @@
 {
- "release": "2026.12.10-v4.55",
- "version": "4.55",
+ "release": "2026.12.10-v4.56",
+ "version": "4.56",
  "notes": [
   {
-   "version": "4.55",
+   "version": "4.56",
    "date": "2026-12-10",
    "items": [
     "Chauffeurs : nouvel onglet « Heures ». Chaque jeudi, « Importer le résumé du jeudi » (résumé d’activité conducteur Transics, du 1er du mois à aujourd’hui) : le résumé est gardé dans Data/heures_chauffeurs.json.",
-    "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, dispo, effectif, repos, amplitude, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
+    "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, effectif, repos, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
     "Dépassements en orange (par défaut 56 h de conduite et 48 h d’effectif par semaine, modifiables avec « Seuils… »). Le « Rapport des heures » par mail ne change pas ; il garde aussi le résumé."
    ]
   },
