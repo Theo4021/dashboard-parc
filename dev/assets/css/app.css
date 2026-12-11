@@ -924,6 +924,29 @@ body.white-mode .nav-count { color: var(--red); }
 .hrs-info { font-size: 12px; color: var(--muted); align-self: center; }
 .hrs-empty { display: flex; flex-direction: column; gap: 6px; }
 .hrs .toolbar .search-box { min-width: 220px; }
+.cso-period { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: -4px 0 16px; }
+.cso-per button + button { border-left: 1px solid var(--line); }
+.cso-nav-group { display: flex; align-items: stretch; height: 34px; }
+.cso-nav { width: 34px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid var(--line); color: var(--text); font: inherit; font-size: 16px; cursor: pointer; }
+.cso-nav:hover { background: var(--hover); }
+.cso-pick { position: relative; display: flex; align-items: center; gap: 8px; height: 34px; box-sizing: border-box; padding: 0 12px; border: 1px solid var(--line); color: var(--text); font-size: 13.5px; cursor: pointer; }
+.cso-pick:hover { background: var(--hover); }
+.cso-pick > svg { width: 15px; height: 15px; color: var(--muted); flex: none; }
+.cso-nav-group .cso-pick { min-width: 220px; border-left: 0; border-right: 0; }
+.cso-pick select, .cso-pick input { background: none; border: 0; color: inherit; font: inherit; padding: 0; outline: none; cursor: pointer; color-scheme: dark; }
+.cso-pick select { flex: 1; }
+.cso-pick select option { background: var(--panel); color: var(--text); }
+.cso-pick-date { flex: 1; }
+.cso-pick-date input { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.cso-pick:focus-within { border-color: var(--line2); }
+.cso-dates { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.cso-latest { font-size: 12.5px; background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0; }
+.cso-latest:hover { color: var(--text); }
+.cso-row.is-none .cso-row-main span { color: var(--muted); }
+.cso-day.missing .cso-bar { background: none; border: 1px dashed var(--line); border-bottom: 0; }
+.cso-day.missing .cso-lab { opacity: .6; }
+.cso-miss-note { margin: 6px 0 0; }
+body.white-mode .cso-pick select, body.white-mode .cso-pick input { color-scheme: light; }
 .cso-head-tools { display: flex; align-items: center; gap: 10px; }
 .cso-head-tools select.input { width: auto; }
 .cso-kpis, .cso-row, .cso-chart, .cso-gauge, .cso-badge, .cso-card { --t: var(--muted); }
