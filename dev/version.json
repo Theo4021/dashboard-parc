@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.73",
- "version": "4.73",
+ "release": "2026.12.10-v4.74",
+ "version": "4.74",
  "notes": [
+  {
+   "version": "4.74",
+   "date": "2026-12-11",
+   "items": [
+    "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, visites HSE, suivi VGP, suivi EPI et documents.",
+    "Le tableau de bord rassemble toutes les échéances dans un registre de conformité : en retard, sous 7, 30, 60 et 90 jours, dates manquantes. Les écarts critiques sont signalés en haut avec le bouton « Traiter les écarts ».",
+    "Indicateurs Qualité, Sécurité et Environnement sur 12 mois (non-conformités clôturées, VGP et EPI à jour, accidents et jours d’arrêt, consommation des tracteurs) et évolution mois par mois. Les registres sont vides au départ : chaque saisie alimente le tableau de bord."
+   ]
+  },
   {
    "version": "4.73",
    "date": "2026-12-11",
@@ -160,15 +169,6 @@
     "Activité › Chauffeurs simplifiée : 4 indicateurs (CA des chauffeurs, chauffeurs actifs, CA par chauffeur, CA par jour), puis « Par type de chauffeur », puis « Par chauffeur ».",
     "Liste des chauffeurs allégée : type, jours, tracteur principal, CA, CA / jour, km et € / km (le détail reste dans l’export CSV).",
     "Écarts d’affectation, jockeys en remplacement, présence et classement au CA / km regroupés en bas dans « Contrôles », repliés : un clic pour les ouvrir."
-   ]
-  },
-  {
-   "version": "4.46",
-   "date": "2026-12-09",
-   "items": [
-    "Activité › Chauffeurs : les indicateurs montrent ce que rapportent les chauffeurs (CA des chauffeurs, CA moyen par chauffeur, CA par jour de conduite, € / km) au lieu des jours de travail.",
-    "« Par type de chauffeur » (national, régional, jockey) : CA, part du CA, CA par chauffeur, CA par jour, € / km et évolution par rapport à la période précédente ; graphique du CA moyen par chauffeur, mois par mois, pour chaque type.",
-    "« Par chauffeur » : classé par CA, avec une colonne « CA / jour »."
    ]
   }
  ]
