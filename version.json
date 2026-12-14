@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.80",
- "version": "4.80",
+ "release": "2026.12.10-v4.81",
+ "version": "4.81",
  "notes": [
+  {
+   "version": "4.81",
+   "date": "2026-12-14",
+   "items": [
+    "Sécurité : les réglages de l’assistant demandent maintenant le mot de passe administrateur (l’identifiant seul ne suffit plus).",
+    "Sécurité : le logo est intégré au dashboard ; le dashboard ne contacte plus aucun site extérieur à l’ouverture. L’adresse interne d’EasyConnect n’est plus dans la version web, elle vient de la configuration privée."
+   ]
+  },
   {
    "version": "4.80",
    "date": "2026-12-14",
@@ -158,14 +166,6 @@
    "date": "2026-12-10",
    "items": [
     "Heures des chauffeurs : le rapprochement des noms du résumé Transics passe dans Paramètres › Noms Transics (section « Résumés d’activité (heures) »). Dans l’onglet Heures, un clic sur un chauffeur sans fiche ouvre toujours l’association."
-   ]
-  },
-  {
-   "version": "4.58",
-   "date": "2026-12-10",
-   "items": [
-    "Heures des chauffeurs : le bouton s’appelle maintenant « Importer le résumé ». Nouveau : « Rapprocher les noms ». Les noms écrits autrement dans le résumé Transics (sans fiche ou rapprochés automatiquement) se relient à leur fiche chauffeur, une fois pour toutes ; le nom Transics reste affiché sous le nom de la fiche.",
-    "Ces associations valent aussi pour le « Rapport des heures » par mail et sont les mêmes que dans Paramètres › Noms Transics : un chauffeur déjà associé là-bas est reconnu dans les heures quand son nom est écrit pareil."
    ]
   }
  ]
