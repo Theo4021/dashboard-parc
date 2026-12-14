@@ -1,12 +1,12 @@
 {
- "release": "2026.12.10-v4.74",
- "version": "4.74",
+ "release": "2026.12.10-v4.75",
+ "version": "4.75",
  "notes": [
   {
-   "version": "4.74",
-   "date": "2026-12-11",
+   "version": "4.75",
+   "date": "2026-12-14",
    "items": [
-    "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, visites HSE, suivi VGP, suivi EPI et documents.",
+    "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, suivi VGP, suivi EPI et documents.",
     "Le tableau de bord rassemble toutes les échéances dans un registre de conformité : en retard, sous 7, 30, 60 et 90 jours, dates manquantes. Les écarts critiques sont signalés en haut avec le bouton « Traiter les écarts ».",
     "Indicateurs Qualité, Sécurité et Environnement sur 12 mois (non-conformités clôturées, VGP et EPI à jour, accidents et jours d’arrêt, consommation des tracteurs) et évolution mois par mois. Les registres sont vides au départ : chaque saisie alimente le tableau de bord."
    ]
