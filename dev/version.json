@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.77",
- "version": "4.77",
+ "release": "2026.12.10-v4.78",
+ "version": "4.78",
  "notes": [
+  {
+   "version": "4.78",
+   "date": "2026-12-14",
+   "items": [
+    "Assistant : il comprend aussi le début ou la fin d’une immatriculation (« vidange GR128 », « GR-128 », « 128-QR ») et le numéro de parc d’une semi. Pour une semi, la vidange du groupe frigo est donnée avec le reste du suivi technique."
+   ]
+  },
   {
    "version": "4.77",
    "date": "2026-12-14",
@@ -158,16 +165,6 @@
    "items": [
     "Véhicules : nouvelle présentation « liste + dossier à droite », comme les Affectations. Un clic sur un véhicule affiche à droite son chauffeur, son kilométrage, son téléphone, ses contrôles avec les dates et les chauffeurs successifs ; « Ouvrir le dossier complet » mène au dossier comme avant.",
     "Filtres carrés (Parc, Tracteurs, Semis, Porteurs, Non affectés, Entretien en retard, Immobilisés, Inactifs, Tous), menu « Trier » ; clic droit sur une ligne : changer le statut. Export CSV et impression comme avant."
-   ]
-  },
-  {
-   "version": "4.53",
-   "date": "2026-12-10",
-   "items": [
-    "Un chauffeur sur un porteur n’a pas de semi : il n’est plus compté dans « À régler », sa fiche montre une carte « Porteur » sans case « Pas de semi ».",
-    "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
-    "Les actions sont visibles dans la fiche : échanger, donner ou libérer le tracteur ou la semi, modifier la fiche. Le clic droit garde le même menu.",
-    "Rien ne change dans les données : recherche, filtres, export CSV et impression comme avant."
    ]
   }
  ]
