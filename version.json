@@ -1,7 +1,61 @@
 {
- "release": "2026.12.10-v4.72",
- "version": "4.72",
+ "release": "2026.12.10-v4.79",
+ "version": "4.79",
  "notes": [
+  {
+   "version": "4.79",
+   "date": "2026-12-14",
+   "items": [
+    "Assistant : il apprend de vos questions. Une question non comprise est notée (fichier assistant_apprentissage.json dans Data, avec les noms et immatriculations remplacés par des étiquettes). Sous chaque réponse, « Ce n’est pas ça ? » permet de choisir la bonne réponse : elle est retenue pour tous les postes. L’administrateur voit la liste des questions non comprises dans les réglages de l’assistant.",
+    "Assistant : historique des affectations (« Qui était sur AB-123-CD le 3 novembre ? », « Depuis quand Dupont a ce camion ? »), questions combinées (« Vidanges en retard chez <exploitant> », « Semis libres »), classements (« Les 5 chauffeurs qui consomment le plus »), comparaison de deux mois (« Conso de novembre contre octobre ») et rentabilité (« Tracteur le moins rentable »).",
+    "Assistant : « exporte » dans la question télécharge la liste en Excel ; un bouton « Exporter en Excel » est aussi proposé sous chaque liste.",
+    "Assistant : nouvelles actions, toujours avec la fiche pré-remplie et rien d’enregistré sans « Enregistrer » : déclarer une amende, enregistrer une vidange faite, déclarer un presque-accident (zone reprise de la question).",
+    "Assistant : le point du jour à la première ouverture de la journée (retards, écarts critiques QHSE, permis qui expirent, amendes à traiter), Ctrl+Espace pour l’ouvrir ou le fermer, et des réponses QHSE par registre et par zone (« Qui a son CACES qui expire ? », « Risques élevés au quai »)."
+   ]
+  },
+  {
+   "version": "4.78",
+   "date": "2026-12-14",
+   "items": [
+    "Assistant : il comprend aussi le début ou la fin d’une immatriculation (« vidange GR128 », « GR-128 », « 128-QR ») et le numéro de parc d’une semi. Pour une semi, la vidange du groupe frigo est donnée avec le reste du suivi technique."
+   ]
+  },
+  {
+   "version": "4.77",
+   "date": "2026-12-14",
+   "items": [
+    "Nouveau : l’Assistant (bouton en bas à droite). Posez une question en français sur les données du dashboard : « Qui est sur AB-123-CD ? », « Quel camion a Dupont ? », « Qu’est-ce qui est en retard ? », « Téléphone de Dupont », « Conso du parc ce mois », « Qui dépasse les heures ? »…",
+    "« Mets Dupont sur AB-123-CD » ouvre la fiche d’affectation déjà remplie : rien n’est enregistré tant que vous ne cliquez pas sur « Enregistrer ».",
+    "L’assistant fonctionne entièrement sur le poste, sans internet : aucune donnée n’est envoyée. Il répond uniquement avec les données du dashboard. L’administrateur choisit qui peut l’utiliser (icône bouclier dans la fenêtre de l’assistant)."
+   ]
+  },
+  {
+   "version": "4.76",
+   "date": "2026-12-14",
+   "items": [
+    "QHSE recentré sur le site : « Zone » (atelier, quai, entrepôt…) au lieu de « Site », plus de véhicule ni d’accident de la route, plus de consommation des tracteurs dans l’environnement.",
+    "Nouveaux registres : Document unique (risques par zone, gravité × probabilité, matrice des risques, action en un clic), Habilitations (CACES, SST, électrique, incendie, recyclage calculé), Sécurité incendie, Déchets (bordereaux), Eau et énergie, Quarts d’heure sécurité.",
+    "Tableau de bord : déclaration rapide d’un presque-accident (3 champs) et rapport mensuel à imprimer ou enregistrer en PDF. Le registre de conformité reprend toutes les nouvelles échéances."
+   ]
+  },
+  {
+   "version": "4.75",
+   "date": "2026-12-14",
+   "items": [
+    "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, suivi VGP, suivi EPI et documents.",
+    "Le tableau de bord rassemble toutes les échéances dans un registre de conformité : en retard, sous 7, 30, 60 et 90 jours, dates manquantes. Les écarts critiques sont signalés en haut avec le bouton « Traiter les écarts ».",
+    "Indicateurs Qualité, Sécurité et Environnement sur 12 mois (non-conformités clôturées, VGP et EPI à jour, accidents et jours d’arrêt, consommation des tracteurs) et évolution mois par mois. Les registres sont vides au départ : chaque saisie alimente le tableau de bord."
+   ]
+  },
+  {
+   "version": "4.73",
+   "date": "2026-12-11",
+   "items": [
+    "Nouveau : Activité › Rentabilité. Pour chaque tracteur, le chiffre d’affaires des trajets moins le gazole consommé : marge après gazole, marge par km et part du gazole dans le CA, du plus rentable au moins rentable.",
+    "Les tracteurs dont le gazole dépasse 50 % du CA, ou qui perdent de l’argent, sont signalés. Un clic ouvre la fiche : explication en une phrase et les 12 derniers mois (CA et gazole).",
+    "Vue par exploitant. Prix du gazole : moyenne des commandes cuve du mois, ou prix saisi à la main (bouton « Prix du gazole »)."
+   ]
+  },
   {
    "version": "4.72",
    "date": "2026-12-11",
@@ -114,61 +168,6 @@
     "Chauffeurs : nouvel onglet « Heures ». Chaque jeudi, « Importer le résumé du jeudi » (résumé d’activité conducteur Transics, du 1er du mois à aujourd’hui) : le résumé est gardé dans Data/heures_chauffeurs.json.",
     "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, effectif, repos, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
     "Dépassements en orange (par défaut 56 h de conduite et 48 h d’effectif par semaine, modifiables avec « Seuils… »). Le « Rapport des heures » par mail ne change pas ; il garde aussi le résumé."
-   ]
-  },
-  {
-   "version": "4.54",
-   "date": "2026-12-10",
-   "items": [
-    "Véhicules : nouvelle présentation « liste + dossier à droite », comme les Affectations. Un clic sur un véhicule affiche à droite son chauffeur, son kilométrage, son téléphone, ses contrôles avec les dates et les chauffeurs successifs ; « Ouvrir le dossier complet » mène au dossier comme avant.",
-    "Filtres carrés (Parc, Tracteurs, Semis, Porteurs, Non affectés, Entretien en retard, Immobilisés, Inactifs, Tous), menu « Trier » ; clic droit sur une ligne : changer le statut. Export CSV et impression comme avant."
-   ]
-  },
-  {
-   "version": "4.53",
-   "date": "2026-12-10",
-   "items": [
-    "Un chauffeur sur un porteur n’a pas de semi : il n’est plus compté dans « À régler », sa fiche montre une carte « Porteur » sans case « Pas de semi ».",
-    "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
-    "Les actions sont visibles dans la fiche : échanger, donner ou libérer le tracteur ou la semi, modifier la fiche. Le clic droit garde le même menu.",
-    "Rien ne change dans les données : recherche, filtres, export CSV et impression comme avant."
-   ]
-  },
-  {
-   "version": "4.48",
-   "date": "2026-12-09",
-   "items": [
-    "Remplacements d’exploitant (Paramètres › Planning) pris en compte aussi dans le Suivi technique : colonne Exploitant, filtre par exploitant, calendrier et impression.",
-    "Fiche chauffeur : l’exploitant affiché est celui qui remplace, avec « (remplace … jusqu’au …) ».",
-    "Amendes › Par exploitant : exploitant qui gérait le véhicule le jour de l’amende.",
-    "Rien n’est modifié dans les échéances ni les fiches : à la fin du remplacement, l’exploitant d’origine revient tout seul."
-   ]
-  },
-  {
-   "version": "4.47",
-   "date": "2026-12-09",
-   "items": [
-    "Activité › Chauffeurs simplifiée : 4 indicateurs (CA des chauffeurs, chauffeurs actifs, CA par chauffeur, CA par jour), puis « Par type de chauffeur », puis « Par chauffeur ».",
-    "Liste des chauffeurs allégée : type, jours, tracteur principal, CA, CA / jour, km et € / km (le détail reste dans l’export CSV).",
-    "Écarts d’affectation, jockeys en remplacement, présence et classement au CA / km regroupés en bas dans « Contrôles », repliés : un clic pour les ouvrir."
-   ]
-  },
-  {
-   "version": "4.46",
-   "date": "2026-12-09",
-   "items": [
-    "Activité › Chauffeurs : les indicateurs montrent ce que rapportent les chauffeurs (CA des chauffeurs, CA moyen par chauffeur, CA par jour de conduite, € / km) au lieu des jours de travail.",
-    "« Par type de chauffeur » (national, régional, jockey) : CA, part du CA, CA par chauffeur, CA par jour, € / km et évolution par rapport à la période précédente ; graphique du CA moyen par chauffeur, mois par mois, pour chaque type.",
-    "« Par chauffeur » : classé par CA, avec une colonne « CA / jour »."
-   ]
-  },
-  {
-   "version": "4.45",
-   "date": "2026-12-09",
-   "items": [
-    "Dashboard plus rapide avec beaucoup de données (test de charge jusqu’à deux ans de trajets) : passer d’une semaine à l’autre dans Activité ne recalcule plus tout le graphique, et l’exploitant des véhicules est calculé une seule fois au lieu de relire toutes les échéances à chaque ligne.",
-    "Activité : le graphique « par exploitant » se met à jour tout de suite après un remplacement d’exploitant, un nouveau planning ou une modification des échéances.",
-    "Synchronisation entre postes : les gros fichiers de Data (plus de 2 Mo, comme l’activité sur plusieurs mois) ne sont plus relus en entier chaque minute mais toutes les 10 minutes ; un changement fait par un autre poste est toujours vu en quelques secondes (date et taille vérifiées toutes les 5 secondes)."
    ]
   }
  ]
