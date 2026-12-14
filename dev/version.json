@@ -1,7 +1,18 @@
 {
- "release": "2026.12.10-v4.78",
- "version": "4.78",
+ "release": "2026.12.10-v4.79",
+ "version": "4.79",
  "notes": [
+  {
+   "version": "4.79",
+   "date": "2026-12-14",
+   "items": [
+    "Assistant : il apprend de vos questions. Une question non comprise est notée (fichier assistant_apprentissage.json dans Data, avec les noms et immatriculations remplacés par des étiquettes). Sous chaque réponse, « Ce n’est pas ça ? » permet de choisir la bonne réponse : elle est retenue pour tous les postes. L’administrateur voit la liste des questions non comprises dans les réglages de l’assistant.",
+    "Assistant : historique des affectations (« Qui était sur AB-123-CD le 3 novembre ? », « Depuis quand Dupont a ce camion ? »), questions combinées (« Vidanges en retard chez <exploitant> », « Semis libres »), classements (« Les 5 chauffeurs qui consomment le plus »), comparaison de deux mois (« Conso de novembre contre octobre ») et rentabilité (« Tracteur le moins rentable »).",
+    "Assistant : « exporte » dans la question télécharge la liste en Excel ; un bouton « Exporter en Excel » est aussi proposé sous chaque liste.",
+    "Assistant : nouvelles actions, toujours avec la fiche pré-remplie et rien d’enregistré sans « Enregistrer » : déclarer une amende, enregistrer une vidange faite, déclarer un presque-accident (zone reprise de la question).",
+    "Assistant : le point du jour à la première ouverture de la journée (retards, écarts critiques QHSE, permis qui expirent, amendes à traiter), Ctrl+Espace pour l’ouvrir ou le fermer, et des réponses QHSE par registre et par zone (« Qui a son CACES qui expire ? », « Risques élevés au quai »)."
+   ]
+  },
   {
    "version": "4.78",
    "date": "2026-12-14",
@@ -157,14 +168,6 @@
     "Chauffeurs : nouvel onglet « Heures ». Chaque jeudi, « Importer le résumé du jeudi » (résumé d’activité conducteur Transics, du 1er du mois à aujourd’hui) : le résumé est gardé dans Data/heures_chauffeurs.json.",
     "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, effectif, repos, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
     "Dépassements en orange (par défaut 56 h de conduite et 48 h d’effectif par semaine, modifiables avec « Seuils… »). Le « Rapport des heures » par mail ne change pas ; il garde aussi le résumé."
-   ]
-  },
-  {
-   "version": "4.54",
-   "date": "2026-12-10",
-   "items": [
-    "Véhicules : nouvelle présentation « liste + dossier à droite », comme les Affectations. Un clic sur un véhicule affiche à droite son chauffeur, son kilométrage, son téléphone, ses contrôles avec les dates et les chauffeurs successifs ; « Ouvrir le dossier complet » mène au dossier comme avant.",
-    "Filtres carrés (Parc, Tracteurs, Semis, Porteurs, Non affectés, Entretien en retard, Immobilisés, Inactifs, Tous), menu « Trier » ; clic droit sur une ligne : changer le statut. Export CSV et impression comme avant."
    ]
   }
  ]

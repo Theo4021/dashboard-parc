@@ -1155,3 +1155,10 @@ body.on-services .as-fab { display: none; }
 .as-table td { padding: 3px 10px 3px 0; vertical-align: middle; }
 .as-form { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--line); }
 .as-form .input { flex: 1; }
+.as-msg ol.as-list { padding-left: 22px; }
+.as-fix { margin-top: 6px; }
+.as-fix .as-fix-btn { color: var(--muted); }
+.as-msg #asExport { margin-top: 2px; }
+.as-unknown { margin-top: 16px; }
+.as-unknown h3 { font-size: 14px; font-weight: 500; margin: 0 0 4px; }
+.as-unknown .as-table td:first-child { max-width: 260px; overflow-wrap: anywhere; }
