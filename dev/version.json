@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.79",
- "version": "4.79",
+ "release": "2026.12.10-v4.80",
+ "version": "4.80",
  "notes": [
+  {
+   "version": "4.80",
+   "date": "2026-12-14",
+   "items": [
+    "QHSE : le document unique, les quarts d’heure sécurité et la partie Environnement (déchets, eau et énergie) sont retirés du menu, du tableau de bord, du rapport mensuel et de l’assistant. Les fichiers déjà enregistrés dans Data ne sont ni modifiés ni supprimés."
+   ]
+  },
   {
    "version": "4.79",
    "date": "2026-12-14",
@@ -159,15 +166,6 @@
    "items": [
     "Heures des chauffeurs : le bouton s’appelle maintenant « Importer le résumé ». Nouveau : « Rapprocher les noms ». Les noms écrits autrement dans le résumé Transics (sans fiche ou rapprochés automatiquement) se relient à leur fiche chauffeur, une fois pour toutes ; le nom Transics reste affiché sous le nom de la fiche.",
     "Ces associations valent aussi pour le « Rapport des heures » par mail et sont les mêmes que dans Paramètres › Noms Transics : un chauffeur déjà associé là-bas est reconnu dans les heures quand son nom est écrit pareil."
-   ]
-  },
-  {
-   "version": "4.56",
-   "date": "2026-12-10",
-   "items": [
-    "Chauffeurs : nouvel onglet « Heures ». Chaque jeudi, « Importer le résumé du jeudi » (résumé d’activité conducteur Transics, du 1er du mois à aujourd’hui) : le résumé est gardé dans Data/heures_chauffeurs.json.",
-    "Cumul du mois ou semaine par semaine (écart entre deux imports), conduite, travail, effectif, repos, km et jours par chauffeur ; encadrés par exploitant et moyennes par type.",
-    "Dépassements en orange (par défaut 56 h de conduite et 48 h d’effectif par semaine, modifiables avec « Seuils… »). Le « Rapport des heures » par mail ne change pas ; il garde aussi le résumé."
    ]
   }
  ]
