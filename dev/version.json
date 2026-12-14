@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.76",
- "version": "4.76",
+ "release": "2026.12.10-v4.77",
+ "version": "4.77",
  "notes": [
+  {
+   "version": "4.77",
+   "date": "2026-12-14",
+   "items": [
+    "Nouveau : l’Assistant (bouton en bas à droite). Posez une question en français sur les données du dashboard : « Qui est sur AB-123-CD ? », « Quel camion a Dupont ? », « Qu’est-ce qui est en retard ? », « Téléphone de Dupont », « Conso du parc ce mois », « Qui dépasse les heures ? »…",
+    "« Mets Dupont sur AB-123-CD » ouvre la fiche d’affectation déjà remplie : rien n’est enregistré tant que vous ne cliquez pas sur « Enregistrer ».",
+    "L’assistant fonctionne entièrement sur le poste, sans internet : aucune donnée n’est envoyée. Il répond uniquement avec les données du dashboard. L’administrateur choisit qui peut l’utiliser (icône bouclier dans la fenêtre de l’assistant)."
+   ]
+  },
   {
    "version": "4.76",
    "date": "2026-12-14",
@@ -159,16 +168,6 @@
     "Affectations : nouvelle présentation « liste + fiche à droite ». Un clic sur un chauffeur affiche sa fiche : tracteur, semi, téléphone du camion, prochains contrôles et vidange, historique des véhicules.",
     "Les actions sont visibles dans la fiche : échanger, donner ou libérer le tracteur ou la semi, modifier la fiche. Le clic droit garde le même menu.",
     "Rien ne change dans les données : recherche, filtres, export CSV et impression comme avant."
-   ]
-  },
-  {
-   "version": "4.48",
-   "date": "2026-12-09",
-   "items": [
-    "Remplacements d’exploitant (Paramètres › Planning) pris en compte aussi dans le Suivi technique : colonne Exploitant, filtre par exploitant, calendrier et impression.",
-    "Fiche chauffeur : l’exploitant affiché est celui qui remplace, avec « (remplace … jusqu’au …) ».",
-    "Amendes › Par exploitant : exploitant qui gérait le véhicule le jour de l’amende.",
-    "Rien n’est modifié dans les échéances ni les fiches : à la fin du remplacement, l’exploitant d’origine revient tout seul."
    ]
   }
  ]
