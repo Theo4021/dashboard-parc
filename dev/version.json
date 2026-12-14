@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.75",
- "version": "4.75",
+ "release": "2026.12.10-v4.76",
+ "version": "4.76",
  "notes": [
+  {
+   "version": "4.76",
+   "date": "2026-12-14",
+   "items": [
+    "QHSE recentré sur le site : « Zone » (atelier, quai, entrepôt…) au lieu de « Site », plus de véhicule ni d’accident de la route, plus de consommation des tracteurs dans l’environnement.",
+    "Nouveaux registres : Document unique (risques par zone, gravité × probabilité, matrice des risques, action en un clic), Habilitations (CACES, SST, électrique, incendie, recyclage calculé), Sécurité incendie, Déchets (bordereaux), Eau et énergie, Quarts d’heure sécurité.",
+    "Tableau de bord : déclaration rapide d’un presque-accident (3 champs) et rapport mensuel à imprimer ou enregistrer en PDF. Le registre de conformité reprend toutes les nouvelles échéances."
+   ]
+  },
   {
    "version": "4.75",
    "date": "2026-12-14",
@@ -160,15 +169,6 @@
     "Fiche chauffeur : l’exploitant affiché est celui qui remplace, avec « (remplace … jusqu’au …) ».",
     "Amendes › Par exploitant : exploitant qui gérait le véhicule le jour de l’amende.",
     "Rien n’est modifié dans les échéances ni les fiches : à la fin du remplacement, l’exploitant d’origine revient tout seul."
-   ]
-  },
-  {
-   "version": "4.47",
-   "date": "2026-12-09",
-   "items": [
-    "Activité › Chauffeurs simplifiée : 4 indicateurs (CA des chauffeurs, chauffeurs actifs, CA par chauffeur, CA par jour), puis « Par type de chauffeur », puis « Par chauffeur ».",
-    "Liste des chauffeurs allégée : type, jours, tracteur principal, CA, CA / jour, km et € / km (le détail reste dans l’export CSV).",
-    "Écarts d’affectation, jockeys en remplacement, présence et classement au CA / km regroupés en bas dans « Contrôles », repliés : un clic pour les ouvrir."
    ]
   }
  ]
