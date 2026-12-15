@@ -1166,3 +1166,4 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .as-unknown { margin-top: 16px; }
 .as-unknown h3 { font-size: 14px; font-weight: 500; margin: 0 0 4px; }
 .as-unknown .as-table td:first-child { max-width: 260px; overflow-wrap: anywhere; }
+.text-late { color: var(--red); }

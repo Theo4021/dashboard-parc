@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.83",
- "version": "4.83",
+ "release": "2026.12.10-v4.84",
+ "version": "4.84",
  "notes": [
+  {
+   "version": "4.84",
+   "date": "2026-12-15",
+   "items": [
+    "Parc > Incidents : nouvel onglet « Courriers » pour les papiers reçus qui ne sont pas des amendes (péages impayés, fourrière, relances, douane, préfecture…). Chaque courrier a son émetteur, sa référence, le véhicule et le chauffeur, le montant, une date limite, la suite donnée et le scan en pièce jointe.",
+    "Courriers : une alerte apparaît dans les notifications et les priorités de l’accueil 15 jours avant la date limite, et passe en rouge si elle est dépassée. Elle disparaît quand le courrier est « Payé » ou « Classé »."
+   ]
+  },
   {
    "version": "4.83",
    "date": "2026-12-15",
@@ -162,13 +170,6 @@
    "date": "2026-12-10",
    "items": [
     "Chauffeurs › Liste : comme les Affectations, la page tient dans la hauteur de l’écran. La liste des chauffeurs et la fiche défilent chacune dans leur cadre, la page ne se décale plus."
-   ]
-  },
-  {
-   "version": "4.63",
-   "date": "2026-12-10",
-   "items": [
-    "Pages liste + fiche (Affectations, Véhicules, Consommation) : la page tient dans la hauteur de l’écran. Seule la liste défile dans son cadre, la fiche reste en place à droite ; la page ne se décale plus quand on descend dans la liste."
    ]
   }
  ]
