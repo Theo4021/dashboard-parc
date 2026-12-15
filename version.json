@@ -1,7 +1,25 @@
 {
- "release": "2026.12.10-v4.84",
- "version": "4.84",
+ "release": "2026.12.10-v4.86",
+ "version": "4.86",
  "notes": [
+  {
+   "version": "4.86",
+   "date": "2026-12-15",
+   "items": [
+    "TICPE : nouveau tableau « Kilométrages au … » sous la liste des tracteurs. Il donne le kilométrage de chaque tracteur au dernier jour du trimestre choisi (30 juin, 30 septembre…), demandé pour la déclaration.",
+    "Source de chaque kilométrage : le totalisateur du relevé Scania du dernier mois du trimestre (importé dans Activité) ; sinon une estimation à partir des kilométrages des pleins juste avant et juste après la fin du trimestre (il faut donc aussi le relevé gazole du mois suivant) ; sinon « À saisir ». Les kilométrages tapés à la pompe incohérents sont écartés et signalés « À contrôler ».",
+    "Un clic sur une ligne permet de saisir ou de corriger le kilométrage à la main (prioritaire, rangé dans Data/ticpe_km_fin_trimestre.json). Bouton Excel pour la déclaration."
+   ]
+  },
+  {
+   "version": "4.85",
+   "date": "2026-12-15",
+   "items": [
+    "QHSE : le graphique « Évolution sur 12 mois » du tableau de bord garde une taille normale sur les grands écrans (il s’agrandissait sur toute la largeur).",
+    "QHSE : la carte « Route » du tableau de bord est remplacée par « Environnement » : événements environnementaux, non-conformités et actions du domaine Environnement. Le QHSE ne lit plus rien du Parc : les réclamations clients sont maintenant simplement comptées sur 12 mois (au lieu d’être rapportées aux commandes de l’Activité).",
+    "QHSE : chaque fiche (non-conformité, action, événement, visite, protocole, accueil, VGP, documents…) accepte maintenant des pièces jointes. On peut glisser-déposer les fichiers n’importe où sur la fiche, même avant de l’enregistrer : ils sont ajoutés au moment de « Enregistrer ». Ils sont rangés dans le dossier pieces_jointes_qhse."
+   ]
+  },
   {
    "version": "4.84",
    "date": "2026-12-15",
@@ -156,20 +174,6 @@
    "items": [
     "Consommation : chiffres et titres affichés exactement comme dans le reste du dashboard (même police, mêmes tailles).",
     "Consommation : le haut de la liste est plus aéré (onglets Tracteurs / Chauffeurs, recherche, légende) et les lignes un peu plus espacées."
-   ]
-  },
-  {
-   "version": "4.65",
-   "date": "2026-12-10",
-   "items": [
-    "Consommation : nouvelle présentation. En haut, la moyenne du parc, les km, le gazole consommé et la répartition des tracteurs. Couleurs selon l’écart à la moyenne (vert économe, bleu dans la moyenne, orange au-dessus, rouge très au-dessus), rang dans la liste, jauge et graphique jour par jour avec repères. Nouvelle icône dans le menu."
-   ]
-  },
-  {
-   "version": "4.64",
-   "date": "2026-12-10",
-   "items": [
-    "Chauffeurs › Liste : comme les Affectations, la page tient dans la hauteur de l’écran. La liste des chauffeurs et la fiche défilent chacune dans leur cadre, la page ne se décale plus."
    ]
   }
  ]
