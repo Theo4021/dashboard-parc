@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.85",
- "version": "4.85",
+ "release": "2026.12.10-v4.86",
+ "version": "4.86",
  "notes": [
+  {
+   "version": "4.86",
+   "date": "2026-12-15",
+   "items": [
+    "TICPE : nouveau tableau « Kilométrages au … » sous la liste des tracteurs. Il donne le kilométrage de chaque tracteur au dernier jour du trimestre choisi (30 juin, 30 septembre…), demandé pour la déclaration.",
+    "Source de chaque kilométrage : le totalisateur du relevé Scania du dernier mois du trimestre (importé dans Activité) ; sinon une estimation à partir des kilométrages des pleins juste avant et juste après la fin du trimestre (il faut donc aussi le relevé gazole du mois suivant) ; sinon « À saisir ». Les kilométrages tapés à la pompe incohérents sont écartés et signalés « À contrôler ».",
+    "Un clic sur une ligne permet de saisir ou de corriger le kilométrage à la main (prioritaire, rangé dans Data/ticpe_km_fin_trimestre.json). Bouton Excel pour la déclaration."
+   ]
+  },
   {
    "version": "4.85",
    "date": "2026-12-15",
@@ -165,13 +174,6 @@
    "items": [
     "Consommation : chiffres et titres affichés exactement comme dans le reste du dashboard (même police, mêmes tailles).",
     "Consommation : le haut de la liste est plus aéré (onglets Tracteurs / Chauffeurs, recherche, légende) et les lignes un peu plus espacées."
-   ]
-  },
-  {
-   "version": "4.65",
-   "date": "2026-12-10",
-   "items": [
-    "Consommation : nouvelle présentation. En haut, la moyenne du parc, les km, le gazole consommé et la répartition des tracteurs. Couleurs selon l’écart à la moyenne (vert économe, bleu dans la moyenne, orange au-dessus, rouge très au-dessus), rang dans la liste, jauge et graphique jour par jour avec repères. Nouvelle icône dans le menu."
    ]
   }
  ]
