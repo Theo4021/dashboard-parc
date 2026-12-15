@@ -7,6 +7,7 @@
    "date": "2026-12-15",
    "items": [
     "QHSE : le graphique « Évolution sur 12 mois » du tableau de bord garde une taille normale sur les grands écrans (il s’agrandissait sur toute la largeur).",
+    "QHSE : la carte « Route » du tableau de bord est remplacée par « Environnement » : événements environnementaux, non-conformités et actions du domaine Environnement. Le QHSE ne lit plus rien du Parc : les réclamations clients sont maintenant simplement comptées sur 12 mois (au lieu d’être rapportées aux commandes de l’Activité).",
     "QHSE : chaque fiche (non-conformité, action, événement, visite, protocole, accueil, VGP, documents…) accepte maintenant des pièces jointes. On peut glisser-déposer les fichiers n’importe où sur la fiche, même avant de l’enregistrer : ils sont ajoutés au moment de « Enregistrer ». Ils sont rangés dans le dossier pieces_jointes_qhse."
    ]
   },
