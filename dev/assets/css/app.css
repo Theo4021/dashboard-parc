@@ -1087,7 +1087,14 @@ body.white-mode .cso-pick select, body.white-mode .cso-pick input { color-scheme
 .qh-alert small { color: var(--muted); }
 .qh-start { margin-bottom: 14px; }
 .qh-start h3 { margin: 0 0 4px; }
-.qh-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.qh-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.qh-rates { margin-bottom: 14px; }
+.qh-rates .panel-head { align-items: center; }
+.qh-rates-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+.qh-rate { display: flex; flex-direction: column; gap: 2px; border-left: 3px solid var(--line2); padding: 4px 12px; }
+.qh-rate span { font-size: 11.5px; letter-spacing: .05em; color: var(--muted); }
+.qh-rate strong { font-size: 26px; font-weight: 500; line-height: 1.2; }
+@media (max-width: 640px) { .qh-rates-row { grid-template-columns: 1fr; } }
 .qh-card { border-top: 2px solid var(--line2); }
 .qh-card[data-domain="q"] { border-top-color: var(--blue); }
 .qh-card[data-domain="s"] { border-top-color: var(--red); }
