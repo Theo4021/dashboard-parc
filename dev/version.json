@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.84",
- "version": "4.84",
+ "release": "2026.12.10-v4.85",
+ "version": "4.85",
  "notes": [
+  {
+   "version": "4.85",
+   "date": "2026-12-15",
+   "items": [
+    "QHSE : le graphique « Évolution sur 12 mois » du tableau de bord garde une taille normale sur les grands écrans (il s’agrandissait sur toute la largeur).",
+    "QHSE : chaque fiche (non-conformité, action, événement, visite, protocole, accueil, VGP, documents…) accepte maintenant des pièces jointes. On peut glisser-déposer les fichiers n’importe où sur la fiche, même avant de l’enregistrer : ils sont ajoutés au moment de « Enregistrer ». Ils sont rangés dans le dossier pieces_jointes_qhse."
+   ]
+  },
   {
    "version": "4.84",
    "date": "2026-12-15",
@@ -163,13 +171,6 @@
    "date": "2026-12-10",
    "items": [
     "Consommation : nouvelle présentation. En haut, la moyenne du parc, les km, le gazole consommé et la répartition des tracteurs. Couleurs selon l’écart à la moyenne (vert économe, bleu dans la moyenne, orange au-dessus, rouge très au-dessus), rang dans la liste, jauge et graphique jour par jour avec repères. Nouvelle icône dans le menu."
-   ]
-  },
-  {
-   "version": "4.64",
-   "date": "2026-12-10",
-   "items": [
-    "Chauffeurs › Liste : comme les Affectations, la page tient dans la hauteur de l’écran. La liste des chauffeurs et la fiche défilent chacune dans leur cadre, la page ne se décale plus."
    ]
   }
  ]

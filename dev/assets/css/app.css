@@ -1113,7 +1113,7 @@ body.white-mode .cso-pick select, body.white-mode .cso-pick input { color-scheme
 .qh-reg .panel-head { margin-bottom: 8px; }
 tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .qh-chart-box { width: 100%; overflow: hidden; }
-.qh-chart { width: 100%; height: auto; display: block; }
+.qh-chart { width: 100%; max-width: 760px; height: auto; display: block; }
 .qh-chart text { fill: var(--muted); font-size: 11px; font-family: inherit; }
 .qh-chart line.grid { stroke: var(--line); stroke-width: 1; }
 .qh-chart rect { fill: var(--t); }
