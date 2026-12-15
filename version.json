@@ -1,7 +1,26 @@
 {
- "release": "2026.12.10-v4.82",
- "version": "4.82",
+ "release": "2026.12.10-v4.84",
+ "version": "4.84",
  "notes": [
+  {
+   "version": "4.84",
+   "date": "2026-12-15",
+   "items": [
+    "Parc > Incidents : nouvel onglet « Courriers » pour les papiers reçus qui ne sont pas des amendes (péages impayés, fourrière, relances, douane, préfecture…). Chaque courrier a son émetteur, sa référence, le véhicule et le chauffeur, le montant, une date limite, la suite donnée et le scan en pièce jointe.",
+    "Courriers : une alerte apparaît dans les notifications et les priorités de l’accueil 15 jours avant la date limite, et passe en rouge si elle est dépassée. Elle disparaît quand le courrier est « Payé » ou « Classé »."
+   ]
+  },
+  {
+   "version": "4.83",
+   "date": "2026-12-15",
+   "items": [
+    "QHSE : taux de fréquence (TF1, TF2) et taux de gravité (TG) sur 12 mois, calculés à partir des heures travaillées saisies chaque mois (bouton « Saisir les heures » du tableau de bord).",
+    "QHSE : suites d’un accident du travail. Déclaration CPAM sous 48 h et visite de reprise après 30 jours d’arrêt apparaissent au registre tant qu’elles ne sont pas faites. La fiche a aussi une analyse des causes (5 pourquoi), la cause racine et les actions liées.",
+    "QHSE : nouveaux registres « Protocoles et plans de prévention » (transporteurs, entreprises extérieures, permis de feu, avec date de validité) et « Accueil sécurité » (nouveaux arrivants et intérimaires, à faire sous 2 jours).",
+    "QHSE : « Visites terrain » avec une grille de 8 points ; chaque point non conforme crée directement une non-conformité.",
+    "QHSE : origine des non-conformités (dont « Réclamation client », rapportée aux commandes de l’Activité), carte « Route » lue dans le Parc (sinistres, casse, amendes) et rappel du document unique tant qu’il n’est pas enregistré dans « Documents »."
+   ]
+  },
   {
    "version": "4.82",
    "date": "2026-12-14",
@@ -151,21 +170,6 @@
    "date": "2026-12-10",
    "items": [
     "Chauffeurs › Liste : comme les Affectations, la page tient dans la hauteur de l’écran. La liste des chauffeurs et la fiche défilent chacune dans leur cadre, la page ne se décale plus."
-   ]
-  },
-  {
-   "version": "4.63",
-   "date": "2026-12-10",
-   "items": [
-    "Pages liste + fiche (Affectations, Véhicules, Consommation) : la page tient dans la hauteur de l’écran. Seule la liste défile dans son cadre, la fiche reste en place à droite ; la page ne se décale plus quand on descend dans la liste."
-   ]
-  },
-  {
-   "version": "4.62",
-   "date": "2026-12-10",
-   "items": [
-    "Nouvel onglet Consommation (menu de gauche) : importez l’export TX-REPORT « l/100 km » pour voir la consommation de chaque tracteur sur le mois, classée de la plus forte à la plus faible, avec le trait de la moyenne du parc. Un clic ouvre la fiche du tracteur jour par jour (km, litres, chauffeur du jour).",
-    "Vue Chauffeurs : la consommation de chaque chauffeur et l’écart avec la moyenne des tracteurs qu’il a conduits, d’après les rapports TX-REPORT « Chauffeurs / véhicules ». Les tracteurs sans mesure ou à la mesure douteuse sont signalés « à vérifier » et sortis de la moyenne ; ceux à moins de 500 km sur le mois passent en fin de liste."
    ]
   }
  ]
