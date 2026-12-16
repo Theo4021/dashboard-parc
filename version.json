@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v4.87",
- "version": "4.87",
+ "release": "2026.12.10-v4.88",
+ "version": "4.88",
  "notes": [
+  {
+   "version": "4.88",
+   "date": "2026-12-16",
+   "items": [
+    "Chauffeurs > Heures : plus de « Cumul du mois » ni de semaines calculées. L’onglet affiche l’export Transics que vous importez, tel quel, avec sa période (« Export du … au … »).",
+    "Les exports sont rangés mois par mois : choisissez le mois dans la liste ; pour un mois, c’est le dernier export importé qui est affiché. Un export qui ne commence pas le 1er du mois est maintenant accepté. Les imports précédents restent enregistrés.",
+    "Dépassements : les seuils restent par semaine ; pour un export de plus de 7 jours, ils sont multipliés par le nombre de semaines de la période."
+   ]
+  },
   {
    "version": "4.87",
    "date": "2026-12-16",
@@ -165,15 +174,6 @@
     "Menu de gauche réorganisé en trois familles : Flotte (Parc, Chauffeurs, Suivi technique), Coûts et suivi (Incidents, Carburant, Activité) et Administration (Gestion administrative, Paramètres).",
     "Chauffeurs regroupe Fiches, Heures et Véhicules conduits (ex « Chauffeurs / véhicules »). Incidents regroupe Casse et accidents, Sinistres et Amendes. Carburant regroupe Commandes cuve et Consommation. « Tous les services » devient un petit lien en haut du menu.",
     "Les pages, leurs adresses et les pastilles rouges ne changent pas."
-   ]
-  },
-  {
-   "version": "4.67",
-   "date": "2026-12-10",
-   "items": [
-    "Consommation : l’export TX-REPORT avec l’option « séparer les chauffeurs » est pris en compte. La conso de chaque chauffeur est lue directement dans le fichier, trajet par trajet, même quand plusieurs chauffeurs se relaient sur le même tracteur dans la journée.",
-    "Les noms sont rapprochés des fiches chauffeurs comme dans Chauffeurs / véhicules (mêmes associations dans Paramètres › Noms Transics). Sans cette option, rien ne change : le chauffeur du jour vient des rapports TX-REPORT.",
-    "Lecture des fichiers Excel : certains exports (dont celui-ci) étaient lus comme vides à cause d’un caractère invisible en tête de feuille. Corrigé pour tous les imports."
    ]
   }
  ]
