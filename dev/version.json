@@ -6,7 +6,7 @@
    "version": "4.90",
    "date": "2026-12-16",
    "items": [
-    "Le dashboard peut s’afficher en anglais : bouton « EN » dans la barre du haut, à côté du nom d’utilisateur (« FR » pour revenir en français). Le choix est propre à chaque poste.",
+    "Le dashboard peut s’afficher en anglais : menu déroulant « Français / English » dans la barre du haut, à côté du nom d’utilisateur. Le choix est propre à chaque poste.",
     "En anglais, seule l’interface est traduite (menus, pages, boutons, messages). Les données enregistrées, les exports Excel, CSV et PDF, les mails aux exploitants et les messages aux chauffeurs restent en français, et les nombres et dates gardent le format français. Rien n’est modifié dans le dossier Data."
    ]
   },

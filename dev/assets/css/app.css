@@ -61,6 +61,8 @@ h3 { font-size: 15px; font-weight: 500; }
 .top-btn:hover { background: rgba(0, 0, 0, .38); }
 .top-btn.accent { background: #fff; color: var(--red); border-color: #fff; }
 .top-btn.accent:hover { background: #ffecec; }
+.top-btn.lang-select { appearance: none; -webkit-appearance: none; padding-right: 28px; font: inherit; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; }
+.top-btn.lang-select option { color: #1a1a1a; background: #fff; }
 .top-btn .dot { width: 9px; height: 9px; border-radius: 50%; background: #aaa; }
 .top-btn.connected .dot { background: #3ee082; box-shadow: 0 0 0 3px rgba(62, 224, 130, .25); }
 .top-btn.syncing .dot { background: #ffd166; animation: pulse 1s infinite; }
