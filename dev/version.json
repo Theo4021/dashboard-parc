@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.88",
- "version": "4.88",
+ "release": "2026.12.10-v4.89",
+ "version": "4.89",
  "notes": [
+  {
+   "version": "4.89",
+   "date": "2026-12-16",
+   "items": [
+    "Consommation : les journées où le tracteur a fait très peu de km (moins de 100 km) n’apparaissaient qu’en pointillés, presque invisibles. Elles sont maintenant en barres grises hachurées, bien visibles, avec une légende sous le graphique : leur valeur reste peu significative et n’est pas colorée.",
+    "Consommation : une barre plus haute que l’échelle du graphique est coupée en dents de scie en haut, sa valeur exacte restant écrite au-dessus."
+   ]
+  },
   {
    "version": "4.88",
    "date": "2026-12-16",
@@ -165,15 +173,6 @@
    "items": [
     "Carburant : « Commandes cuve » devient « Commandes », et le remboursement TICPE a sa propre entrée dans le menu (Carburant › TICPE) au lieu d’un onglet.",
     "La page Commandes garde ses deux onglets Commandes et Statistiques. Les données TICPE et l’adresse de la page ne changent pas."
-   ]
-  },
-  {
-   "version": "4.68",
-   "date": "2026-12-10",
-   "items": [
-    "Menu de gauche réorganisé en trois familles : Flotte (Parc, Chauffeurs, Suivi technique), Coûts et suivi (Incidents, Carburant, Activité) et Administration (Gestion administrative, Paramètres).",
-    "Chauffeurs regroupe Fiches, Heures et Véhicules conduits (ex « Chauffeurs / véhicules »). Incidents regroupe Casse et accidents, Sinistres et Amendes. Carburant regroupe Commandes cuve et Consommation. « Tous les services » devient un petit lien en haut du menu.",
-    "Les pages, leurs adresses et les pastilles rouges ne changent pas."
    ]
   }
  ]
