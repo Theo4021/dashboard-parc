@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.89",
- "version": "4.89",
+ "release": "2026.12.10-v4.90",
+ "version": "4.90",
  "notes": [
+  {
+   "version": "4.90",
+   "date": "2026-12-16",
+   "items": [
+    "Le dashboard peut s’afficher en anglais : menu déroulant « Français / English » dans la barre du haut, à côté du nom d’utilisateur. Le choix est propre à chaque poste.",
+    "En anglais, seule l’interface est traduite (menus, pages, boutons, messages). Les données enregistrées, les exports Excel, CSV et PDF, les mails aux exploitants et les messages aux chauffeurs restent en français, et les nombres et dates gardent le format français. Rien n’est modifié dans le dossier Data."
+   ]
+  },
   {
    "version": "4.89",
    "date": "2026-12-16",
@@ -165,14 +173,6 @@
     "Mise à jour automatique : quand une nouvelle version sort, chaque poste se met à jour tout seul (même page) dès qu’il n’est plus utilisé — onglet en arrière-plan ou 2 minutes sans souris ni clavier.",
     "Si le poste est utilisé sans arrêt, la mise à jour se fait au bout de 30 minutes, après un compte à rebours de 60 secondes. Jamais pendant une saisie ou avec une fiche ouverte : elle attend la fin.",
     "Aucune donnée n’est touchée : c’est un simple rechargement de la page. Paramètres › Utilisateurs montre la version de chaque poste."
-   ]
-  },
-  {
-   "version": "4.69",
-   "date": "2026-12-10",
-   "items": [
-    "Carburant : « Commandes cuve » devient « Commandes », et le remboursement TICPE a sa propre entrée dans le menu (Carburant › TICPE) au lieu d’un onglet.",
-    "La page Commandes garde ses deux onglets Commandes et Statistiques. Les données TICPE et l’adresse de la page ne changent pas."
    ]
   }
  ]
