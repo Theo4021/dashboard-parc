@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.90",
- "version": "4.90",
+ "release": "2026.12.10-v4.91",
+ "version": "4.91",
  "notes": [
+  {
+   "version": "4.91",
+   "date": "2026-12-17",
+   "items": [
+    "Suivi technique › Vidanges : nouvel onglet « Entretiens Scania ». Bouton « Ajouter un entretien » : recopiez chaque ligne du planning Scania (immatriculation, date et kilomètres prévisionnels, type d’entretien, durée, contrat, châssis) ; chaque entretien affiche son retard, ce qu’il reste en km et le chauffeur du camion.",
+    "Clic sur un entretien : le modifier ou prendre rendez-vous. La date est ajoutée au planning, au choix comme passage au garage ou comme vidange, et la ligne n’est plus en retard. Clic droit › « Entretien fait » : la ligne n’est plus affichée mais reste gardée dans Data. Un tableau Excel du planning peut aussi être importé."
+   ]
+  },
   {
    "version": "4.90",
    "date": "2026-12-16",
@@ -164,15 +172,6 @@
     "Nouveau : Suivi technique › Stock. Le classeur du stock s’importe une fois (articles, stock de départ et mouvements mois par mois), puis entrées, sorties et inventaires se saisissent dans le dashboard.",
     "Une sortie peut être rattachée à un véhicule : la pièce et son coût apparaissent dans le dossier du véhicule.",
     "Valeur du stock calculée au centime, alertes « Rupture » et « Stock bas » (stock minimum facultatif), onglet Mouvements par mois, export Excel dans la même présentation que le classeur (IN / OUT / STOCK / VALEUR par mois)."
-   ]
-  },
-  {
-   "version": "4.70",
-   "date": "2026-12-10",
-   "items": [
-    "Mise à jour automatique : quand une nouvelle version sort, chaque poste se met à jour tout seul (même page) dès qu’il n’est plus utilisé — onglet en arrière-plan ou 2 minutes sans souris ni clavier.",
-    "Si le poste est utilisé sans arrêt, la mise à jour se fait au bout de 30 minutes, après un compte à rebours de 60 secondes. Jamais pendant une saisie ou avec une fiche ouverte : elle attend la fin.",
-    "Aucune donnée n’est touchée : c’est un simple rechargement de la page. Paramètres › Utilisateurs montre la version de chaque poste."
    ]
   }
  ]
