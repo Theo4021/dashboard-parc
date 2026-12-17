@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.92",
- "version": "4.92",
+ "release": "2026.12.10-v4.93",
+ "version": "4.93",
  "notes": [
+  {
+   "version": "4.93",
+   "date": "2026-12-17",
+   "items": [
+    "Chauffeurs › Heures : nouvelle colonne « Ratio » = temps de travail ÷ temps de conduite, en pourcentage (une décimale). Vide si le chauffeur n’a pas de conduite sur la période. La colonne se trie et part dans l’export CSV."
+   ]
+  },
   {
    "version": "4.92",
    "date": "2026-12-17",
@@ -161,15 +168,6 @@
     "Nouveau : Activité › Rentabilité. Pour chaque tracteur, le chiffre d’affaires des trajets moins le gazole consommé : marge après gazole, marge par km et part du gazole dans le CA, du plus rentable au moins rentable.",
     "Les tracteurs dont le gazole dépasse 50 % du CA, ou qui perdent de l’argent, sont signalés. Un clic ouvre la fiche : explication en une phrase et les 12 derniers mois (CA et gazole).",
     "Vue par exploitant. Prix du gazole : moyenne des commandes cuve du mois, ou prix saisi à la main (bouton « Prix du gazole »)."
-   ]
-  },
-  {
-   "version": "4.72",
-   "date": "2026-12-11",
-   "items": [
-    "Consommation : choix de la période en haut de la page — Jour, Semaine, Mois, Année ou Période (du … au …), avec les flèches ‹ › pour passer à la précédente ou à la suivante.",
-    "La liste de gauche montre tous les tracteurs du parc, y compris ceux sans conso sur la période (en fin de liste).",
-    "Le graphique du tracteur s’adapte : un jour → la conso de chaque chauffeur ; une semaine ou un mois → jour par jour ; une année → mois par mois. Les jours ou mois sans conso importée sont en pointillés."
    ]
   }
  ]
