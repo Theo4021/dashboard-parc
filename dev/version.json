@@ -6,8 +6,8 @@
    "version": "4.91",
    "date": "2026-12-17",
    "items": [
-    "Suivi technique › Vidanges : nouvel onglet « Entretiens Scania ». Importez le tableau du planning d’entretien envoyé par Scania (châssis, immatriculation, date et kilomètres prévus, type d’entretien, durée) : chaque entretien affiche son retard, ce qu’il reste en km et le chauffeur du camion.",
-    "Clic sur un entretien : prendre rendez-vous. La date est ajoutée au planning, au choix comme passage au garage ou comme vidange, et la ligne n’est plus en retard. Un nouvel import met le tableau à jour sans perdre les rendez-vous ; rien n’est supprimé."
+    "Suivi technique › Vidanges : nouvel onglet « Entretiens Scania ». Bouton « Ajouter un entretien » : recopiez chaque ligne du planning Scania (immatriculation, date et kilomètres prévisionnels, type d’entretien, durée, contrat, châssis) ; chaque entretien affiche son retard, ce qu’il reste en km et le chauffeur du camion.",
+    "Clic sur un entretien : le modifier ou prendre rendez-vous. La date est ajoutée au planning, au choix comme passage au garage ou comme vidange, et la ligne n’est plus en retard. Clic droit › « Entretien fait » : la ligne n’est plus affichée mais reste gardée dans Data. Un tableau Excel du planning peut aussi être importé."
    ]
   },
   {
