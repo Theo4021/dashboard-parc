@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.98",
- "version": "4.98",
+ "release": "2026.12.10-v4.99",
+ "version": "4.99",
  "notes": [
+  {
+   "version": "4.99",
+   "date": "2026-12-18",
+   "items": [
+    "Chauffeurs › Véhicules conduits : la remorque vient maintenant uniquement du rapport d’activités Transics (TX-REPORT), c’est-à-dire la semi saisie par le chauffeur dans Transics. L’export des trajets (page Activité) n’est plus utilisé ici. Une semi non saisie s’affiche « Non saisie », une valeur qui ne correspond à aucune semi du parc (ex. « 0 ») s’affiche entre guillemets avec l’état « Semi inconnue ». Le planning « Par remorque » suit la même source."
+   ]
+  },
   {
    "version": "4.98",
    "date": "2026-12-18",
@@ -151,17 +158,6 @@
    "date": "2026-12-14",
    "items": [
     "QHSE : le document unique, les quarts d’heure sécurité et la partie Environnement (déchets, eau et énergie) sont retirés du menu, du tableau de bord, du rapport mensuel et de l’assistant. Les fichiers déjà enregistrés dans Data ne sont ni modifiés ni supprimés."
-   ]
-  },
-  {
-   "version": "4.79",
-   "date": "2026-12-14",
-   "items": [
-    "Assistant : il apprend de vos questions. Une question non comprise est notée (fichier assistant_apprentissage.json dans Data, avec les noms et immatriculations remplacés par des étiquettes). Sous chaque réponse, « Ce n’est pas ça ? » permet de choisir la bonne réponse : elle est retenue pour tous les postes. L’administrateur voit la liste des questions non comprises dans les réglages de l’assistant.",
-    "Assistant : historique des affectations (« Qui était sur AB-123-CD le 3 novembre ? », « Depuis quand Dupont a ce camion ? »), questions combinées (« Vidanges en retard chez <exploitant> », « Semis libres »), classements (« Les 5 chauffeurs qui consomment le plus »), comparaison de deux mois (« Conso de novembre contre octobre ») et rentabilité (« Tracteur le moins rentable »).",
-    "Assistant : « exporte » dans la question télécharge la liste en Excel ; un bouton « Exporter en Excel » est aussi proposé sous chaque liste.",
-    "Assistant : nouvelles actions, toujours avec la fiche pré-remplie et rien d’enregistré sans « Enregistrer » : déclarer une amende, enregistrer une vidange faite, déclarer un presque-accident (zone reprise de la question).",
-    "Assistant : le point du jour à la première ouverture de la journée (retards, écarts critiques QHSE, permis qui expirent, amendes à traiter), Ctrl+Espace pour l’ouvrir ou le fermer, et des réponses QHSE par registre et par zone (« Qui a son CACES qui expire ? », « Risques élevés au quai »)."
    ]
   }
  ]
