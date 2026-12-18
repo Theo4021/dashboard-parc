@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.97",
- "version": "4.97",
+ "release": "2026.12.10-v4.98",
+ "version": "4.98",
  "notes": [
+  {
+   "version": "4.98",
+   "date": "2026-12-18",
+   "items": [
+    "Chauffeurs › Véhicules conduits › nouvel onglet « Semi dans Transics » : pour chaque chauffeur et chaque mois, les jours où il a bien saisi sa semi dans Transics (immatriculation ou n° de parc reconnu), ceux avec une valeur non reconnue (« 0 », numéro inconnu) et ceux où la case est restée vide, avec le pourcentage. Filtres « Jamais remplie », « Parfois vide », « Toujours remplie », détail jour par jour et export Excel. Les porteurs ne sont pas comptés.",
+    "L’import des rapports d’activités TX-REPORT garde maintenant aussi la colonne « Remorque ». Pour les jours déjà importés, réimportez le rapport du mois : les jours sont complétés, rien n’est effacé ni doublé."
+   ]
+  },
   {
    "version": "4.97",
    "date": "2026-12-18",
@@ -154,13 +162,6 @@
     "Assistant : « exporte » dans la question télécharge la liste en Excel ; un bouton « Exporter en Excel » est aussi proposé sous chaque liste.",
     "Assistant : nouvelles actions, toujours avec la fiche pré-remplie et rien d’enregistré sans « Enregistrer » : déclarer une amende, enregistrer une vidange faite, déclarer un presque-accident (zone reprise de la question).",
     "Assistant : le point du jour à la première ouverture de la journée (retards, écarts critiques QHSE, permis qui expirent, amendes à traiter), Ctrl+Espace pour l’ouvrir ou le fermer, et des réponses QHSE par registre et par zone (« Qui a son CACES qui expire ? », « Risques élevés au quai »)."
-   ]
-  },
-  {
-   "version": "4.78",
-   "date": "2026-12-14",
-   "items": [
-    "Assistant : il comprend aussi le début ou la fin d’une immatriculation (« vidange GR128 », « GR-128 », « 128-QR ») et le numéro de parc d’une semi. Pour une semi, la vidange du groupe frigo est donnée avec le reste du suivi technique."
    ]
   }
  ]

@@ -1215,3 +1215,6 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .cv-detail .table th, .cv-detail .table td { padding: 6px 6px; font-size: 12.5px; }
 .cv-detail .table { width: 100%; }
 .cv-partial { margin: 0; padding: 6px 10px; border-left: 3px solid var(--blue); background: color-mix(in srgb, var(--blue) 10%, transparent); flex-basis: 100%; }
+#cvSemiTable td.num, #cvSemiTable th.num { text-align: right; white-space: nowrap; }
+#cvSemiTable tbody tr { cursor: pointer; }
+#cvSemi .cv-bar { justify-content: space-between; }
