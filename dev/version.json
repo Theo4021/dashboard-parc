@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.96",
- "version": "4.96",
+ "release": "2026.12.10-v4.97",
+ "version": "4.97",
  "notes": [
+  {
+   "version": "4.97",
+   "date": "2026-12-18",
+   "items": [
+    "Chauffeurs › Véhicules conduits : quand le rapport d’activités du jour est importé le jour même (export du matin), les tracteurs qui n’ont encore aucune activité depuis minuit (chauffeur encore en repos de la veille, départ plus tard) ne sont plus comptés « à l’arrêt ». Ils sont « Pas encore partis », avec leur dernier chauffeur, et un bandeau rappelle que la journée est en cours. Une fois le rapport complet réimporté le lendemain, ils sont comptés normalement."
+   ]
+  },
   {
    "version": "4.96",
    "date": "2026-12-18",
@@ -154,15 +161,6 @@
    "date": "2026-12-14",
    "items": [
     "Assistant : il comprend aussi le début ou la fin d’une immatriculation (« vidange GR128 », « GR-128 », « 128-QR ») et le numéro de parc d’une semi. Pour une semi, la vidange du groupe frigo est donnée avec le reste du suivi technique."
-   ]
-  },
-  {
-   "version": "4.77",
-   "date": "2026-12-14",
-   "items": [
-    "Nouveau : l’Assistant (bouton en bas à droite). Posez une question en français sur les données du dashboard : « Qui est sur AB-123-CD ? », « Quel camion a Dupont ? », « Qu’est-ce qui est en retard ? », « Téléphone de Dupont », « Conso du parc ce mois », « Qui dépasse les heures ? »…",
-    "« Mets Dupont sur AB-123-CD » ouvre la fiche d’affectation déjà remplie : rien n’est enregistré tant que vous ne cliquez pas sur « Enregistrer ».",
-    "L’assistant fonctionne entièrement sur le poste, sans internet : aucune donnée n’est envoyée. Il répond uniquement avec les données du dashboard. L’administrateur choisit qui peut l’utiliser (icône bouclier dans la fenêtre de l’assistant)."
    ]
   }
  ]
