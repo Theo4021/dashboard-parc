@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.94",
- "version": "4.94",
+ "release": "2026.12.10-v4.95",
+ "version": "4.95",
  "notes": [
+  {
+   "version": "4.95",
+   "date": "2026-12-18",
+   "items": [
+    "Chauffeurs › Heures : l’export programmé de Transics (résumé d’activité conducteur) s’importe maintenant tout seul. Dès que Power Automate l’a rangé dans le dossier OneDrive « Exports Transics », le dashboard l’enregistre dans l’onglet Heures (à l’ouverture puis chaque minute), sans fenêtre à valider. Le dernier export du mois remplace l’affichage du mois ; un export plus ancien est ignoré ; les « Rapport correction activité » ne sont pas pris. La fenêtre « Nouvel export Transics reçu » ne s’ouvre plus à chaque export : « Rapport des heures » propose toujours le dernier export reçu pour préparer les envois aux exploitants."
+   ]
+  },
   {
    "version": "4.94",
    "date": "2026-12-17",
@@ -157,15 +164,6 @@
     "QHSE recentré sur le site : « Zone » (atelier, quai, entrepôt…) au lieu de « Site », plus de véhicule ni d’accident de la route, plus de consommation des tracteurs dans l’environnement.",
     "Nouveaux registres : Document unique (risques par zone, gravité × probabilité, matrice des risques, action en un clic), Habilitations (CACES, SST, électrique, incendie, recyclage calculé), Sécurité incendie, Déchets (bordereaux), Eau et énergie, Quarts d’heure sécurité.",
     "Tableau de bord : déclaration rapide d’un presque-accident (3 champs) et rapport mensuel à imprimer ou enregistrer en PDF. Le registre de conformité reprend toutes les nouvelles échéances."
-   ]
-  },
-  {
-   "version": "4.75",
-   "date": "2026-12-14",
-   "items": [
-    "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, suivi VGP, suivi EPI et documents.",
-    "Le tableau de bord rassemble toutes les échéances dans un registre de conformité : en retard, sous 7, 30, 60 et 90 jours, dates manquantes. Les écarts critiques sont signalés en haut avec le bouton « Traiter les écarts ».",
-    "Indicateurs Qualité, Sécurité et Environnement sur 12 mois (non-conformités clôturées, VGP et EPI à jour, accidents et jours d’arrêt, consommation des tracteurs) et évolution mois par mois. Les registres sont vides au départ : chaque saisie alimente le tableau de bord."
    ]
   }
  ]
