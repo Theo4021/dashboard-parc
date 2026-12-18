@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v4.95",
- "version": "4.95",
+ "release": "2026.12.10-v4.96",
+ "version": "4.96",
  "notes": [
+  {
+   "version": "4.96",
+   "date": "2026-12-18",
+   "items": [
+    "Chauffeurs › Véhicules conduits : la page est refaite en trois onglets. « En ce moment » montre, pour le dernier jour reçu, chaque tracteur avec son chauffeur (rapports d’activités Transics) et sa remorque (dernier trajet du tracteur dans l’export des trajets, page Activité), depuis quand, et l’affectation du dashboard. Les écarts (autre chauffeur, autre remorque, pas d’affectation) sont signalés ; un clic sur un tracteur affiche le détail, ses derniers jours, et « Mettre l’affectation à jour » ouvre la fiche d’affectation pré-remplie (rien n’est enregistré sans « Enregistrer »). « Ignorer » range un écart voulu. Flèches ‹ › pour revoir un autre jour.",
+    "« Planning du mois » : une grille jour par jour, par tracteur (couleur et initiales du chauffeur), par chauffeur (tracteur conduit) ou par remorque (tracteur attelé d’après les trajets). Un clic sur une case donne le chauffeur, la remorque et l’affectation. « Rechercher » garde la recherche et la couverture des imports d’avant."
+   ]
+  },
   {
    "version": "4.95",
    "date": "2026-12-18",
@@ -155,15 +163,6 @@
     "Nouveau : l’Assistant (bouton en bas à droite). Posez une question en français sur les données du dashboard : « Qui est sur AB-123-CD ? », « Quel camion a Dupont ? », « Qu’est-ce qui est en retard ? », « Téléphone de Dupont », « Conso du parc ce mois », « Qui dépasse les heures ? »…",
     "« Mets Dupont sur AB-123-CD » ouvre la fiche d’affectation déjà remplie : rien n’est enregistré tant que vous ne cliquez pas sur « Enregistrer ».",
     "L’assistant fonctionne entièrement sur le poste, sans internet : aucune donnée n’est envoyée. Il répond uniquement avec les données du dashboard. L’administrateur choisit qui peut l’utiliser (icône bouclier dans la fenêtre de l’assistant)."
-   ]
-  },
-  {
-   "version": "4.76",
-   "date": "2026-12-14",
-   "items": [
-    "QHSE recentré sur le site : « Zone » (atelier, quai, entrepôt…) au lieu de « Site », plus de véhicule ni d’accident de la route, plus de consommation des tracteurs dans l’environnement.",
-    "Nouveaux registres : Document unique (risques par zone, gravité × probabilité, matrice des risques, action en un clic), Habilitations (CACES, SST, électrique, incendie, recyclage calculé), Sécurité incendie, Déchets (bordereaux), Eau et énergie, Quarts d’heure sécurité.",
-    "Tableau de bord : déclaration rapide d’un presque-accident (3 champs) et rapport mensuel à imprimer ou enregistrer en PDF. Le registre de conformité reprend toutes les nouvelles échéances."
    ]
   }
  ]
