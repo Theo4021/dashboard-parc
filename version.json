@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.93",
- "version": "4.93",
+ "release": "2026.12.10-v4.94",
+ "version": "4.94",
  "notes": [
+  {
+   "version": "4.94",
+   "date": "2026-12-17",
+   "items": [
+    "Langue : le dashboard est maintenant disponible en néerlandais. Choisissez « Nederlands » dans le menu des langues de la barre du haut (réglage propre à chaque poste). Comme pour l’anglais, seul l’affichage est traduit : les données, les exports et les mails restent en français."
+   ]
+  },
   {
    "version": "4.93",
    "date": "2026-12-17",
@@ -159,15 +166,6 @@
     "Nouveau : le service QHSE (page « Tous les services »). Il a son propre menu : tableau de bord, non-conformités, plans d’actions, événements, suivi VGP, suivi EPI et documents.",
     "Le tableau de bord rassemble toutes les échéances dans un registre de conformité : en retard, sous 7, 30, 60 et 90 jours, dates manquantes. Les écarts critiques sont signalés en haut avec le bouton « Traiter les écarts ».",
     "Indicateurs Qualité, Sécurité et Environnement sur 12 mois (non-conformités clôturées, VGP et EPI à jour, accidents et jours d’arrêt, consommation des tracteurs) et évolution mois par mois. Les registres sont vides au départ : chaque saisie alimente le tableau de bord."
-   ]
-  },
-  {
-   "version": "4.73",
-   "date": "2026-12-11",
-   "items": [
-    "Nouveau : Activité › Rentabilité. Pour chaque tracteur, le chiffre d’affaires des trajets moins le gazole consommé : marge après gazole, marge par km et part du gazole dans le CA, du plus rentable au moins rentable.",
-    "Les tracteurs dont le gazole dépasse 50 % du CA, ou qui perdent de l’argent, sont signalés. Un clic ouvre la fiche : explication en une phrase et les 12 derniers mois (CA et gazole).",
-    "Vue par exploitant. Prix du gazole : moyenne des commandes cuve du mois, ou prix saisi à la main (bouton « Prix du gazole »)."
    ]
   }
  ]
