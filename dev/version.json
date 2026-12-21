@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.00",
- "version": "5.00",
+ "release": "2026.12.10-v5.01",
+ "version": "5.01",
  "notes": [
+  {
+   "version": "5.01",
+   "date": "2026-12-21",
+   "items": [
+    "Carburant › Remboursement TICPE › « Rapport véhicules » : le fichier n’a plus que trois colonnes : immatriculation, consommation du trimestre et kilométrage au dernier jour du trimestre (colonnes Exploitant et Source retirées)."
+   ]
+  },
   {
    "version": "5.00",
    "date": "2026-12-21",
@@ -150,14 +157,6 @@
    "date": "2026-12-14",
    "items": [
     "Assistant : le bouton est maintenant dans la barre du haut, à gauche des alertes, et la fenêtre s’ouvre en haut à droite. Il ne cache plus les boutons « Fermer » et « Enregistrer » des fiches."
-   ]
-  },
-  {
-   "version": "4.81",
-   "date": "2026-12-14",
-   "items": [
-    "Sécurité : les réglages de l’assistant demandent maintenant le mot de passe administrateur (l’identifiant seul ne suffit plus).",
-    "Sécurité : le logo est intégré au dashboard ; le dashboard ne contacte plus aucun site extérieur à l’ouverture. L’adresse interne d’EasyConnect n’est plus dans la version web, elle vient de la configuration privée."
    ]
   }
  ]
