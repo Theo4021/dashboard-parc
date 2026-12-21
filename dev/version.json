@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v4.99",
- "version": "4.99",
+ "release": "2026.12.10-v5.00",
+ "version": "5.00",
  "notes": [
+  {
+   "version": "5.00",
+   "date": "2026-12-21",
+   "items": [
+    "Carburant › Remboursement TICPE : nouveau bouton « Rapport véhicules ». Il télécharge un Excel d’une seule feuille avec tous les tracteurs (y compris ceux du parc sans plein sur le trimestre, à 0 L, et ceux sortis du parc depuis) : la consommation totale de gazole retenue sur le trimestre (sans détail par mois, au centilitre près) et le kilométrage au dernier jour du trimestre avec sa source (saisi, Scania, estimé d’après les pleins, ou à saisir). Une ligne TOTAL termine le tableau."
+   ]
+  },
   {
    "version": "4.99",
    "date": "2026-12-18",
@@ -151,13 +158,6 @@
    "items": [
     "Sécurité : les réglages de l’assistant demandent maintenant le mot de passe administrateur (l’identifiant seul ne suffit plus).",
     "Sécurité : le logo est intégré au dashboard ; le dashboard ne contacte plus aucun site extérieur à l’ouverture. L’adresse interne d’EasyConnect n’est plus dans la version web, elle vient de la configuration privée."
-   ]
-  },
-  {
-   "version": "4.80",
-   "date": "2026-12-14",
-   "items": [
-    "QHSE : le document unique, les quarts d’heure sécurité et la partie Environnement (déchets, eau et énergie) sont retirés du menu, du tableau de bord, du rapport mensuel et de l’assistant. Les fichiers déjà enregistrés dans Data ne sont ni modifiés ni supprimés."
    ]
   }
  ]
