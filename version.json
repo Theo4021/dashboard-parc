@@ -1,7 +1,17 @@
 {
- "release": "2026.12.10-v5.09",
- "version": "5.09",
+ "release": "2026.12.10-v5.10",
+ "version": "5.10",
  "notes": [
+  {
+   "version": "5.10",
+   "date": "2026-12-22",
+   "items": [
+    "Fiche chauffeur refaite : en haut, le dernier camion conduit, les deux téléphones et les heures du mois.",
+    "Nouvelle partie « À régler » : permis, amendes, casse et sinistres ouverts, contrôles et vidange de son ensemble, avec un bouton pour chaque ligne.",
+    "Heures semaine par semaine avec le seuil, quand les exports Transics du mois le permettent. Sinon, une seule barre pour la période.",
+    "« Ajouter… » regroupe amende, casse et affectation. Pour appeler, cliquez sur le numéro."
+   ]
+  },
   {
    "version": "5.09",
    "date": "2026-12-22",
@@ -148,14 +158,6 @@
    "items": [
     "Suivi technique › Vidanges : nouvel onglet « Entretiens Scania ». Bouton « Ajouter un entretien » : recopiez chaque ligne du planning Scania (immatriculation, date et kilomètres prévisionnels, type d’entretien, durée, contrat, châssis) ; chaque entretien affiche son retard, ce qu’il reste en km et le chauffeur du camion.",
     "Clic sur un entretien : le modifier ou prendre rendez-vous. La date est ajoutée au planning, au choix comme passage au garage ou comme vidange, et la ligne n’est plus en retard. Clic droit › « Entretien fait » : la ligne n’est plus affichée mais reste gardée dans Data. Un tableau Excel du planning peut aussi être importé."
-   ]
-  },
-  {
-   "version": "4.90",
-   "date": "2026-12-16",
-   "items": [
-    "Le dashboard peut s’afficher en anglais : menu déroulant « Français / English » dans la barre du haut, à côté du nom d’utilisateur. Le choix est propre à chaque poste.",
-    "En anglais, seule l’interface est traduite (menus, pages, boutons, messages). Les données enregistrées, les exports Excel, CSV et PDF, les mails aux exploitants et les messages aux chauffeurs restent en français, et les nombres et dates gardent le format français. Rien n’est modifié dans le dossier Data."
    ]
   }
  ]
