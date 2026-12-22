@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v5.02",
- "version": "5.02",
+ "release": "2026.12.10-v5.03",
+ "version": "5.03",
  "notes": [
+  {
+   "version": "5.03",
+   "date": "2026-12-22",
+   "items": [
+    "Chauffeurs : le « Rapport des heures » aux exploitants est retiré (boutons, fenêtre d’envoi, PDF et Excel par exploitant, fichiers pour Power Automate), puisque tous les exploitants ont accès au dashboard. Les heures se consultent dans Chauffeurs › Heures (filtre par exploitant).",
+    "L’onglet Heures ne change pas : « Importer le résumé » et l’import automatique des exports Transics rangés dans OneDrive continuent de fonctionner. Un résumé ouvert par double-clic (application installée) est enregistré dans l’onglet Heures.",
+    "Rien n’est supprimé : les rapports déjà préparés restent dans Data\\rapports\\heures et les adresses e-mail des exploitants restent dans les réglages."
+   ]
+  },
   {
    "version": "5.02",
    "date": "2026-12-22",
@@ -148,17 +157,6 @@
    "items": [
     "Parc > Incidents : nouvel onglet « Courriers » pour les papiers reçus qui ne sont pas des amendes (péages impayés, fourrière, relances, douane, préfecture…). Chaque courrier a son émetteur, sa référence, le véhicule et le chauffeur, le montant, une date limite, la suite donnée et le scan en pièce jointe.",
     "Courriers : une alerte apparaît dans les notifications et les priorités de l’accueil 15 jours avant la date limite, et passe en rouge si elle est dépassée. Elle disparaît quand le courrier est « Payé » ou « Classé »."
-   ]
-  },
-  {
-   "version": "4.83",
-   "date": "2026-12-15",
-   "items": [
-    "QHSE : taux de fréquence (TF1, TF2) et taux de gravité (TG) sur 12 mois, calculés à partir des heures travaillées saisies chaque mois (bouton « Saisir les heures » du tableau de bord).",
-    "QHSE : suites d’un accident du travail. Déclaration CPAM sous 48 h et visite de reprise après 30 jours d’arrêt apparaissent au registre tant qu’elles ne sont pas faites. La fiche a aussi une analyse des causes (5 pourquoi), la cause racine et les actions liées.",
-    "QHSE : nouveaux registres « Protocoles et plans de prévention » (transporteurs, entreprises extérieures, permis de feu, avec date de validité) et « Accueil sécurité » (nouveaux arrivants et intérimaires, à faire sous 2 jours).",
-    "QHSE : « Visites terrain » avec une grille de 8 points ; chaque point non conforme crée directement une non-conformité.",
-    "QHSE : origine des non-conformités (dont « Réclamation client », rapportée aux commandes de l’Activité), carte « Route » lue dans le Parc (sinistres, casse, amendes) et rappel du document unique tant qu’il n’est pas enregistré dans « Documents »."
    ]
   }
  ]

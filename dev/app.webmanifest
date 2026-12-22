@@ -54,8 +54,8 @@
       ]
     },
     {
-      "name": "Rapport des heures",
-      "url": "./Dashboard.html#/chauffeurs?action=heures",
+      "name": "Heures chauffeurs",
+      "url": "./Dashboard.html#/chauffeurs?tab=heures",
       "icons": [
         {
           "src": "assets/images/icon-192.png",
