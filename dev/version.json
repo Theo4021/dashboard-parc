@@ -1,7 +1,17 @@
 {
- "release": "2026.12.10-v5.06",
- "version": "5.06",
+ "release": "2026.12.10-v5.07",
+ "version": "5.07",
  "notes": [
+  {
+   "version": "5.07",
+   "date": "2026-12-22",
+   "items": [
+    "Accueil refait : la journée sur un seul écran. « À faire aujourd’hui » (retards d’abord, puis ce qui est prévu ce jour), « Sur la route », « Absents aujourd’hui », « Cette semaine » et « Reçu cette nuit ». Un clic ouvre la fiche ; « Planifier » programme une vidange directement.",
+    "« Sur la route » vient des rapports d’activités Transics : véhicules partis, à l’arrêt, écarts avec les affectations, semis non saisies. Le rapport de la nuit affiche la veille, complète.",
+    "« Reçu cette nuit » : heures, véhicules conduits, kilométrages et consommation. En rouge si rien n’est arrivé aujourd’hui.",
+    "Retirés de l’accueil : chiffres du parc, tendances, boutons d’ajout et liens. Les liens restent dans Gestion administrative › Outils et sites, l’ajout dans chaque page."
+   ]
+  },
   {
    "version": "5.06",
    "date": "2026-12-22",
@@ -146,14 +156,6 @@
     "Chauffeurs > Heures : plus de « Cumul du mois » ni de semaines calculées. L’onglet affiche l’export Transics que vous importez, tel quel, avec sa période (« Export du … au … »).",
     "Les exports sont rangés mois par mois : choisissez le mois dans la liste ; pour un mois, c’est le dernier export importé qui est affiché. Un export qui ne commence pas le 1er du mois est maintenant accepté. Les imports précédents restent enregistrés.",
     "Dépassements : les seuils restent par semaine ; pour un export de plus de 7 jours, ils sont multipliés par le nombre de semaines de la période."
-   ]
-  },
-  {
-   "version": "4.87",
-   "date": "2026-12-16",
-   "items": [
-    "Consommation : le rapport quotidien « Rapport Consommation_AAAA_MM_JJ.xlsx », déposé chaque nuit dans OneDrive > Rapports heures > Consommation, est maintenant lu automatiquement (à l’ouverture du dashboard puis chaque minute). Plus besoin de l’importer à la main.",
-    "Le haut de la page Consommation indique le dossier lu et le dernier rapport importé. Si le dossier n’est pas encore connu sur le poste, un lien permet de le choisir une fois. Un rapport illisible est signalé en rouge, sans rien modifier."
    ]
   }
  ]
