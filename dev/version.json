@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v5.03",
- "version": "5.03",
+ "release": "2026.12.10-v5.04",
+ "version": "5.04",
  "notes": [
+  {
+   "version": "5.04",
+   "date": "2026-12-22",
+   "items": [
+    "Chauffeurs › Heures : nouveau bouton « Dossier des heures » pour choisir le dossier OneDrive « Heures Transics » où Power Automate enregistre les résumés d’activité Transics. Ils sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès.",
+    "Un sous-dossier « Heures Transics » dans le dossier des kilométrages Transics est lu aussi."
+   ]
+  },
   {
    "version": "5.03",
    "date": "2026-12-22",
@@ -149,14 +157,6 @@
     "QHSE : le graphique « Évolution sur 12 mois » du tableau de bord garde une taille normale sur les grands écrans (il s’agrandissait sur toute la largeur).",
     "QHSE : la carte « Route » du tableau de bord est remplacée par « Environnement » : événements environnementaux, non-conformités et actions du domaine Environnement. Le QHSE ne lit plus rien du Parc : les réclamations clients sont maintenant simplement comptées sur 12 mois (au lieu d’être rapportées aux commandes de l’Activité).",
     "QHSE : chaque fiche (non-conformité, action, événement, visite, protocole, accueil, VGP, documents…) accepte maintenant des pièces jointes. On peut glisser-déposer les fichiers n’importe où sur la fiche, même avant de l’enregistrer : ils sont ajoutés au moment de « Enregistrer ». Ils sont rangés dans le dossier pieces_jointes_qhse."
-   ]
-  },
-  {
-   "version": "4.84",
-   "date": "2026-12-15",
-   "items": [
-    "Parc > Incidents : nouvel onglet « Courriers » pour les papiers reçus qui ne sont pas des amendes (péages impayés, fourrière, relances, douane, préfecture…). Chaque courrier a son émetteur, sa référence, le véhicule et le chauffeur, le montant, une date limite, la suite donnée et le scan en pièce jointe.",
-    "Courriers : une alerte apparaît dans les notifications et les priorités de l’accueil 15 jours avant la date limite, et passe en rouge si elle est dépassée. Elle disparaît quand le courrier est « Payé » ou « Classé »."
    ]
   }
  ]
