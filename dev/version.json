@@ -6,8 +6,8 @@
    "version": "5.04",
    "date": "2026-12-22",
    "items": [
-    "Chauffeurs › Heures : nouveau bouton « Dossier des heures » pour choisir le dossier OneDrive « Heures Transics » où Power Automate enregistre les résumés d’activité Transics. Ils sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès.",
-    "Un sous-dossier « Heures Transics » dans le dossier des kilométrages Transics est lu aussi."
+    "Chauffeurs › Heures : nouveau bouton « Dossier OneDrive » pour choisir une seule fois le dossier « Rapports heures ». Le dashboard y lit tout seul ses sous-dossiers : « Heures Transics » (résumés d’activité, onglet Heures), « Kilométrages Transics » (rapports tfmo) et « Consommation ».",
+    "Les résumés d’activité enregistrés par Power Automate dans « Heures Transics » sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès. Les dossiers choisis avant restent valables."
    ]
   },
   {
