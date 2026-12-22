@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.07",
- "version": "5.07",
+ "release": "2026.12.10-v5.08",
+ "version": "5.08",
  "notes": [
+  {
+   "version": "5.08",
+   "date": "2026-12-22",
+   "items": [
+    "Correction : « Sur la route » et Véhicules conduits pouvaient n’afficher qu’un seul camion. Le rapport de la nuit couvre la veille et se termine par une ligne à minuit pile, prise à tort pour une nouvelle journée. La veille complète est maintenant affichée."
+   ]
+  },
   {
    "version": "5.07",
    "date": "2026-12-22",
@@ -147,15 +154,6 @@
    "items": [
     "Consommation : les journées où le tracteur a fait très peu de km (moins de 100 km) n’apparaissaient qu’en pointillés, presque invisibles. Elles sont maintenant en barres grises hachurées, bien visibles, avec une légende sous le graphique : leur valeur reste peu significative et n’est pas colorée.",
     "Consommation : une barre plus haute que l’échelle du graphique est coupée en dents de scie en haut, sa valeur exacte restant écrite au-dessus."
-   ]
-  },
-  {
-   "version": "4.88",
-   "date": "2026-12-16",
-   "items": [
-    "Chauffeurs > Heures : plus de « Cumul du mois » ni de semaines calculées. L’onglet affiche l’export Transics que vous importez, tel quel, avec sa période (« Export du … au … »).",
-    "Les exports sont rangés mois par mois : choisissez le mois dans la liste ; pour un mois, c’est le dernier export importé qui est affiché. Un export qui ne commence pas le 1er du mois est maintenant accepté. Les imports précédents restent enregistrés.",
-    "Dépassements : les seuils restent par semaine ; pour un export de plus de 7 jours, ils sont multipliés par le nombre de semaines de la période."
    ]
   }
  ]
