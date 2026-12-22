@@ -1194,3 +1194,5 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 #cvSemiTable td.num, #cvSemiTable th.num { text-align: right; white-space: nowrap; }
 #cvSemiTable tbody tr { cursor: pointer; }
 #cvSemi .cv-bar { justify-content: space-between; }
+.fine-who { flex: 1 0 100%; border: 1px solid var(--line); background: var(--panel2); padding: 12px 14px; }
+.fine-who h3 { font-size: 14px; font-weight: 500; margin: 0 0 6px; } .fine-who p { margin: 0 0 8px; font-size: 13.5px; } .fine-who .badge { margin-right: 4px; } .fine-who .actions:empty { display: none; }
