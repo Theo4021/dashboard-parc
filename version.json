@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.04",
- "version": "5.04",
+ "release": "2026.12.10-v5.05",
+ "version": "5.05",
  "notes": [
+  {
+   "version": "5.05",
+   "date": "2026-12-22",
+   "items": [
+    "Chauffeurs › Heures : le bouton du dossier « Rapports heures » est caché une fois le dossier choisi et autorisé. Il ne réapparaît que s’il faut le choisir ou que Edge redemande l’accès. Pour changer de dossier : Paramètres › Kilométrages Transics › « Rapports heures : … (changer) »."
+   ]
+  },
   {
    "version": "5.04",
    "date": "2026-12-22",
@@ -148,15 +155,6 @@
     "TICPE : nouveau tableau « Kilométrages au … » sous la liste des tracteurs. Il donne le kilométrage de chaque tracteur au dernier jour du trimestre choisi (30 juin, 30 septembre…), demandé pour la déclaration.",
     "Source de chaque kilométrage : le totalisateur du relevé Scania du dernier mois du trimestre (importé dans Activité) ; sinon une estimation à partir des kilométrages des pleins juste avant et juste après la fin du trimestre (il faut donc aussi le relevé gazole du mois suivant) ; sinon « À saisir ». Les kilométrages tapés à la pompe incohérents sont écartés et signalés « À contrôler ».",
     "Un clic sur une ligne permet de saisir ou de corriger le kilométrage à la main (prioritaire, rangé dans Data/ticpe_km_fin_trimestre.json). Bouton Excel pour la déclaration."
-   ]
-  },
-  {
-   "version": "4.85",
-   "date": "2026-12-15",
-   "items": [
-    "QHSE : le graphique « Évolution sur 12 mois » du tableau de bord garde une taille normale sur les grands écrans (il s’agrandissait sur toute la largeur).",
-    "QHSE : la carte « Route » du tableau de bord est remplacée par « Environnement » : événements environnementaux, non-conformités et actions du domaine Environnement. Le QHSE ne lit plus rien du Parc : les réclamations clients sont maintenant simplement comptées sur 12 mois (au lieu d’être rapportées aux commandes de l’Activité).",
-    "QHSE : chaque fiche (non-conformité, action, événement, visite, protocole, accueil, VGP, documents…) accepte maintenant des pièces jointes. On peut glisser-déposer les fichiers n’importe où sur la fiche, même avant de l’enregistrer : ils sont ajoutés au moment de « Enregistrer ». Ils sont rangés dans le dossier pieces_jointes_qhse."
    ]
   }
  ]
