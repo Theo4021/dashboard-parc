@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v5.05",
- "version": "5.05",
+ "release": "2026.12.10-v5.06",
+ "version": "5.06",
  "notes": [
+  {
+   "version": "5.06",
+   "date": "2026-12-22",
+   "items": [
+    "Véhicules conduits : import automatique du rapport d’activités Transics. Power Automate range la pièce jointe du mail « Essers - Rapport d’activités » de chaque nuit dans « Rapports heures › Activités Transics » ; le dashboard l’importe tout seul (à l’ouverture puis chaque minute), comme « Importer des fichiers Excel ». Les « Rapport correction activité » sont ignorés.",
+    "Il faut avoir choisi le dossier « Rapports heures » (bouton dans Chauffeurs › Heures, ou Paramètres › Kilométrages Transics). L’import à la main reste possible."
+   ]
+  },
   {
    "version": "5.05",
    "date": "2026-12-22",
@@ -146,15 +154,6 @@
    "items": [
     "Consommation : le rapport quotidien « Rapport Consommation_AAAA_MM_JJ.xlsx », déposé chaque nuit dans OneDrive > Rapports heures > Consommation, est maintenant lu automatiquement (à l’ouverture du dashboard puis chaque minute). Plus besoin de l’importer à la main.",
     "Le haut de la page Consommation indique le dossier lu et le dernier rapport importé. Si le dossier n’est pas encore connu sur le poste, un lien permet de le choisir une fois. Un rapport illisible est signalé en rouge, sans rien modifier."
-   ]
-  },
-  {
-   "version": "4.86",
-   "date": "2026-12-15",
-   "items": [
-    "TICPE : nouveau tableau « Kilométrages au … » sous la liste des tracteurs. Il donne le kilométrage de chaque tracteur au dernier jour du trimestre choisi (30 juin, 30 septembre…), demandé pour la déclaration.",
-    "Source de chaque kilométrage : le totalisateur du relevé Scania du dernier mois du trimestre (importé dans Activité) ; sinon une estimation à partir des kilométrages des pleins juste avant et juste après la fin du trimestre (il faut donc aussi le relevé gazole du mois suivant) ; sinon « À saisir ». Les kilométrages tapés à la pompe incohérents sont écartés et signalés « À contrôler ».",
-    "Un clic sur une ligne permet de saisir ou de corriger le kilométrage à la main (prioritaire, rangé dans Data/ticpe_km_fin_trimestre.json). Bouton Excel pour la déclaration."
    ]
   }
  ]
