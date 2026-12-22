@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v5.01",
- "version": "5.01",
+ "release": "2026.12.10-v5.02",
+ "version": "5.02",
  "notes": [
+  {
+   "version": "5.02",
+   "date": "2026-12-22",
+   "items": [
+    "Fiche chauffeur : le téléphone pro est maintenant celui du téléphone du camion affecté (page Téléphones). Il suit automatiquement les changements d’affectation ; le bouton « Appeler » et les SMS l’utilisent.",
+    "Fiche chauffeur : nouveau champ « Téléphone perso », à remplir dans « Modifier ». Il sert aussi pour « Appeler » quand le chauffeur n’a pas de camion avec téléphone.",
+    "L’ancien numéro pro de la fiche n’est plus affiché ni utilisé ; il reste enregistré dans la fiche (section « Archive » du formulaire). Les exports CSV et PDF ont les colonnes « Téléphone pro (camion) » et « Téléphone perso »."
+   ]
+  },
   {
    "version": "5.01",
    "date": "2026-12-21",
@@ -150,13 +159,6 @@
     "QHSE : nouveaux registres « Protocoles et plans de prévention » (transporteurs, entreprises extérieures, permis de feu, avec date de validité) et « Accueil sécurité » (nouveaux arrivants et intérimaires, à faire sous 2 jours).",
     "QHSE : « Visites terrain » avec une grille de 8 points ; chaque point non conforme crée directement une non-conformité.",
     "QHSE : origine des non-conformités (dont « Réclamation client », rapportée aux commandes de l’Activité), carte « Route » lue dans le Parc (sinistres, casse, amendes) et rappel du document unique tant qu’il n’est pas enregistré dans « Documents »."
-   ]
-  },
-  {
-   "version": "4.82",
-   "date": "2026-12-14",
-   "items": [
-    "Assistant : le bouton est maintenant dans la barre du haut, à gauche des alertes, et la fenêtre s’ouvre en haut à droite. Il ne cache plus les boutons « Fermer » et « Enregistrer » des fiches."
    ]
   }
  ]
