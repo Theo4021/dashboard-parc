@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v5.12",
- "version": "5.12",
+ "release": "2026.12.10-v5.13",
+ "version": "5.13",
  "notes": [
+  {
+   "version": "5.13",
+   "date": "2026-12-22",
+   "items": [
+    "Planning : cases et textes plus grands. Trois affichages au choix : « Semaine », « 3 jours » avec des cases très larges, et « Compacte ».",
+    "Planning : en écrivant, une grande fenêtre rappelle le chauffeur et le jour, pour ne pas se tromper de case.",
+    "Planning : la ligne et le jour survolés sont repérés, une ligne sur deux est teintée, et les petites cases vides ne s’affichent qu’au passage de la souris."
+   ]
+  },
   {
    "version": "5.12",
    "date": "2026-12-22",
@@ -9,7 +18,7 @@
     "Planning : pendant que vous tapez, les tournées déjà écrites sont proposées. Flèche du bas puis Entrée, ou un clic.",
     "Planning : une absence se pose une seule fois, du… au…, par clic droit. Les jours se grisent sur toutes les semaines concernées.",
     "Planning : alertes quand une tournée tombe sur un camion au garage, un véhicule déjà pris sur une autre ligne, un chauffeur absent ou un permis expiré. Le bouton « alertes » n’affiche que ces lignes.",
-    "Planning : vue compacte, avec plus de chauffeurs à l’écran. « Vue détaillée » pour revenir à l’affichage d’avant."
+    "Planning : vue compacte, avec plus de chauffeurs à l’écran."
    ]
   },
   {
@@ -156,13 +165,6 @@
    "date": "2026-12-17",
    "items": [
     "Langue : le dashboard est maintenant disponible en néerlandais. Choisissez « Nederlands » dans le menu des langues de la barre du haut (réglage propre à chaque poste). Comme pour l’anglais, seul l’affichage est traduit : les données, les exports et les mails restent en français."
-   ]
-  },
-  {
-   "version": "4.93",
-   "date": "2026-12-17",
-   "items": [
-    "Chauffeurs › Heures : nouvelle colonne « Ratio » = temps de travail ÷ temps de conduite, en pourcentage (une décimale). Vide si le chauffeur n’a pas de conduite sur la période. La colonne se trie et part dans l’export CSV."
    ]
   }
  ]
