@@ -1,7 +1,17 @@
 {
- "release": "2026.12.10-v5.08",
- "version": "5.08",
+ "release": "2026.12.10-v5.09",
+ "version": "5.09",
  "notes": [
+  {
+   "version": "5.09",
+   "date": "2026-12-22",
+   "items": [
+    "Amende scannée : le chauffeur est maintenant celui du jour de l’infraction, lu sur l’avis. Avant, il était cherché à la date de l’avis, souvent des semaines plus tard, et pouvait être le mauvais.",
+    "Fiche d’amende : nouvelle partie « Qui conduisait ? ». Elle dit d’où vient le nom (Transics ou affectation) et s’il faut le confirmer. S’il y a eu plusieurs chauffeurs ce jour-là, vous choisissez. Pour une semi flashée, le tracteur attelé est retrouvé.",
+    "Liste des amendes : « Chauffeur à vérifier » compte celles dont le chauffeur ne correspond pas à Transics. Rien n’est modifié automatiquement.",
+    "Nouveaux champs : « Infraction commise le » et « Heure de l’infraction »."
+   ]
+  },
   {
    "version": "5.08",
    "date": "2026-12-22",
@@ -146,14 +156,6 @@
    "items": [
     "Le dashboard peut s’afficher en anglais : menu déroulant « Français / English » dans la barre du haut, à côté du nom d’utilisateur. Le choix est propre à chaque poste.",
     "En anglais, seule l’interface est traduite (menus, pages, boutons, messages). Les données enregistrées, les exports Excel, CSV et PDF, les mails aux exploitants et les messages aux chauffeurs restent en français, et les nombres et dates gardent le format français. Rien n’est modifié dans le dossier Data."
-   ]
-  },
-  {
-   "version": "4.89",
-   "date": "2026-12-16",
-   "items": [
-    "Consommation : les journées où le tracteur a fait très peu de km (moins de 100 km) n’apparaissaient qu’en pointillés, presque invisibles. Elles sont maintenant en barres grises hachurées, bien visibles, avec une légende sous le graphique : leur valeur reste peu significative et n’est pas colorée.",
-    "Consommation : une barre plus haute que l’échelle du graphique est coupée en dents de scie en haut, sa valeur exacte restant écrite au-dessus."
    ]
   }
  ]
