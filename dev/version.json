@@ -1,7 +1,17 @@
 {
- "release": "2026.12.10-v5.11",
- "version": "5.11",
+ "release": "2026.12.10-v5.12",
+ "version": "5.12",
  "notes": [
+  {
+   "version": "5.12",
+   "date": "2026-12-22",
+   "items": [
+    "Planning : pendant que vous tapez, les tournées déjà écrites sont proposées. Flèche du bas puis Entrée, ou un clic.",
+    "Planning : une absence se pose une seule fois, du… au…, par clic droit. Les jours se grisent sur toutes les semaines concernées.",
+    "Planning : alertes quand une tournée tombe sur un camion au garage, un véhicule déjà pris sur une autre ligne, un chauffeur absent ou un permis expiré. Le bouton « alertes » n’affiche que ces lignes.",
+    "Planning : vue compacte, avec plus de chauffeurs à l’écran. « Vue détaillée » pour revenir à l’affichage d’avant."
+   ]
+  },
   {
    "version": "5.11",
    "date": "2026-12-22",
@@ -153,13 +163,6 @@
    "date": "2026-12-17",
    "items": [
     "Chauffeurs › Heures : nouvelle colonne « Ratio » = temps de travail ÷ temps de conduite, en pourcentage (une décimale). Vide si le chauffeur n’a pas de conduite sur la période. La colonne se trie et part dans l’export CSV."
-   ]
-  },
-  {
-   "version": "4.92",
-   "date": "2026-12-17",
-   "items": [
-    "Entretiens Scania : la colonne « Date prévue » s’appelle maintenant « Date prévisionnelle », comme sur le planning Scania."
    ]
   }
  ]
