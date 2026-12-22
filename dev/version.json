@@ -1,7 +1,17 @@
 {
- "release": "2026.12.10-v5.10",
- "version": "5.10",
+ "release": "2026.12.10-v5.11",
+ "version": "5.11",
  "notes": [
+  {
+   "version": "5.11",
+   "date": "2026-12-22",
+   "items": [
+    "Nouvel onglet « Planning » : les feuilles murales « Planning semaine » deviennent numériques. Une feuille par exploitant, du dimanche au samedi ; chauffeur, tracteur et remorque viennent des affectations.",
+    "Cliquez dans une case pour écrire. Plusieurs postes peuvent remplir la même feuille en même temps. Clic droit : copier jusqu’à vendredi, repère, tournée fixe qui revient chaque semaine.",
+    "Les rendez-vous au garage et les échéances de contrôle du camion ou de la remorque s’affichent tout seuls dans la case du jour.",
+    "« Plus… » : reprendre vos plannings PDF (site web), ajouter un véhicule de secours, reprendre la semaine précédente. « Écran mural » pour une télévision, « Imprimer » pour garder une feuille A3."
+   ]
+  },
   {
    "version": "5.10",
    "date": "2026-12-22",
@@ -150,14 +160,6 @@
    "date": "2026-12-17",
    "items": [
     "Entretiens Scania : la colonne « Date prévue » s’appelle maintenant « Date prévisionnelle », comme sur le planning Scania."
-   ]
-  },
-  {
-   "version": "4.91",
-   "date": "2026-12-17",
-   "items": [
-    "Suivi technique › Vidanges : nouvel onglet « Entretiens Scania ». Bouton « Ajouter un entretien » : recopiez chaque ligne du planning Scania (immatriculation, date et kilomètres prévisionnels, type d’entretien, durée, contrat, châssis) ; chaque entretien affiche son retard, ce qu’il reste en km et le chauffeur du camion.",
-    "Clic sur un entretien : le modifier ou prendre rendez-vous. La date est ajoutée au planning, au choix comme passage au garage ou comme vidange, et la ligne n’est plus en retard. Clic droit › « Entretien fait » : la ligne n’est plus affichée mais reste gardée dans Data. Un tableau Excel du planning peut aussi être importé."
    ]
   }
  ]
