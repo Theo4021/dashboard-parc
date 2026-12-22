@@ -1,12 +1,12 @@
 {
- "release": "2026.12.10-v5.14",
- "version": "5.14",
+ "release": "2026.12.10-v5.15",
+ "version": "5.15",
  "notes": [
   {
-   "version": "5.14",
+   "version": "5.15",
    "date": "2026-12-22",
    "items": [
-    "Préparation interne. Rien ne change dans votre utilisation."
+    "Suivi technique : « Vue d’ensemble » est remplacée par deux onglets. « Échéances » : l’état de chaque contrôle et le calendrier des dates limites. « Planning » : les passages programmés (garage, vidanges, contrôles)."
    ]
   },
   {
