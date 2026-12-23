@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.17",
- "version": "5.17",
+ "release": "2026.12.10-v5.18",
+ "version": "5.18",
  "notes": [
+  {
+   "version": "5.18",
+   "date": "2026-12-23",
+   "items": [
+    "Suivi des palettes : nouvel onglet en essai, visible du seul administrateur pour le moment."
+   ]
+  },
   {
    "version": "5.17",
    "date": "2026-12-23",
@@ -150,13 +157,6 @@
    "date": "2026-12-18",
    "items": [
     "Chauffeurs › Heures : l’export programmé de Transics (résumé d’activité conducteur) s’importe maintenant tout seul. Dès que Power Automate l’a rangé dans le dossier OneDrive « Exports Transics », le dashboard l’enregistre dans l’onglet Heures (à l’ouverture puis chaque minute), sans fenêtre à valider. Le dernier export du mois remplace l’affichage du mois ; un export plus ancien est ignoré ; les « Rapport correction activité » ne sont pas pris. La fenêtre « Nouvel export Transics reçu » ne s’ouvre plus à chaque export : « Rapport des heures » propose toujours le dernier export reçu pour préparer les envois aux exploitants."
-   ]
-  },
-  {
-   "version": "4.94",
-   "date": "2026-12-17",
-   "items": [
-    "Langue : le dashboard est maintenant disponible en néerlandais. Choisissez « Nederlands » dans le menu des langues de la barre du haut (réglage propre à chaque poste). Comme pour l’anglais, seul l’affichage est traduit : les données, les exports et les mails restent en français."
    ]
   }
  ]

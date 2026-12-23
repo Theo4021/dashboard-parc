@@ -1236,3 +1236,23 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .bars.fine-months { height: 170px; }
 .bars .fine-n { font-size: 12px; color: var(--text); }
 @media (max-width: 700px) { .stat-grid.fine-three { grid-template-columns: 1fr; } }
+.pal-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 500px); gap: 14px; align-items: start; }
+.pal-plus { color: var(--green); } .pal-minus { color: var(--orange); }
+.pal-state { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.pal-state::before { content: ''; width: 9px; height: 9px; background: currentColor; flex: none; }
+.pal-state.pal-d { color: var(--orange); } .pal-state.pal-s { color: var(--red); }
+.pal-state.pal-n::before { background: none; border: 1px solid currentColor; }
+.pal-spark { display: block; } .pal-spark line { stroke: var(--line2); } .pal-spark polyline { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+.pal-page .table tr.pal-sel td { background: var(--redsoft); }
+.pal-big { font-size: 20px; }
+.pal-cell { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.pal-page .list-view .toolbar { flex-wrap: wrap; } .pal-page .toolbar-left { flex-wrap: wrap; } .pal-page .search-box { flex: 1 1 200px; min-width: 200px; }
+.pal-detail { position: sticky; top: 12px; max-height: calc(100vh - var(--top) - 24px); overflow: auto; }
+.pal-check { border-top: 1px solid var(--line); padding: 10px 0; } .pal-check > div { display: flex; justify-content: space-between; gap: 12px; } .pal-check p { margin: 4px 0 0; }
+.pal-moves td, .pal-moves th > :not(button), .pal-moves thead th:not(:has(button)) { padding: 7px 8px; }
+.pal-sub { display: block; white-space: normal; overflow-wrap: anywhere; }
+.pal-start { cursor: default; }
+.pal-actions { margin: 14px 0 4px; flex-wrap: wrap; }
+.pal-detail details { margin-top: 12px; } .pal-detail summary { cursor: pointer; color: var(--muted); }
+.pal-hist { max-height: 320px; overflow: auto; }
+@media (max-width: 1250px) { .pal-cols { grid-template-columns: minmax(0, 1fr); } .pal-detail { position: static; max-height: none; } }
