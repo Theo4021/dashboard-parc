@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.16",
- "version": "5.16",
+ "release": "2026.12.10-v5.17",
+ "version": "5.17",
  "notes": [
+  {
+   "version": "5.17",
+   "date": "2026-12-23",
+   "items": [
+    "Sinistres : vous pouvez indiquer qu’une photo-expertise est à faire, puis faite, dans la fiche ou par un clic droit dans la liste. Le compteur « Photo-expertise à faire » les retrouve en un clic."
+   ]
+  },
   {
    "version": "5.16",
    "date": "2026-12-23",
@@ -150,13 +157,6 @@
    "date": "2026-12-17",
    "items": [
     "Langue : le dashboard est maintenant disponible en néerlandais. Choisissez « Nederlands » dans le menu des langues de la barre du haut (réglage propre à chaque poste). Comme pour l’anglais, seul l’affichage est traduit : les données, les exports et les mails restent en français."
-   ]
-  },
-  {
-   "version": "4.93",
-   "date": "2026-12-17",
-   "items": [
-    "Chauffeurs › Heures : nouvelle colonne « Ratio » = temps de travail ÷ temps de conduite, en pourcentage (une décimale). Vide si le chauffeur n’a pas de conduite sur la période. La colonne se trie et part dans l’export CSV."
    ]
   }
  ]
