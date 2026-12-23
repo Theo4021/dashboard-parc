@@ -1269,3 +1269,6 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .stock-move #stockRest, .stock-move .form-error { padding-bottom: 9px; margin: 0; } .stock-move .actions { margin: 0 0 0 auto; }
 .stock-form td { background: var(--panel2); cursor: default; }
 #stockMovesAll summary { cursor: pointer; color: var(--muted); margin-bottom: 8px; }
+.home-cols.two { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+@media (max-width: 760px) { .home-cols.two { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 761px) { .session-mecano .dfacts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

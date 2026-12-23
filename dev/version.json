@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.21",
- "version": "5.21",
+ "release": "2026.12.10-v5.22",
+ "version": "5.22",
  "notes": [
+  {
+   "version": "5.22",
+   "date": "2026-12-23",
+   "items": [
+    "Atelier : avec l’identifiant MECANO, le dashboard ne montre que l’accueil, le parc, les fiches chauffeurs et le suivi technique."
+   ]
+  },
   {
    "version": "5.21",
    "date": "2026-12-23",
@@ -148,14 +155,6 @@
    "date": "2026-12-18",
    "items": [
     "Chauffeurs › Véhicules conduits : la remorque vient maintenant uniquement du rapport d’activités Transics (TX-REPORT), c’est-à-dire la semi saisie par le chauffeur dans Transics. L’export des trajets (page Activité) n’est plus utilisé ici. Une semi non saisie s’affiche « Non saisie », une valeur qui ne correspond à aucune semi du parc (ex. « 0 ») s’affiche entre guillemets avec l’état « Semi inconnue ». Le planning « Par remorque » suit la même source."
-   ]
-  },
-  {
-   "version": "4.98",
-   "date": "2026-12-18",
-   "items": [
-    "Chauffeurs › Véhicules conduits › nouvel onglet « Semi dans Transics » : pour chaque chauffeur et chaque mois, les jours où il a bien saisi sa semi dans Transics (immatriculation ou n° de parc reconnu), ceux avec une valeur non reconnue (« 0 », numéro inconnu) et ceux où la case est restée vide, avec le pourcentage. Filtres « Jamais remplie », « Parfois vide », « Toujours remplie », détail jour par jour et export Excel. Les porteurs ne sont pas comptés.",
-    "L’import des rapports d’activités TX-REPORT garde maintenant aussi la colonne « Remorque ». Pour les jours déjà importés, réimportez le rapport du mois : les jours sont complétés, rien n’est effacé ni doublé."
    ]
   }
  ]
