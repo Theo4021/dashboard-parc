@@ -1257,3 +1257,4 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .pal-hist { max-height: 320px; overflow: auto; }
 @media (max-width: 1250px) { .pal-cols { grid-template-columns: minmax(0, 1fr); } .pal-detail { position: static; max-height: none; } }
 .pal-page .excel-link { margin-bottom: 14px; }
+.excel-link + .tabs { margin-top: 14px; }
