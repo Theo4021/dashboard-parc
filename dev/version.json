@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.18",
- "version": "5.18",
+ "release": "2026.12.10-v5.19",
+ "version": "5.19",
  "notes": [
+  {
+   "version": "5.19",
+   "date": "2026-12-23",
+   "items": [
+    "Suivi des palettes (en essai, visible du seul administrateur) : l’Excel peut être relié. Il est relu tout seul à chaque enregistrement."
+   ]
+  },
   {
    "version": "5.18",
    "date": "2026-12-23",
@@ -150,13 +157,6 @@
    "items": [
     "Chauffeurs › Véhicules conduits : la page est refaite en trois onglets. « En ce moment » montre, pour le dernier jour reçu, chaque tracteur avec son chauffeur (rapports d’activités Transics) et sa remorque (dernier trajet du tracteur dans l’export des trajets, page Activité), depuis quand, et l’affectation du dashboard. Les écarts (autre chauffeur, autre remorque, pas d’affectation) sont signalés ; un clic sur un tracteur affiche le détail, ses derniers jours, et « Mettre l’affectation à jour » ouvre la fiche d’affectation pré-remplie (rien n’est enregistré sans « Enregistrer »). « Ignorer » range un écart voulu. Flèches ‹ › pour revoir un autre jour.",
     "« Planning du mois » : une grille jour par jour, par tracteur (couleur et initiales du chauffeur), par chauffeur (tracteur conduit) ou par remorque (tracteur attelé d’après les trajets). Un clic sur une case donne le chauffeur, la remorque et l’affectation. « Rechercher » garde la recherche et la couverture des imports d’avant."
-   ]
-  },
-  {
-   "version": "4.95",
-   "date": "2026-12-18",
-   "items": [
-    "Chauffeurs › Heures : l’export programmé de Transics (résumé d’activité conducteur) s’importe maintenant tout seul. Dès que Power Automate l’a rangé dans le dossier OneDrive « Exports Transics », le dashboard l’enregistre dans l’onglet Heures (à l’ouverture puis chaque minute), sans fenêtre à valider. Le dernier export du mois remplace l’affichage du mois ; un export plus ancien est ignoré ; les « Rapport correction activité » ne sont pas pris. La fenêtre « Nouvel export Transics reçu » ne s’ouvre plus à chaque export : « Rapport des heures » propose toujours le dernier export reçu pour préparer les envois aux exploitants."
    ]
   }
  ]
