@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.20",
- "version": "5.20",
+ "release": "2026.12.10-v5.21",
+ "version": "5.21",
  "notes": [
+  {
+   "version": "5.21",
+   "date": "2026-12-23",
+   "items": [
+    "Stock : page plus simple. Cherchez une pièce, notez une sortie ou une entrée directement sur la ligne, et choisissez un mois pour voir le stock qu’il y avait."
+   ]
+  },
   {
    "version": "5.20",
    "date": "2026-12-23",
@@ -149,13 +156,6 @@
    "items": [
     "Chauffeurs › Véhicules conduits › nouvel onglet « Semi dans Transics » : pour chaque chauffeur et chaque mois, les jours où il a bien saisi sa semi dans Transics (immatriculation ou n° de parc reconnu), ceux avec une valeur non reconnue (« 0 », numéro inconnu) et ceux où la case est restée vide, avec le pourcentage. Filtres « Jamais remplie », « Parfois vide », « Toujours remplie », détail jour par jour et export Excel. Les porteurs ne sont pas comptés.",
     "L’import des rapports d’activités TX-REPORT garde maintenant aussi la colonne « Remorque ». Pour les jours déjà importés, réimportez le rapport du mois : les jours sont complétés, rien n’est effacé ni doublé."
-   ]
-  },
-  {
-   "version": "4.97",
-   "date": "2026-12-18",
-   "items": [
-    "Chauffeurs › Véhicules conduits : quand le rapport d’activités du jour est importé le jour même (export du matin), les tracteurs qui n’ont encore aucune activité depuis minuit (chauffeur encore en repos de la veille, départ plus tard) ne sont plus comptés « à l’arrêt ». Ils sont « Pas encore partis », avec leur dernier chauffeur, et un bandeau rappelle que la journée est en cours. Une fois le rapport complet réimporté le lendemain, ils sont comptés normalement."
    ]
   }
  ]
