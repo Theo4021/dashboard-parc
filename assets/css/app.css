@@ -1272,3 +1272,4 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .home-cols.two { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
 @media (max-width: 760px) { .home-cols.two { grid-template-columns: minmax(0, 1fr); } }
 @media (min-width: 761px) { .session-mecano .dfacts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hrs-extra { font-size: 12px; color: var(--muted); white-space: nowrap; }

@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.22",
- "version": "5.22",
+ "release": "2026.12.10-v5.23",
+ "version": "5.23",
  "notes": [
+  {
+   "version": "5.23",
+   "date": "2026-12-24",
+   "items": [
+    "Heures : quand l’effectif de Transics dépasse la conduite et le travail, l’écart est écrit sous l’effectif (exemple : « +36h00 ajoutées dans Transics »)."
+   ]
+  },
   {
    "version": "5.22",
    "date": "2026-12-23",
@@ -148,13 +155,6 @@
    "date": "2026-12-21",
    "items": [
     "Carburant › Remboursement TICPE : nouveau bouton « Rapport véhicules ». Il télécharge un Excel d’une seule feuille avec tous les tracteurs (y compris ceux du parc sans plein sur le trimestre, à 0 L, et ceux sortis du parc depuis) : la consommation totale de gazole retenue sur le trimestre (sans détail par mois, au centilitre près) et le kilométrage au dernier jour du trimestre avec sa source (saisi, Scania, estimé d’après les pleins, ou à saisir). Une ligne TOTAL termine le tableau."
-   ]
-  },
-  {
-   "version": "4.99",
-   "date": "2026-12-18",
-   "items": [
-    "Chauffeurs › Véhicules conduits : la remorque vient maintenant uniquement du rapport d’activités Transics (TX-REPORT), c’est-à-dire la semi saisie par le chauffeur dans Transics. L’export des trajets (page Activité) n’est plus utilisé ici. Une semi non saisie s’affiche « Non saisie », une valeur qui ne correspond à aucune semi du parc (ex. « 0 ») s’affiche entre guillemets avec l’état « Semi inconnue ». Le planning « Par remorque » suit la même source."
    ]
   }
  ]
