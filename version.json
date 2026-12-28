@@ -1,7 +1,28 @@
 {
- "release": "2026.12.10-v5.24",
- "version": "5.24",
+ "release": "2026.12.10-v5.27",
+ "version": "5.27",
  "notes": [
+  {
+   "version": "5.27",
+   "date": "2026-12-28",
+   "items": [
+    "Barre du haut : fond rouge sur toute la largeur, boutons sans cadre."
+   ]
+  },
+  {
+   "version": "5.26",
+   "date": "2026-12-28",
+   "items": [
+    "Barre du haut plus sobre : les boutons n’ont plus de cadre."
+   ]
+  },
+  {
+   "version": "5.25",
+   "date": "2026-12-28",
+   "items": [
+    "Préparation d’une nouvelle page, encore en essai."
+   ]
+  },
   {
    "version": "5.24",
    "date": "2026-12-28",
@@ -131,31 +152,6 @@
    "items": [
     "Chauffeurs › Heures : nouveau bouton « Dossier OneDrive » pour choisir une seule fois le dossier « Rapports heures ». Le dashboard y lit tout seul ses sous-dossiers : « Heures Transics » (résumés d’activité, onglet Heures), « Kilométrages Transics » (rapports tfmo) et « Consommation ».",
     "Les résumés d’activité enregistrés par Power Automate dans « Heures Transics » sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès. Les dossiers choisis avant restent valables."
-   ]
-  },
-  {
-   "version": "5.03",
-   "date": "2026-12-22",
-   "items": [
-    "Chauffeurs : le « Rapport des heures » aux exploitants est retiré (boutons, fenêtre d’envoi, PDF et Excel par exploitant, fichiers pour Power Automate), puisque tous les exploitants ont accès au dashboard. Les heures se consultent dans Chauffeurs › Heures (filtre par exploitant).",
-    "L’onglet Heures ne change pas : « Importer le résumé » et l’import automatique des exports Transics rangés dans OneDrive continuent de fonctionner. Un résumé ouvert par double-clic (application installée) est enregistré dans l’onglet Heures.",
-    "Rien n’est supprimé : les rapports déjà préparés restent dans Data\\rapports\\heures et les adresses e-mail des exploitants restent dans les réglages."
-   ]
-  },
-  {
-   "version": "5.02",
-   "date": "2026-12-22",
-   "items": [
-    "Fiche chauffeur : le téléphone pro est maintenant celui du téléphone du camion affecté (page Téléphones). Il suit automatiquement les changements d’affectation ; le bouton « Appeler » et les SMS l’utilisent.",
-    "Fiche chauffeur : nouveau champ « Téléphone perso », à remplir dans « Modifier ». Il sert aussi pour « Appeler » quand le chauffeur n’a pas de camion avec téléphone.",
-    "L’ancien numéro pro de la fiche n’est plus affiché ni utilisé ; il reste enregistré dans la fiche (section « Archive » du formulaire). Les exports CSV et PDF ont les colonnes « Téléphone pro (camion) » et « Téléphone perso »."
-   ]
-  },
-  {
-   "version": "5.01",
-   "date": "2026-12-21",
-   "items": [
-    "Carburant › Remboursement TICPE › « Rapport véhicules » : le fichier n’a plus que trois colonnes : immatriculation, consommation du trimestre et kilométrage au dernier jour du trimestre (colonnes Exploitant et Source retirées)."
    ]
   }
  ]
