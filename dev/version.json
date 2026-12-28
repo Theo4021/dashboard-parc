@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v5.27",
- "version": "5.27",
+ "release": "2026.12.10-v5.28",
+ "version": "5.28",
  "notes": [
+  {
+   "version": "5.28",
+   "date": "2026-12-28",
+   "items": [
+    "Palettes : l’onglet est ouvert à tous. Soldes par compte, mouvements, relevé pour le client et Excel relié.",
+    "Installation par ZIP : le retour à la version précédente (version.zip) fonctionne de nouveau."
+   ]
+  },
   {
    "version": "5.27",
    "date": "2026-12-28",
@@ -144,14 +152,6 @@
    "date": "2026-12-22",
    "items": [
     "Chauffeurs › Heures : le bouton du dossier « Rapports heures » est caché une fois le dossier choisi et autorisé. Il ne réapparaît que s’il faut le choisir ou que Edge redemande l’accès. Pour changer de dossier : Paramètres › Kilométrages Transics › « Rapports heures : … (changer) »."
-   ]
-  },
-  {
-   "version": "5.04",
-   "date": "2026-12-22",
-   "items": [
-    "Chauffeurs › Heures : nouveau bouton « Dossier OneDrive » pour choisir une seule fois le dossier « Rapports heures ». Le dashboard y lit tout seul ses sous-dossiers : « Heures Transics » (résumés d’activité, onglet Heures), « Kilométrages Transics » (rapports tfmo) et « Consommation ».",
-    "Les résumés d’activité enregistrés par Power Automate dans « Heures Transics » sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès. Les dossiers choisis avant restent valables."
    ]
   }
  ]
