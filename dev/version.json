@@ -1,7 +1,15 @@
 {
- "release": "2026.12.10-v5.23",
- "version": "5.23",
+ "release": "2026.12.10-v5.24",
+ "version": "5.24",
  "notes": [
+  {
+   "version": "5.24",
+   "date": "2026-12-28",
+   "items": [
+    "Heures : nouvelle colonne « Effectif calculé » (conduite + travail + dispo). Les dépassements, les moyennes et la fiche chauffeur se basent dessus.",
+    "Heures : « Effectif Transics » reste à côté, en orange quand il est différent."
+   ]
+  },
   {
    "version": "5.23",
    "date": "2026-12-24",
@@ -148,13 +156,6 @@
    "date": "2026-12-21",
    "items": [
     "Carburant › Remboursement TICPE › « Rapport véhicules » : le fichier n’a plus que trois colonnes : immatriculation, consommation du trimestre et kilométrage au dernier jour du trimestre (colonnes Exploitant et Source retirées)."
-   ]
-  },
-  {
-   "version": "5.00",
-   "date": "2026-12-21",
-   "items": [
-    "Carburant › Remboursement TICPE : nouveau bouton « Rapport véhicules ». Il télécharge un Excel d’une seule feuille avec tous les tracteurs (y compris ceux du parc sans plein sur le trimestre, à 0 L, et ceux sortis du parc depuis) : la consommation totale de gazole retenue sur le trimestre (sans détail par mois, au centilitre près) et le kilométrage au dernier jour du trimestre avec sa source (saisi, Scania, estimé d’après les pleins, ou à saisir). Une ligne TOTAL termine le tableau."
    ]
   }
  ]
