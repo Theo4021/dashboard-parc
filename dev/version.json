@@ -1,13 +1,12 @@
 {
- "release": "2026.12.10-v5.29",
- "version": "5.29",
+ "release": "2026.12.10-v5.30",
+ "version": "5.30",
  "notes": [
   {
-   "version": "5.29",
+   "version": "5.30",
    "date": "2026-12-28",
    "items": [
-    "Suivi technique : mines, tachygraphe, limiteur, confinement, sanitaire et hayon sont réunis dans une seule page « Contrôles ». Un clic sur le type pour n’en voir qu’un.",
-    "Suivi technique : un seul planning, avec la liste de tout ce qui est prévu en dessous. L’ancien planning des vidanges est dedans.",
+    "Suivi technique : les dates se choisissent dans une seule liste et le calendrier des échéances est plus haut.",
     "Toutes les listes : les gros compteurs deviennent une ligne fine, sans les zéros. Les tableaux commencent plus haut.",
     "Les onglets du haut ne répètent plus le menu de gauche.",
     "Heures : le tableau tient à l’écran, le type et l’exploitant sont sous le nom du chauffeur."
