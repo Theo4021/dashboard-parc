@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.24",
- "version": "5.24",
+ "release": "2026.12.10-v5.25",
+ "version": "5.25",
  "notes": [
+  {
+   "version": "5.25",
+   "date": "2026-12-28",
+   "items": [
+    "Préparation d’une nouvelle page, encore en essai."
+   ]
+  },
   {
    "version": "5.24",
    "date": "2026-12-28",
@@ -149,13 +156,6 @@
     "Fiche chauffeur : le téléphone pro est maintenant celui du téléphone du camion affecté (page Téléphones). Il suit automatiquement les changements d’affectation ; le bouton « Appeler » et les SMS l’utilisent.",
     "Fiche chauffeur : nouveau champ « Téléphone perso », à remplir dans « Modifier ». Il sert aussi pour « Appeler » quand le chauffeur n’a pas de camion avec téléphone.",
     "L’ancien numéro pro de la fiche n’est plus affiché ni utilisé ; il reste enregistré dans la fiche (section « Archive » du formulaire). Les exports CSV et PDF ont les colonnes « Téléphone pro (camion) » et « Téléphone perso »."
-   ]
-  },
-  {
-   "version": "5.01",
-   "date": "2026-12-21",
-   "items": [
-    "Carburant › Remboursement TICPE › « Rapport véhicules » : le fichier n’a plus que trois colonnes : immatriculation, consommation du trimestre et kilométrage au dernier jour du trimestre (colonnes Exploitant et Source retirées)."
    ]
   }
  ]
