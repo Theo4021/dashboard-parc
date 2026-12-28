@@ -1,12 +1,19 @@
 {
- "release": "2026.12.10-v5.26",
- "version": "5.26",
+ "release": "2026.12.10-v5.27",
+ "version": "5.27",
  "notes": [
+  {
+   "version": "5.27",
+   "date": "2026-12-28",
+   "items": [
+    "Barre du haut : fond rouge sur toute la largeur, boutons sans cadre."
+   ]
+  },
   {
    "version": "5.26",
    "date": "2026-12-28",
    "items": [
-    "Barre du haut plus sobre : le rouge reste derrière le logo, les boutons n’ont plus de cadre."
+    "Barre du haut plus sobre : les boutons n’ont plus de cadre."
    ]
   },
   {
@@ -145,15 +152,6 @@
    "items": [
     "Chauffeurs › Heures : nouveau bouton « Dossier OneDrive » pour choisir une seule fois le dossier « Rapports heures ». Le dashboard y lit tout seul ses sous-dossiers : « Heures Transics » (résumés d’activité, onglet Heures), « Kilométrages Transics » (rapports tfmo) et « Consommation ».",
     "Les résumés d’activité enregistrés par Power Automate dans « Heures Transics » sont importés automatiquement (à l’ouverture puis chaque minute). Le bouton affiche le dossier choisi, ou « Autoriser » si Edge redemande l’accès. Les dossiers choisis avant restent valables."
-   ]
-  },
-  {
-   "version": "5.03",
-   "date": "2026-12-22",
-   "items": [
-    "Chauffeurs : le « Rapport des heures » aux exploitants est retiré (boutons, fenêtre d’envoi, PDF et Excel par exploitant, fichiers pour Power Automate), puisque tous les exploitants ont accès au dashboard. Les heures se consultent dans Chauffeurs › Heures (filtre par exploitant).",
-    "L’onglet Heures ne change pas : « Importer le résumé » et l’import automatique des exports Transics rangés dans OneDrive continuent de fonctionner. Un résumé ouvert par double-clic (application installée) est enregistré dans l’onglet Heures.",
-    "Rien n’est supprimé : les rapports déjà préparés restent dans Data\\rapports\\heures et les adresses e-mail des exploitants restent dans les réglages."
    ]
   }
  ]
