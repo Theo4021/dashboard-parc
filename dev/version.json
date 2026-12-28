@@ -1,7 +1,18 @@
 {
- "release": "2026.12.10-v5.28",
- "version": "5.28",
+ "release": "2026.12.10-v5.29",
+ "version": "5.29",
  "notes": [
+  {
+   "version": "5.29",
+   "date": "2026-12-28",
+   "items": [
+    "Suivi technique : mines, tachygraphe, limiteur, confinement, sanitaire et hayon sont réunis dans une seule page « Contrôles ». Un clic sur le type pour n’en voir qu’un.",
+    "Suivi technique : un seul planning, avec la liste de tout ce qui est prévu en dessous. L’ancien planning des vidanges est dedans.",
+    "Toutes les listes : les gros compteurs deviennent une ligne fine, sans les zéros. Les tableaux commencent plus haut.",
+    "Les onglets du haut ne répètent plus le menu de gauche.",
+    "Heures : le tableau tient à l’écran, le type et l’exploitant sont sous le nom du chauffeur."
+   ]
+  },
   {
    "version": "5.28",
    "date": "2026-12-28",
@@ -145,13 +156,6 @@
    "items": [
     "Véhicules conduits : import automatique du rapport d’activités Transics. Power Automate range la pièce jointe du mail « Essers - Rapport d’activités » de chaque nuit dans « Rapports heures › Activités Transics » ; le dashboard l’importe tout seul (à l’ouverture puis chaque minute), comme « Importer des fichiers Excel ». Les « Rapport correction activité » sont ignorés.",
     "Il faut avoir choisi le dossier « Rapports heures » (bouton dans Chauffeurs › Heures, ou Paramètres › Kilométrages Transics). L’import à la main reste possible."
-   ]
-  },
-  {
-   "version": "5.05",
-   "date": "2026-12-22",
-   "items": [
-    "Chauffeurs › Heures : le bouton du dossier « Rapports heures » est caché une fois le dossier choisi et autorisé. Il ne réapparaît que s’il faut le choisir ou que Edge redemande l’accès. Pour changer de dossier : Paramètres › Kilométrages Transics › « Rapports heures : … (changer) »."
    ]
   }
  ]
