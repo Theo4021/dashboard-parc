@@ -902,6 +902,7 @@ body.white-mode .nav-count { color: var(--red); }
 .hrs .aff-chips { align-items: center; }
 .hrs .aff-chips select.input { width: auto; height: 28px; }
 .hrs-over, .hrs-alert { color: var(--orange); }
+.hrs-gap { display: inline-block; width: 66px; padding-left: 6px; text-align: left; font-size: 12px; color: var(--muted); }
 .hrs-alert { font-size: 12px; }
 .hrs-info { font-size: 12px; color: var(--muted); align-self: center; }
 .hrs-empty { display: flex; flex-direction: column; gap: 6px; }
