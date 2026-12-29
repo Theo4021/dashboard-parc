@@ -1,7 +1,14 @@
 {
- "release": "2026.12.10-v5.32",
- "version": "5.32",
+ "release": "2026.12.10-v5.33",
+ "version": "5.33",
  "notes": [
+  {
+   "version": "5.33",
+   "date": "2026-12-29",
+   "items": [
+    "Heures : retour à une seule colonne « Effectif », celle de Transics. Passez la souris sur le chiffre pour voir les heures ajoutées."
+   ]
+  },
   {
    "version": "5.32",
    "date": "2026-12-29",
@@ -144,13 +151,6 @@
     "Fiche d’amende : nouvelle partie « Qui conduisait ? ». Elle dit d’où vient le nom (Transics ou affectation) et s’il faut le confirmer. S’il y a eu plusieurs chauffeurs ce jour-là, vous choisissez. Pour une semi flashée, le tracteur attelé est retrouvé.",
     "Liste des amendes : « Chauffeur à vérifier » compte celles dont le chauffeur ne correspond pas à Transics. Rien n’est modifié automatiquement.",
     "Nouveaux champs : « Infraction commise le » et « Heure de l’infraction »."
-   ]
-  },
-  {
-   "version": "5.08",
-   "date": "2026-12-22",
-   "items": [
-    "Correction : « Sur la route » et Véhicules conduits pouvaient n’afficher qu’un seul camion. Le rapport de la nuit couvre la veille et se termine par une ligne à minuit pile, prise à tort pour une nouvelle journée. La veille complète est maintenant affichée."
    ]
   }
  ]
