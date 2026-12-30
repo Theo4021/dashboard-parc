@@ -1,7 +1,16 @@
 {
- "release": "2026.12.10-v5.33",
- "version": "5.33",
+ "release": "2026.12.10-v5.34",
+ "version": "5.34",
  "notes": [
+  {
+   "version": "5.34",
+   "date": "2026-12-30",
+   "items": [
+    "L’assistant connaît maintenant tout le dashboard : stock, palettes, carburant, garage, congés, cartes, contacts, courriers, coûts, permis, camions immobilisés. Par exemple : « Qu’est-ce qui est prévu cette semaine ? »",
+    "L’assistant prépare des fiches : passage au garage, casse, sinistre, commande de carburant, camion immobilisé. Il remplit, vous vérifiez et vous enregistrez.",
+    "Quand il n’est pas sûr de comprendre, l’assistant propose deux ou trois choix au lieu de répondre à côté."
+   ]
+  },
   {
    "version": "5.33",
    "date": "2026-12-29",
@@ -141,16 +150,6 @@
     "Nouvelle partie « À régler » : permis, amendes, casse et sinistres ouverts, contrôles et vidange de son ensemble, avec un bouton pour chaque ligne.",
     "Heures semaine par semaine avec le seuil, quand les exports Transics du mois le permettent. Sinon, une seule barre pour la période.",
     "« Ajouter… » regroupe amende, casse et affectation. Pour appeler, cliquez sur le numéro."
-   ]
-  },
-  {
-   "version": "5.09",
-   "date": "2026-12-22",
-   "items": [
-    "Amende scannée : le chauffeur est maintenant celui du jour de l’infraction, lu sur l’avis. Avant, il était cherché à la date de l’avis, souvent des semaines plus tard, et pouvait être le mauvais.",
-    "Fiche d’amende : nouvelle partie « Qui conduisait ? ». Elle dit d’où vient le nom (Transics ou affectation) et s’il faut le confirmer. S’il y a eu plusieurs chauffeurs ce jour-là, vous choisissez. Pour une semi flashée, le tracteur attelé est retrouvé.",
-    "Liste des amendes : « Chauffeur à vérifier » compte celles dont le chauffeur ne correspond pas à Transics. Rien n’est modifié automatiquement.",
-    "Nouveaux champs : « Infraction commise le » et « Heure de l’infraction »."
    ]
   }
  ]

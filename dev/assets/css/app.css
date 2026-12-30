@@ -1138,6 +1138,7 @@ tr.qh-crit td:first-child { box-shadow: inset 3px 0 0 var(--red); }
 .as-plates { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 4px 0 8px; }
 .as-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .as-chip { border: 1px solid var(--line2); background: var(--panel); color: var(--text); border-radius: var(--radius); padding: 4px 9px; font: inherit; font-size: 12.5px; cursor: pointer; }
+.as-chips + p { margin-top: 10px; }
 .as-chip:hover { border-color: var(--red); }
 .as-table { border-collapse: collapse; margin: 4px 0 2px; font-size: 13px; }
 .as-table td { padding: 3px 10px 3px 0; vertical-align: middle; }
